@@ -89,9 +89,6 @@ footer .wrap{flex-wrap:wrap}
 .sticky strong{font-size:1.2rem}
 dialog{border:1px solid #825a37;border-radius:14px;background:var(--panel);color:var(--cream);width:min(600px,calc(100% - 1.6rem));max-height:calc(100dvh - 2rem);padding:1.3rem}
 dialog::backdrop{background:#000b}
-#vitta-demo{color-scheme:light;color:#0f0900;background:#f2efec;--muted:#645444;--line:#6d5c4a45;--lightgold:#6d5c4a}
-#vitta-demo .btn{background:#6d5c4a;color:#fff}
-#vitta-title{font-family:Georgia,serif;font-weight:400}
 dialog h2{font-size:clamp(1.55rem,5vw,2.5rem);margin:1.15rem 0 .7rem}
 .close{display:block;margin-left:auto;min-width:44px;min-height:44px;color:inherit;background:none;border:1px solid var(--line);border-radius:7px}
 dialog form:not([method=dialog]){display:grid;gap:.75rem;margin-top:1rem}
@@ -110,9 +107,9 @@ input,textarea{display:block;width:100%;padding:.65rem;background:#100e0c;color:
 <section class="hero" aria-labelledby="headline"><div class="wrap hero-grid">
 <div><span class="label">Para clínicas de estética avançada</span><h1 id="headline">Seus futuros pacientes estão pesquisando. <em>Eles encontram sua clínica?</em></h1><p>Tenha um site profissional que valoriza seus procedimentos, prepara sua clínica para buscas no Google e com IA e facilita o agendamento.</p>
 <div class="buyline"><strong class="price">R$ 699</strong><span class="small">Pagamento único · 12 meses de hospedagem</span></div>
-<div class="actions"><a class="btn" href="#oferta">Quero contratar <span aria-hidden="true">↗</span></a><a href="#vitta">Ver demonstração</a></div>
+<div class="actions"><a class="btn" href="#oferta">Quero contratar <span aria-hidden="true">↗</span></a><a href="vitta.html">Ver demonstração</a></div>
 <p class="micro">Projeto para aprovação em até 7 dias úteis após briefing, materiais e acessos.</p></div>
-<figure class="demo"><a class="frame" href="#vitta" aria-label="Ver demonstração Vitta"><div class="framebar"><span aria-hidden="true">● ● ●</span> Prévia da Vitta Estética Avançada</div><div class="scene"><div><div class="vitta">Vitta</div><strong>Estética que respeita a sua beleza.</strong><small>Explorar a experiência ↗</small></div></div></a><figcaption>Vitta Estética Avançada · Projeto conceitual com imagem ilustrativa gerada por IA</figcaption></figure>
+<figure class="demo"><a class="frame" href="vitta.html" aria-label="Ver demonstração Vitta"><div class="framebar"><span aria-hidden="true">● ● ●</span> Prévia da Vitta Estética Avançada</div><div class="scene"><div><div class="vitta">Vitta</div><strong>Estética que respeita a sua beleza.</strong><small>Explorar a experiência ↗</small></div></div></a><figcaption>Vitta Estética Avançada · Projeto conceitual com imagem ilustrativa gerada por IA</figcaption></figure>
 </div></section>
 <div class="strip"><div class="wrap"><div><strong>Identidade própria</strong><span>Design e copy personalizados</span></div><div><strong>Mobile em primeiro lugar</strong><span>Feito para navegar no celular</span></div><div><strong>12 meses incluídos</strong><span>Hospedagem com SSL</span></div></div></div>
 <section class="band cream"><div class="wrap split"><h2>Sua presença digital transmite o padrão da sua clínica?</h2><div><p>Uma pessoa pode descobrir seu trabalho no Instagram, pesquisar seu nome no Google e comparar clínicas antes de pedir uma avaliação.</p><p class="intro">Um site próprio reúne os procedimentos, os diferenciais e o caminho para agendar. Assim, cada canal ajuda o paciente a dar o próximo passo.</p></div></div></section>
@@ -125,7 +122,7 @@ input,textarea{display:block;width:100%;padding:.65rem;background:#100e0c;color:
 <article class="card"><h3>Hospedagem e segurança</h3><p>Hospedagem por 12 meses com SSL. Você pode usar um subdomínio da Bside ou um domínio próprio contratado por você.</p></article>
 <article class="card"><h3>Uma rodada de ajustes</h3><p>Revise o projeto e envie seus ajustes antes da publicação.</p></article></div></div></section>
 <section class="band cream" id="vitta"><div class="wrap split">
-<div><span class="label">Demonstração</span><h2>Explore a Vitta Estética Avançada</h2><p class="intro">Veja como um site pode apresentar procedimentos, organizar as informações da clínica e orientar o visitante até o pedido de avaliação.</p><div class="actions"><button class="btn" data-open="vitta-demo" type="button">Explorar a Vitta ↗</button></div></div>
+<div><span class="label">Demonstração</span><h2>Explore a Vitta Estética Avançada</h2><p class="intro">Veja como um site pode apresentar procedimentos, organizar as informações da clínica e orientar o visitante até o pedido de avaliação.</p><div class="actions"><a class="btn" href="vitta.html">Explorar a Vitta ↗</a></div></div>
 <div class="proof"><h3>Projetos de Carlos Coutinho</h3><p class="intro">Exemplos de desenvolvimento web realizados na Castelo Ads em outros segmentos. Os projetos são versões demonstrativas autorizadas para portfólio.</p><div class="actions"><a href="https://coutinhoads.github.io/portfolio/bottega-ink/">Bottega Ink ↗</a><a href="https://coutinhoads.github.io/portfolio/art-by-raposo/">Art by Raposo ↗</a></div><p class="micro">Espaço reservado para cases Bside, métricas verificadas e apresentação da equipe.</p></div>
 </div></section>
 <section class="band"><div class="wrap"><span class="label">Incluídos nos R$ 699</span><h2>Quatro bônus para colocar o site em operação</h2><div class="grid four">
@@ -153,16 +150,14 @@ input,textarea{display:block;width:100%;padding:.65rem;background:#100e0c;color:
 </div></div></section>
 <section class="band"><div class="wrap split"><h2>Mostre o padrão da sua clínica antes da primeira consulta.</h2><div><p>Site profissional para estética avançada por R$ 699, com pagamento único.</p><div class="actions"><a href="#oferta" class="btn">Quero contratar ↗</a><button class="btn outline" type="button" data-open="atendimento">Falar com a Bside</button></div></div></div></section>
 </main>
-<footer><div class="wrap"><a class="brand" href="#top">bside<span>.</span></a><p class="small">Marketing, tecnologia e performance · Protótipo privado</p><button class="btn outline" type="button" data-open="termos">Privacidade e termos</button></div></footer>
+<footer><div class="wrap"><a class="brand" href="#top">bside<span>.</span></a><p class="small">Marketing, tecnologia e performance · Protótipo demonstrativo</p><button class="btn outline" type="button" data-open="termos">Privacidade e termos</button></div></footer>
 <aside class="sticky" aria-label="Oferta Bside"><strong>R$ 699</strong><a class="btn" href="#oferta">Quero contratar ↗</a></aside>
 <dialog id="checkout" aria-labelledby="checkout-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><span class="label">Simulação de contratação</span><h2 id="checkout-title">Setup Bside · R$ 699</h2><p>Pagamento único. Esta etapa mostra onde entrará o checkout. O protótipo não solicita pagamento nem dados de cartão.</p><div class="actions"><button type="button" class="btn" data-open="atendimento">Ver formulário de atendimento</button></div></dialog>
 <dialog id="atendimento" aria-labelledby="contact-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><span class="label">Formulário demonstrativo</span><h2 id="contact-title">Fale com a Bside</h2><p id="contact-note">Use dados fictícios para testar. Os dados não são enviados nem armazenados pelo protótipo.</p><form id="contact-form" aria-describedby="contact-note"><label>Nome <input required maxlength="80" placeholder="Nome fictício" autocomplete="off"></label><label>E-mail <input type="email" required maxlength="160" placeholder="nome@example.com" autocomplete="off"></label><label>Sua dúvida <textarea rows="3" maxlength="500" placeholder="Quero entender como funciona o setup"></textarea></label><button class="btn" type="submit">Simular envio</button><p id="status" role="status"></p></form></dialog>
-<dialog id="vitta-demo" aria-labelledby="vitta-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><span class="label">Vitta · Clínica fictícia</span><h2 id="vitta-title">Conheça os procedimentos</h2><p>Experimente como uma clínica poderia organizar a navegação e encaminhar um pedido de avaliação.</p><div class="faq"><details><summary>Preenchimento labial</summary><p>Página demonstrativa para apresentar o procedimento e as informações da avaliação.</p></details><details><summary>Harmonização facial</summary><p>Espaço para explicar a abordagem da clínica e orientar o primeiro contato.</p></details><details><summary>Tratamentos para a pele</summary><p>Espaço para organizar opções de atendimento e esclarecer dúvidas frequentes.</p></details></div><div class="actions"><button class="btn" type="button" data-show-evaluation>Simular pedido de avaliação</button></div><p class="micro" id="evaluation" role="status"></p></dialog>
 <dialog id="termos" aria-labelledby="terms-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><h2 id="terms-title">Privacidade e termos</h2><p>Espaço reservado aos documentos oficiais da Bside. Os fluxos demonstrativos deste protótipo não enviam dados ou iniciam transações.</p></dialog>
 <script>
 const contactForm = document.querySelector('#contact-form');
 const statusMessage = document.querySelector('#status');
-const evaluation = document.querySelector('#evaluation');
 let returnFocus;
 document.querySelectorAll('button[data-open]').forEach((button) => {
   button.addEventListener('click', () => {
@@ -178,7 +173,6 @@ document.querySelectorAll('dialog').forEach((dialog) => {
       contactForm.reset();
       statusMessage.textContent = '';
     }
-    if (dialog.id === 'vitta-demo') evaluation.textContent = '';
     if (dialog.returnValue !== 'switch' && !document.querySelector('dialog[open]')) returnFocus?.focus();
     dialog.returnValue = '';
   });
@@ -187,9 +181,6 @@ contactForm.addEventListener('submit', (event) => {
   event.preventDefault();
   contactForm.reset();
   statusMessage.textContent = 'Envio simulado. Nenhum dado saiu desta página.';
-});
-document.querySelector('[data-show-evaluation]').addEventListener('click', () => {
-  evaluation.textContent = 'Pedido simulado. Esta clínica é fictícia e não recebe agendamentos.';
 });
 </script>
 </body>
