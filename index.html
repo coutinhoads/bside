@@ -850,16 +850,7 @@ footer .small,footer .wrap .btn{font-size:.94rem}
 .opening-copy,.opening-offer{min-width:0}
 .opening-hero .opening-eyebrow{font-size:.78rem;letter-spacing:.065em;line-height:1.4;margin-bottom:.65rem;color:#ddb176}
 .opening-hero h1{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:clamp(2.5rem,5.5vw,4.5rem);letter-spacing:-.045em;line-height:1.08;max-width:14ch;text-wrap:balance}
-.opening-reveal{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.12em;margin-bottom:-.12em}
-.opening-reveal>span{display:inline-block}
 .opening-hero .opening-sub{font-size:1.05rem;line-height:1.55;margin-top:.9rem;max-width:46ch;color:#d4c6b7}
-.opening-offer{border-left:1px solid #ddb17640;padding-left:2rem}
-.opening-hero .opening-price-label{color:#f4ebdf;font-size:1.1rem;font-weight:700;margin:0 0 .2rem;line-height:1.35}
-.opening-price{display:block;font-size:clamp(3.8rem,8vw,6.4rem);font-weight:800;letter-spacing:-.06em;line-height:1.03;color:#ddb176;white-space:nowrap}
-.opening-hero .opening-payment{font-size:1rem;color:#f4ebdf;margin:.45rem 0 0;line-height:1.4}
-.opening-included{font-size:.94rem;color:#d4c6b7;line-height:1.45;margin-top:.65rem}
-.opening-next{grid-column:1/-1;display:flex;justify-content:center;align-items:center;gap:.7rem;min-height:48px;border-top:1px solid #ddb17638;padding-top:.65rem;text-decoration:none;color:#ddb176;font-weight:800;font-size:1rem}
-.opening-arrow{display:grid;place-items:center;width:28px;height:28px;border:1px solid #ddb17665;border-radius:50%;font-size:1.05rem;line-height:1}
 .journey-demo .lean-demo{gap:.8rem;padding:1.2rem}
 .journey-demo .lean-demo h2{font-size:clamp(1.8rem,4vw,2.6rem);max-width:none}
 .journey-demo .demo-main-cta{justify-self:start;min-height:48px;font-size:1rem}
@@ -870,11 +861,6 @@ footer .small,footer .wrap .btn{font-size:.94rem}
 #estrutura .compact-benefit-rail h3{font-size:1.15rem;line-height:1.35;letter-spacing:-.025em;margin:0 0 .4rem}
 #estrutura .compact-benefit-rail p{font-size:1rem;line-height:1.5;margin:0;color:#625143}
 #estrutura .compact-benefit-rail .lean-icon{color:#7b4c1d;border-color:#ae7c3c50}
-#estrutura .benefit-score .quality-metrics{width:100%;max-width:250px;gap:.55rem}
-#estrutura .benefit-score .quality-ring{width:68px;border-width:4px}
-#estrutura .benefit-score .quality-ring strong{font-size:1.35rem}
-#estrutura .benefit-score .quality-metric{color:#625143;font-size:.88rem}
-#estrutura .benefit-score .quality-footnote{font-size:.88rem;line-height:1.4}
 #estrutura .benefit-proof-link{display:inline-flex;align-items:center;min-height:44px;color:#7b4c1d;font-size:.95rem;font-weight:800}
 .benefit-controls{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-top:.25rem;min-height:44px}
 .benefit-controls>span{display:grid;gap:.1rem;font-size:.9rem;line-height:1.3;color:#625143}
@@ -891,25 +877,14 @@ footer .small,footer .wrap .btn{font-size:.94rem}
  .opening-hero .opening-eyebrow{font-size:clamp(.65rem,2.95vw,.79rem);letter-spacing:.025em;margin-bottom:.7rem;white-space:nowrap}
  .opening-hero h1{font-size:clamp(2.15rem,8.9vw,3.35rem);max-width:100%;margin-inline:auto;line-height:1.1;letter-spacing:-.045em}
  .opening-hero .opening-sub{font-size:1rem;line-height:1.5;margin:.8rem auto 0}
- .opening-offer{border-left:0;padding:1rem 0 0;border-top:1px solid #ddb17638}
- .opening-hero .opening-price-label{font-size:1.06rem;margin:0 0 .25rem}
- .opening-price{font-size:clamp(3.6rem,14vw,5rem)}
- .opening-hero .opening-payment{font-size:1rem;margin:.35rem 0 0}
- .opening-included{font-size:.94rem;max-width:34ch;margin:.55rem auto 0}
- .opening-next{min-height:48px;padding-top:.45rem}
  .journey-demo .lean-demo{padding:1rem}
  .journey-demo .lean-demo h2{font-size:1.85rem;line-height:1.15}
  .journey-demo .demo-main-cta{width:100%;justify-content:center}
- #estrutura .compact-benefit-rail>.lean-benefit{flex-basis:85%;padding:1rem}
+ #estrutura .compact-benefit-rail>.lean-benefit{flex-basis:100%;padding:1rem}
 }
 @media(prefers-reduced-motion:no-preference){
- .opening-reveal>span{animation:opening-word .78s cubic-bezier(.16,.84,.3,1) both}
- .opening-reveal:nth-child(2)>span{animation-delay:.15s}
  .opening-eyebrow{animation:opening-rise .55s ease both}
  .opening-sub{animation:opening-rise .6s ease .28s both}
- .opening-offer{animation:opening-rise .7s ease .48s both}
- .opening-next{animation:opening-rise .6s ease .65s both}
- .opening-arrow{animation:opening-nudge 1.25s ease-in-out .9s 3}
  .demo-main-cta.is-visible{animation:demo-pulse 1.5s ease-in-out 3}
  @keyframes opening-word{from{transform:translateY(110%)}to{transform:none}}
  @keyframes opening-rise{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
@@ -927,19 +902,15 @@ footer .small,footer .wrap .btn{font-size:.94rem}
 .brand-marquee-group{display:flex;align-items:center;flex:none;gap:1.35rem;padding-right:1.35rem}
 .brand-marquee-group span{color:#e5c59c;font-size:.8rem;font-weight:700;letter-spacing:.13em;white-space:nowrap}
 .brand-marquee-group b{color:#ad7a3e;font-size:.7rem}
-.opening-reveal:nth-child(2)>span{color:var(--lightgold)}
-.opening-hero .opening-next{border-top:0;padding-top:.1rem}
 .opening-hero{padding-bottom:.65rem}
 .journey-demo{padding-top:1.2rem!important}
 .journey-demo .lean-demo{gap:.9rem}
 #estrutura .compact-benefit-rail>.lean-benefit{align-self:flex-start}
-#benefit-motion[hidden]{display:none!important}
 .benefit-controls>span{min-width:0}
 @media(max-width:849px){.brand-marquee{padding:.55rem 0}.brand-marquee-group{gap:1rem;padding-right:1rem}.brand-marquee-group span{font-size:.73rem;letter-spacing:.1em}.journey-demo .lean-demo-copy{text-align:center}.journey-demo .lean-demo h2{font-size:clamp(1.65rem,6.9vw,2.15rem)}.journey-demo .demo-disclaimer{text-align:center}.benefit-arrows{gap:.3rem}}
 @media(prefers-reduced-motion:no-preference){
  .brand-marquee-track{animation:brand-ticker 25s linear infinite;animation-play-state:paused}
  .editorial-motion .brand-marquee.marquee-visible .brand-marquee-track{animation-play-state:running}
- .opening-arrow{animation:opening-nudge 1.3s ease-in-out .8s 5}
  .journey-demo .device-stage.is-visible{animation:demo-reveal .75s cubic-bezier(.2,.7,.2,1) both}
  .journey-demo .lean-demo-copy.is-visible,main section.band h2.is-visible{animation:opening-rise .65s cubic-bezier(.2,.7,.2,1) both}
  .demo-main-cta.is-visible{animation:demo-pulse 1.6s ease-in-out 3}
@@ -957,9 +928,6 @@ footer .small,footer .wrap .btn{font-size:.94rem}
 /* Refinamento premium: contraste, profundidade e movimento seletivo. */
 .opening-hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 78% 30%,#62402345 0%,transparent 60%),linear-gradient(155deg,#17120e,#100e0c 72%)}
 .opening-hero .opening-eyebrow{white-space:normal;line-height:1.4}
-.opening-hero .opening-offer{position:relative}
-.opening-price{color:#e2b97e;text-shadow:0 2px 22px #ae7c3c29}
-.opening-included{line-height:1.55}
 .journey-demo .lean-demo{position:relative;isolation:isolate;border-color:#c69a5b50;background:radial-gradient(ellipse at 74% 38%,#7c502a27,transparent 67%),#211b15;box-shadow:0 18px 50px #0003}
 .journey-demo .device-stage{min-width:0}
 .journey-demo .vitta-preview{border:1px solid #e4c49b70;box-shadow:0 12px 32px #0006}
@@ -981,12 +949,6 @@ header{border-bottom:0;background:#15110e}
 .opening-hero{background:radial-gradient(ellipse at 50% 42%,#553b242e,transparent 70%),#15110e}
 .opening-layout{gap:1.6rem 3rem}
 .opening-hero h1{max-width:18ch}
-.opening-offer{border:0;padding:0}
-.opening-hero .opening-price-label{font-size:.9rem;font-weight:500;color:#d4c6b7;margin:0 0 .3rem}
-.opening-price{font-size:clamp(3.1rem,6vw,4.9rem);line-height:1.06}
-.opening-hero .opening-payment{font-size:.83rem;font-weight:500;line-height:1.45;margin:.4rem 0 0;color:#e8d9c8}
-.opening-included{font-size:.8rem;line-height:1.45;margin-top:.45rem;color:#c7b8a9}
-.opening-next{font-size:.95rem}
 .brand-marquee{border:0;background:#15110e}
 .brand-marquee-viewport{padding:.72rem 0;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
 .brand-marquee-track{will-change:auto}
@@ -1003,12 +965,6 @@ header{border-bottom:0;background:#15110e}
  .opening-hero .opening-eyebrow{font-size:.72rem;line-height:1.45;letter-spacing:.025em;max-width:35ch;margin:0 auto .85rem}
  .opening-hero h1{font-size:clamp(2.3rem,9vw,3.5rem);line-height:1.08;max-width:100%;margin:0 auto}
  .opening-hero .opening-sub{font-size:.98rem;line-height:1.6;max-width:31ch;margin:1.05rem auto 0}
- .opening-offer{width:100%;border:0;padding:0}
- .opening-hero .opening-price-label{font-size:.87rem}
- .opening-price{font-size:clamp(3.3rem,13vw,4.5rem)}
- .opening-hero .opening-payment{font-size:.82rem}
- .opening-included{font-size:.79rem;max-width:35ch;margin:.4rem auto 0}
- .opening-next{min-height:44px;padding:0;flex:none}
  .journey-demo{padding-top:1.1rem!important}
  .journey-demo .lean-demo h2{font-size:clamp(1.8rem,7vw,2.4rem);line-height:1.18}
  .journey-demo .lean-demo{padding:0}
@@ -1031,77 +987,43 @@ header{border-bottom:0;background:#15110e}
  .opening-hero .opening-copy{width:100%;max-width:none}
  .opening-hero .opening-eyebrow{max-width:none;margin:0 0 .85rem;font-size:clamp(.7rem,2.65vw,.84rem);letter-spacing:.025em;text-align:left}
  .opening-hero h1{font-size:clamp(2.1rem,10.2vw,4rem);line-height:1.08;letter-spacing:-.05em;max-width:none;margin:0;text-align:left;text-wrap:initial}
- .opening-reveal{display:block;width:fit-content;max-width:100%}
  .opening-hero .opening-sub{max-width:none;width:100%;font-size:clamp(1rem,4.15vw,1.13rem);line-height:1.5;margin:.9rem 0 0}
- .opening-hero .opening-offer{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:1rem;row-gap:.35rem;align-items:center;width:100%;text-align:left}
- .opening-hero .opening-price-label{grid-column:1/-1;margin:0;font-size:.9rem}
- .opening-hero .opening-price{font-size:clamp(2.85rem,12.3vw,4.15rem);line-height:1.06}
- .opening-hero .opening-payment{font-size:.85rem;line-height:1.45;margin:0;max-width:18ch}
- .opening-hero .opening-included{grid-column:1/-1;max-width:none;margin:.25rem 0 0;font-size:.85rem;line-height:1.45}
- .opening-hero .opening-next{align-self:flex-start;justify-content:flex-start;gap:.7rem}
  #vitta .lean-demo-copy{text-align:left}
  #vitta .demo-disclaimer{text-align:left;margin:0}
 }
 @media(max-width:359px){
  .opening-hero .opening-layout{width:calc(100% - 1.5rem);min-height:0}
- .opening-hero .opening-offer{column-gap:.65rem}
- .opening-hero .opening-payment{font-size:.79rem}
 }
 
-/* Descoberta orgânica: exemplos de intenção de busca, sem resultados simulados. */
+/* Exemplos de buscas locais e com IA. */
 #estrutura .discovery-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:1.2rem 0 .55rem}
 #estrutura .discovery-path{min-width:0;display:grid;align-content:start;gap:.5rem;border-top:1px solid #ae7c3c55;padding:.8rem 0}
 #estrutura .discovery-channel{font-size:.79rem;letter-spacing:.065em;font-weight:800;text-transform:uppercase;color:#7b4c1d}
 #estrutura .discovery-query{display:flex;align-items:center;gap:.55rem;margin:0;padding:.65rem .8rem;border:1px solid #ae7c3c55;border-radius:8px;background:#fffaf3;color:#241910;font-weight:700;font-size:.95rem;line-height:1.4}
 #estrutura .discovery-query svg{flex:none;color:#7b4c1d}
 #estrutura .discovery-path>p:last-child{margin:0;color:#625143;font-size:.95rem;line-height:1.5}
-#estrutura .discovery-note{font-size:.8rem;color:#625143;line-height:1.45;margin:0 0 .85rem}
-@media(max-width:849px){.opening-hero h1{font-size:clamp(1.9rem,8.6vw,3.8rem);letter-spacing:-.05em}.opening-reveal{width:fit-content;max-width:100%}.opening-reveal>span{white-space:normal}#estrutura .discovery-paths{grid-template-columns:minmax(0,1fr);gap:.2rem}}
+@media(max-width:849px){.opening-hero h1{font-size:clamp(1.9rem,8.6vw,3.8rem);letter-spacing:-.05em}#estrutura .discovery-paths{grid-template-columns:minmax(0,1fr);gap:.2rem}}
 
 /* Hero editorial: intenção de busca + fotografia, sem altura artificial. */
 header{background:#15110e}
 .editorial-opening{background:#15110e;padding:clamp(1.7rem,4vw,4.2rem) 0 1rem}
-.editorial-opening .opening-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"copy visual" "offer visual" "next visual";align-items:center;gap:1.25rem clamp(1.5rem,5vw,4rem);min-height:0;text-align:left}
+.editorial-opening .opening-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"copy visual";align-items:center;gap:1.25rem clamp(1.5rem,5vw,4rem);min-height:0;text-align:left}
 .editorial-opening .opening-copy{grid-area:copy;max-width:none;width:100%;padding:0}
 .editorial-opening .opening-eyebrow{font-size:.72rem;letter-spacing:.1em;font-weight:700;margin:0 0 .8rem;text-align:left;color:#ddb176}
 .editorial-opening h1{font-size:clamp(2.35rem,4.5vw,4.1rem);font-weight:700;line-height:1.08;letter-spacing:-.045em;max-width:100%;margin:0;text-align:left}
-.editorial-opening .opening-reveal{display:block;width:fit-content;max-width:100%}
-.editorial-opening .opening-reveal>span{white-space:normal}
 .editorial-opening .opening-sub{font-size:clamp(1rem,1.5vw,1.15rem);line-height:1.55;max-width:45ch;margin:.9rem 0 0;color:#d9cbbd;text-align:left}
-.editorial-opening .opening-visual{grid-area:visual;position:relative;isolation:isolate;margin:0;overflow:hidden;min-width:0;aspect-ratio:4/4.5;border-radius:8px;background:#5d4635}
-.editorial-opening .opening-visual>img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:58% center}
-.editorial-opening .opening-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#21150b99,transparent 65%);pointer-events:none}
-.editorial-opening .opening-search{position:absolute;left:1rem;right:1rem;bottom:1rem;z-index:1;display:grid;gap:.3rem;margin:0;padding:.75rem .9rem;border-radius:6px;background:#f5eee4;color:#241910;box-shadow:0 5px 20px #0002}
-.editorial-opening .opening-search-label{font-size:.68rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#765332}
-.editorial-opening .opening-search-query{display:flex;align-items:center;gap:.55rem;font-size:.93rem;line-height:1.35;font-weight:700}
-.editorial-opening .opening-search-query svg{flex:none;color:#765332}
-.editorial-opening .opening-offer{grid-area:offer;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.25rem .85rem;align-items:center;padding:0;border:0;width:100%;text-align:left}
-.editorial-opening .opening-price-label{grid-column:1/-1;margin:0;font-size:.88rem;color:#e3d5c6;font-weight:500}
-.editorial-opening .opening-price{font-size:clamp(2.8rem,4.5vw,4rem);color:#e3b97c;line-height:1.04;letter-spacing:-.055em}
-.editorial-opening .opening-payment{margin:0;font-size:.83rem;line-height:1.4;max-width:20ch}
-.editorial-opening .opening-included{grid-column:1/-1;margin:.25rem 0 0;font-size:.8rem;line-height:1.45;max-width:none}
-.editorial-opening .opening-next{grid-area:next;justify-content:flex-start;align-self:start;padding:0;min-height:44px;font-size:.95rem;width:fit-content;gap:.6rem}
 .brand-marquee{margin-top:.1rem}
 @media(max-width:849px){
  header .wrap{min-height:58px}
  header .brand-full .official-logo{width:83px}
  .editorial-opening{padding:1.35rem 0 .75rem}
- .editorial-opening .opening-layout{width:min(calc(100% - 2rem),600px);grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "visual" "offer" "next";gap:1.1rem;min-height:0;justify-content:start;align-items:start}
+ .editorial-opening .opening-layout{width:min(calc(100% - 2rem),600px);grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "visual";gap:1.1rem;min-height:0;justify-content:start;align-items:start}
  .editorial-opening .opening-eyebrow{font-size:clamp(.68rem,2.65vw,.77rem);letter-spacing:.06em;margin-bottom:.65rem}
  .editorial-opening h1{font-size:clamp(2rem,9.3vw,3.65rem);line-height:1.09}
  .editorial-opening .opening-sub{font-size:1rem;line-height:1.52;max-width:none;margin:.75rem 0 0}
- .editorial-opening .opening-visual{aspect-ratio:2.2;max-height:220px;min-height:136px}
- .editorial-opening .opening-search{left:.7rem;right:auto;bottom:.7rem;max-width:calc(100% - 1.4rem);padding:.55rem .7rem}
- .editorial-opening .opening-search-query{font-size:.86rem}
- .editorial-opening .opening-price{font-size:clamp(2.75rem,11vw,3.55rem)}
- .editorial-opening .opening-payment{font-size:.82rem}
- .editorial-opening .opening-included{font-size:.8rem}
- .editorial-opening .opening-next{min-height:44px}
 }
-@media(max-width:359px){.editorial-opening .opening-layout{width:calc(100% - 1.5rem);gap:.85rem}.editorial-opening h1{font-size:1.95rem}.editorial-opening .opening-price{font-size:2.65rem}.editorial-opening .opening-offer{column-gap:.65rem}}
+@media(max-width:359px){.editorial-opening .opening-layout{width:calc(100% - 1.5rem);gap:.85rem}.editorial-opening h1{font-size:1.95rem}}
 @media(prefers-reduced-motion:no-preference){
- .editorial-opening .opening-visual>img{animation:opening-photo 1.25s cubic-bezier(.2,.7,.2,1) both}
- .editorial-opening .opening-search{animation:opening-rise .65s ease .28s both}
  @keyframes opening-photo{from{transform:scale(1.045)}to{transform:none}}
 }
 
@@ -1112,24 +1034,12 @@ header{background:#15110e}
  header .brand-full{min-height:44px}
  header .brand-full .official-logo{width:clamp(58px,16vw,68px)}
  .editorial-opening{display:grid;grid-template-columns:minmax(0,1fr);min-height:clamp(0px,calc(100svh - var(--opening-header) - 42px - var(--opening-preview)),52rem);height:auto;align-items:stretch;padding:clamp(14px,2.8svh,26px) 0 clamp(12px,2svh,20px)}
- .editorial-opening .opening-layout{width:min(calc(100% - max(var(--opening-gutter),env(safe-area-inset-left,0px)) - max(var(--opening-gutter),env(safe-area-inset-right,0px))),38rem);min-width:0;min-height:0;grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "visual" "offer" "next";align-content:space-between;align-items:start;row-gap:clamp(15px,2.6svh,25px);text-align:left}
+ .editorial-opening .opening-layout{width:min(calc(100% - max(var(--opening-gutter),env(safe-area-inset-left,0px)) - max(var(--opening-gutter),env(safe-area-inset-right,0px))),38rem);min-width:0;min-height:0;grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "visual";align-content:space-between;align-items:start;row-gap:clamp(15px,2.6svh,25px);text-align:left}
  .editorial-opening .opening-layout>*{min-width:0;max-width:100%}
  .editorial-opening .opening-copy{width:100%;max-width:none}
  .editorial-opening .opening-eyebrow{font-size:clamp(.68rem,2.65vw,.8rem);letter-spacing:.055em;line-height:1.4;margin:0 0 .7rem;white-space:normal}
  .editorial-opening h1{font-size:clamp(1.9rem,9.15vw,3.65rem);line-height:1.09;max-width:100%;text-wrap:initial}
- .editorial-opening .opening-reveal{max-width:100%}
- .editorial-opening .opening-reveal>span{white-space:normal;overflow-wrap:anywhere;max-width:100%}
  .editorial-opening .opening-sub{font-size:clamp(.96rem,3.8vw,1.1rem);line-height:1.5;margin:.8rem 0 0;max-width:none;overflow-wrap:anywhere}
- .editorial-opening .opening-visual{display:grid;align-items:end;min-height:clamp(8rem,min(48vw,25svh),16rem);height:auto;max-height:none;aspect-ratio:auto;padding:.7rem;width:100%;overflow:hidden}
- .editorial-opening .opening-search{position:relative;inset:auto;width:fit-content;max-width:100%;min-width:0;margin:0;padding:.55rem .7rem}
- .editorial-opening .opening-search-query{font-size:clamp(.78rem,3.25vw,.94rem);overflow-wrap:anywhere}
- .editorial-opening .opening-offer{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem clamp(.65rem,3vw,1rem);width:100%;min-width:0}
- .editorial-opening .opening-price-label,.editorial-opening .opening-included{flex:1 0 100%;max-width:100%;margin:0}
- .editorial-opening .opening-price{flex:0 1 auto;max-width:100%;font-size:clamp(2.5rem,11vw,3.6rem);line-height:1.05;white-space:normal}
- .editorial-opening .opening-payment{flex:1 1 8.5rem;min-width:0;max-width:none;margin:0;font-size:clamp(.8rem,3.25vw,.94rem);overflow-wrap:anywhere}
- .editorial-opening .opening-included{font-size:clamp(.78rem,3.2vw,.9rem);line-height:1.45;margin-top:.2rem}
- .editorial-opening .opening-next{max-width:100%;min-height:44px;margin:0;align-self:start}
- .editorial-opening .opening-arrow{flex:none}
  .brand-marquee{margin:0}
  #vitta.journey-demo{padding-top:clamp(1rem,2.8svh,1.5rem)!important}
 }
@@ -1138,57 +1048,17 @@ header{background:#15110e}
  .editorial-opening .opening-layout{align-content:start;row-gap:1rem}
 }
 @media(max-height:590px) and (min-width:600px) and (max-width:849px) and (orientation:landscape){
- .editorial-opening .opening-layout{width:calc(100% - 2 * var(--opening-gutter));grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"copy visual" "offer visual" "next visual";column-gap:1.4rem}
+ .editorial-opening .opening-layout{width:calc(100% - 2 * var(--opening-gutter));grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"copy visual";column-gap:1.4rem}
  .editorial-opening h1{font-size:clamp(1.9rem,4.8vw,2.65rem)}
- .editorial-opening .opening-visual{align-self:stretch;min-height:160px}
- .editorial-opening .opening-price{font-size:clamp(2.5rem,5.8vw,3rem)}
 }
 
-/* Simulação de descoberta: resultado conceitual, sem reproduzir ranking real. */
 .editorial-opening .opening-eyebrow{overflow:hidden;font-size:clamp(.68rem,1.2vw,.78rem);letter-spacing:.065em;font-weight:600}
-.opening-niche{display:inline-block;max-width:100%}
-.editorial-opening .search-story{display:grid;align-items:end;padding:clamp(.7rem,2vw,1.3rem)}
-.editorial-opening .search-story-card{position:relative;inset:auto;display:grid;gap:.35rem;width:100%;max-width:100%;min-width:0;padding:clamp(.6rem,1.6vw,.9rem);border-radius:9px;margin:0;overflow:hidden;animation:none}
-.search-story-card .opening-search-label{font-size:.64rem;letter-spacing:.04em;text-transform:none;line-height:1.4}
-.search-story-field{display:flex;align-items:center;gap:.5rem;min-width:0;padding:.1rem .5rem .1rem .6rem;background:#fffaf4;border:1px solid #ad89674a;border-radius:7px;color:#241910;font-weight:700;font-size:clamp(.78rem,1.25vw,.95rem);line-height:1.4;min-height:40px}
-.search-story-field>svg{flex:none;color:#765332}
-.search-story-typed{flex:1;min-width:0;overflow-wrap:anywhere}
-.search-story-replay{display:grid;place-items:center;flex:none;width:44px;height:44px;margin:-.1rem -.35rem -.1rem 0;border:0;background:none;color:#765332;cursor:pointer;border-radius:5px}
-.search-story-replay[hidden]{display:none}
-.search-story-result{display:flex;align-items:center;gap:.55rem;min-width:0;padding:.4rem .2rem .1rem;color:#241910}
-.search-story-result-icon{flex:none;display:grid;place-items:center;width:32px;height:32px;background:#e8d8c1;border-radius:50%;color:#765332}
-.search-story-result>div{flex:1;min-width:0;display:grid;gap:.15rem}
-.search-story-result strong{font-size:.95rem;line-height:1.25}
-.search-story-result>div>span{font-size:.72rem;line-height:1.35;color:#625143}
-.search-story-result-arrow{flex:none;color:#765332}
-.editorial-opening .opening-offer{display:flex;flex-direction:column;align-items:flex-start;gap:.22rem}
-.editorial-opening .opening-price-label{font-size:.8rem;font-weight:500;line-height:1.4}
-.editorial-opening .opening-price{font-size:clamp(3.3rem,5.8vw,4.7rem);line-height:1.02;color:#e3b97c}
-.editorial-opening .opening-payment,.editorial-opening .opening-included{flex:0 1 auto;max-width:100%;font-size:.78rem;line-height:1.45;margin:0;color:#cbbbab}
 @media(max-width:849px){
  .editorial-opening h1{font-size:clamp(1.9rem,8.7vw,3.65rem)}
  .editorial-opening .opening-sub{font-size:clamp(.96rem,3.8vw,1.08rem)}
- .editorial-opening .search-story{min-height:clamp(9rem,min(45vw,24svh),15rem)}
- .editorial-opening .opening-price{font-size:clamp(3.15rem,13.2vw,4.35rem)}
- .editorial-opening .opening-offer{gap:.22rem}
- .editorial-opening .opening-payment,.editorial-opening .opening-included{font-size:clamp(.75rem,3.05vw,.85rem)}
- .search-story-field{font-size:clamp(.77rem,3.25vw,.95rem)}
 }
-@media(prefers-reduced-motion:no-preference){
- .opening-niche{animation:niche-slide 1.1s cubic-bezier(.2,.75,.2,1) both}
- .search-story.is-playing .search-story-typed{animation:search-type 1.6s steps(30,end) .45s both}
- .search-story.is-playing .search-story-result{animation:search-result-in .65s cubic-bezier(.2,.75,.2,1) 2.2s both}
- @keyframes niche-slide{from{transform:translateX(-100%);opacity:.2}to{transform:none;opacity:1}}
- @keyframes search-type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
- @keyframes search-result-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
-}
-@media(max-height:590px) and (min-width:600px) and (max-width:849px) and (orientation:landscape){.editorial-opening h1{font-size:clamp(1.9rem,4.8vw,2.65rem)}.editorial-opening .opening-price{font-size:clamp(2.8rem,6vw,3.5rem)}}
 
-/* Controle de movimento integrado ao contador: sem terceiro botão quadrado. */
 .benefit-status{display:grid;gap:.1rem;min-width:0;font-size:.9rem;line-height:1.3;color:#625143}
-.benefit-status-line{display:flex;align-items:center;flex-wrap:wrap;gap:0 .65rem}
-#benefit-motion{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:#765332;font:600 .76rem/1.3 Manrope,system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-#benefit-motion[hidden]{display:none!important}
 .benefit-status .benefit-hint{margin-top:-.25rem}
 
 /* Texto completo reserva espaço e permanece acessível. Cópia visual digitada não é anunciada letra a letra. */
@@ -1203,7 +1073,6 @@ header{background:#15110e}
 #estrutura .discovery-replay{display:grid;place-items:center;width:44px;height:44px;flex:none;border:0;background:transparent;color:#765332;cursor:pointer;border-radius:5px}
 #estrutura .discovery-replay[hidden]{display:none}
 #estrutura .discovery-screen{display:grid;align-content:start;gap:.55rem;min-width:0;padding:.7rem;background:#fffaf3;border:1px solid #ae7c3c45;border-radius:9px}
-#estrutura .discovery-simulation{font-size:.72rem;color:#765332;line-height:1.35}
 #estrutura .discovery-screen .discovery-query{background:#fff;margin:0;padding:.55rem .6rem;font-size:.88rem}
 #estrutura .discovery-query .typed-copy{flex:1}
 #estrutura .discovery-result{display:grid;gap:.32rem;padding:.5rem .55rem .1rem;min-width:0;color:#241910;font-size:.86rem;line-height:1.45}
@@ -1241,46 +1110,133 @@ header{background:#15110e}
 @media(prefers-reduced-motion:no-preference){#processo .process-timeline>li.is-visible .timeline-node{animation:timeline-node-enter .55s cubic-bezier(.2,.75,.2,1) both}@keyframes timeline-node-enter{from{transform:scale(.92);opacity:.65}to{transform:none;opacity:1}}}
 
 /* Formulário de intenção de início: clareza da oferta e confirmação sem cobrança. */
-#atendimento .project-start-offer{display:grid;gap:.3rem;margin:0 0 1rem;padding:.8rem 1rem;border:1px solid #ae7c3c65;border-radius:8px;background:#ae7c3c0e}
-#atendimento .project-start-offer>span{font-size:.8rem;font-weight:700;color:var(--lightgold)}
-#atendimento .project-start-offer>strong{font:800 clamp(1.7rem,6vw,2.4rem)/1.1 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--cream)}
-#atendimento .project-start-offer>strong>small{font:500 .78rem/1.4 Manrope,system-ui,sans-serif;color:var(--muted)}
-#atendimento .project-start-offer p{font-size:.82rem;line-height:1.5;color:var(--muted)}
 #atendimento .project-next-expectation{padding:.8rem 0;margin:.7rem 0 .2rem;border-top:1px solid #ae7c3c50}
 #atendimento .project-next-expectation strong{font-size:.95rem;color:var(--cream)}
 #atendimento .project-next-expectation p{font-size:.88rem;line-height:1.5;margin:.3rem 0 0;color:var(--muted)}
 #atendimento .project-ack{display:flex;align-items:flex-start;gap:.7rem;padding:.8rem;border:1px solid #ae7c3c70;border-radius:8px;cursor:pointer;font-size:.9rem;line-height:1.5;color:var(--cream);min-height:44px}
 #atendimento .project-ack input{appearance:auto;flex:0 0 auto;width:20px;height:20px;margin:.15rem 0 0;accent-color:#deb677}
 #atendimento .project-ack:has(input:checked){border-color:#deb677;background:#ae7c3c12}
+/* Abertura com a captura real da demonstração. */
+.opening-demo{grid-area:visual;display:grid;justify-items:center;gap:.65rem;margin:0;text-align:center}
+.opening-demo img{display:block;width:clamp(158px,22vw,222px);height:auto;border:3px solid #4d3321;border-radius:14px;box-shadow:0 12px 25px #0005}
+.opening-demo figcaption{grid-row:1;font-size:.86rem;color:var(--muted)}
+.editorial-opening .hero-demo-link{font-size:.95rem}
+.project-optional-question{color:var(--cream);font-weight:700;margin:1rem 0 .5rem}
+footer .small{max-width:43ch}
+@media(max-width:849px){
+ header .wrap{min-height:clamp(68px,11svh,90px)}
+ header .brand-full .official-logo{width:clamp(110px,34vw,145px)}
+ .editorial-opening .opening-layout{align-content:center}
+ .opening-demo img{width:clamp(135px,38vw,185px)}
+ .editorial-opening .opening-sub{font-size:1rem}
+}
+
+/* Revisão de conversão — 03/12/2026 */
+.opening-facts{list-style:none;margin:.95rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.45rem .5rem}
+.opening-facts li{font-size:.86rem;line-height:1.3;color:#e9dccb;border:1px solid rgba(222,182,119,.32);border-radius:999px;padding:.42rem .72rem;background:rgba(255,255,255,.03)}
+.opening-facts strong{color:#e3b97c;font-weight:800}
+.demo-lead{margin:.7rem 0 0;max-width:46ch;color:#5d4a3b;font-size:1rem;line-height:1.55}
+.lean-price .lean-price-deadline{color:#e3b97c;font-weight:700;font-size:.95rem}
+.project-offer-reminder{margin:0 0 .9rem;padding:.75rem .9rem;border-left:3px solid #ae7c3c;background:rgba(222,182,119,.08);border-radius:0 8px 8px 0;font-size:.93rem;line-height:1.5;color:#e9dccb}
+.project-offer-reminder strong{color:#e3b97c}
+@media (max-width:640px){.opening-facts li{font-size:.8rem;padding:.38rem .62rem}.demo-lead{font-size:.98rem}}
+
+/* Consolidação de abertura: hierarquia comercial, movimento curto e sem novos scripts. */
+.editorial-opening .opening-reveal{display:block;overflow:hidden;padding-bottom:.10em;margin-bottom:-.10em}
+.editorial-opening .opening-reveal>span{display:inline-block;max-width:100%}
+.editorial-opening h1{font-size:clamp(2.4rem,4.7vw,4.15rem);line-height:1.1;letter-spacing:-.045em;max-width:17ch}
+.editorial-opening .opening-price-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem .8rem;margin-top:1.15rem}
+.editorial-opening .opening-price-line strong{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:#e3b97c;font-size:clamp(1.8rem,3.2vw,2.35rem);font-weight:800;line-height:1.15;letter-spacing:-.045em}
+.editorial-opening .opening-price-line span,.editorial-opening .opening-inclusion{color:#d9cbbd;font-size:.86rem;line-height:1.45}
+.editorial-opening .opening-inclusion{margin:.3rem 0 0}
+.editorial-opening .actions{gap:.45rem 1rem;margin-top:1rem}
+.editorial-opening .hero-demo-link{color:#e3b97c;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-weight:700}
+.editorial-opening .opening-preview-link{display:block;max-width:100%;border-radius:14px;overflow:hidden}
+.editorial-opening .opening-demo figcaption{grid-row:auto;font-size:.75rem;line-height:1.35}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes bside-opening-reveal{from{transform:translateY(102%)}to{transform:none}}
+ .editorial-opening .opening-reveal>span{animation:bside-opening-reveal .66s cubic-bezier(.16,.84,.3,1) both}
+ .editorial-opening .opening-reveal:nth-child(2)>span{animation-delay:.10s}
+}
+@media(max-width:849px){
+ header .wrap{min-height:60px}
+ header .brand-full .official-logo{width:clamp(78px,21vw,94px)}
+ .editorial-opening{min-height:0;height:auto;padding:clamp(15px,3svh,26px) 0 1.2rem}
+ .editorial-opening .opening-layout{align-content:start;row-gap:1.1rem}
+ .editorial-opening h1{font-size:clamp(2rem,8.7vw,3.5rem);max-width:none}
+ .editorial-opening .opening-sub{font-size:clamp(.96rem,3.9vw,1.08rem);margin:.75rem 0 0;line-height:1.48}
+ .editorial-opening .opening-price-line{margin-top:.9rem}
+ .editorial-opening .actions{display:flex;flex-direction:column;align-items:stretch;gap:.1rem;margin-top:.8rem}
+ .editorial-opening .actions .btn{width:100%;min-height:50px}
+ .editorial-opening .opening-demo{gap:.4rem}
+ .editorial-opening .opening-preview-link{width:min(78%,280px);max-height:clamp(130px,25svh,215px);border:1px solid #ae7c3c55;border-radius:12px 12px 0 0}
+ .editorial-opening .opening-demo img{width:100%;height:auto;border:0;border-radius:0;box-shadow:none}
+}
+
 </style>
 </head>
 <body id="top">
 <header><div class="wrap"><a class="brand brand-full" href="#top" aria-label="Bside Assessoria, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 751 444" width="751" height="444" class="official-logo" aria-hidden="true" focusable="false"><path fill="#AE7C3C" fill-rule="evenodd" d="M728,404 714,439 718,439 722,431 739,431 743,439 747,439 733,404ZM730,410 732,411 737,427 723,426ZM703,404 703,439 707,439 707,404ZM668,404 668,439 671,439 672,426 680,426 689,439 694,439 685,427 693,419 693,411 691,407 686,404ZM671,408 684,407 689,411 689,418 685,422 673,423 671,421ZM525,404 525,439 547,439 547,436 529,435 530,423 545,423 545,419 530,419 529,408 546,407 546,404ZM432,404 418,439 422,439 426,431 443,431 446,438 451,439 437,405ZM434,410 441,424 440,427 427,426ZM633,404 623,413 623,429 625,433 633,439 647,439 657,430 659,421 658,415 648,404ZM635,407 645,407 649,409 654,416 654,427 644,436 632,434 626,426 626,416 629,411ZM596,403 589,409 590,418 606,424 610,427 611,431 606,436 598,436 592,431 592,429 588,429 590,435 596,439 608,439 614,434 614,426 608,421 595,417 592,411 600,406 607,408 610,413 614,413 614,411 608,404ZM560,404 555,410 556,417 563,422 574,425 577,428 577,432 572,436 562,435 558,429 555,429 555,432 562,439 575,439 581,433 580,425 574,421 563,418 559,414 559,410 567,406 574,408 577,413 580,413 580,410 572,403ZM498,403 493,405 490,409 490,416 498,422 509,425 512,432 507,436 499,436 493,429 489,429 493,437 506,440 514,436 516,428 511,422 496,417 494,415 494,410 497,407 503,406 507,407 511,413 515,413 514,408 507,403ZM464,403 457,408 457,417 462,421 475,425 478,428 478,433 474,436 466,436 461,433 460,429 456,429 456,432 463,439 476,439 482,433 481,425 473,420 464,418 460,414 460,411 462,408 468,406 475,408 478,413 482,413 481,409 476,404ZM674,271 674,379 684,377 732,377 733,379 746,377 746,368 734,370 732,375 687,374 687,326 689,324 730,315 723,314 701,321 688,323 687,274 732,273 733,284 746,282 746,269 737,271 688,271 687,269ZM560,271 560,379 570,377 608,379 621,376 634,369 647,354 653,336 653,310 645,290 631,277 613,270 570,269ZM575,270 602,271 616,276 630,288 638,303 640,312 640,336 638,346 629,365 614,376 598,378 576,376 573,374 573,272ZM535,269 522,271 522,379 535,377ZM421,276 414,284 412,290 412,302 416,309 429,316 463,321 475,326 486,336 490,350 488,360 481,370 473,375 461,378 448,377 435,372 429,368 417,354 412,362 419,369 430,375 448,379 478,378 492,373 499,366 503,354 503,345 499,336 491,329 481,324 468,320 446,317 433,312 425,302 425,291 434,277 447,271 459,270 474,273 483,278 491,286 498,278 484,272 468,269 437,270ZM3,12 3,422 52,414 145,422 205,422 246,419 279,414 311,405 330,397 355,380 372,359 378,347 384,327 386,313 386,285 381,258 370,233 361,220 348,207 331,195 292,179 313,171 327,161 337,149 346,130 351,103 350,81 345,63 334,45 319,31 296,18 268,9 238,4 54,3ZM311,222 324,245 330,264 334,297 333,313 328,335 321,351 311,366 290,386 261,402 238,409 207,414 169,415 65,407 57,406 55,404 56,216 96,210 193,184 217,181 241,181 256,184 276,192 294,204ZM55,13 57,11 208,11 236,16 260,26 270,33 284,47 293,63 297,77 297,110 293,126 287,139 271,158 264,163 245,171 195,176 163,183 92,203 56,208Z"/></svg></a><nav aria-label="Menu principal"><a href="#estrutura">O que está incluso</a><a href="#vitta">Demo Vitta</a><a href="#faq">Perguntas frequentes</a><a href="#atendimento">Iniciar projeto</a></nav></div></header>
 <main>
-<section class="hero lean-hero opening-hero editorial-opening" aria-labelledby="headline"><div class="wrap opening-layout"><div class="opening-copy"><span class="label opening-eyebrow"><span class="opening-niche">Sites para estética e harmonização</span></span><h1 id="headline"><span class="opening-reveal"><span>Seu próximo paciente</span></span> <span class="opening-reveal"><span>encontra você?</span></span></h1><p class="opening-sub">Ele pode estar pesquisando agora. Tenha um site preparado para ser encontrado no Google e nas buscas com IA, e transformar visitas em novos contatos.</p></div><figure class="opening-visual search-story" data-search-story><img src="assets/a93991a90b01512e.jpg" width="620" height="410" alt="" fetchpriority="high"><figcaption class="opening-search search-story-card"><span class="opening-search-label">Simulação de busca · resultado ilustrativo</span><div class="search-story-field"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="typed-copy search-story-typed" data-type-text><span class="typed-full">Estética avançada perto de mim</span><span class="typed-visible" aria-hidden="true"></span></span><button type="button" class="search-story-replay" aria-label="Repetir simulação de busca" title="Repetir simulação" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div><div class="search-story-result" data-type-result><span class="search-story-result-icon" aria-hidden="true">✦</span><div><strong>Sua clínica</strong><span class="typed-copy " data-type-text><span class="typed-full">Procedimentos · região · site profissional</span><span class="typed-visible" aria-hidden="true"></span></span></div><span class="search-story-result-arrow" aria-hidden="true">↗</span></div></figcaption></figure><div class="opening-offer"><p class="opening-price-label">Site personalizado · SEO local e buscas com IA</p><strong class="price opening-price">R$ 699</strong><p class="opening-payment">À vista no Pix ou parcelado no cartão.</p><div class="opening-included">Domínio .com.br e hospedagem inclusos por 12 meses.</div></div><a class="opening-next" href="#vitta">Veja seu site em ação <span class="opening-arrow" aria-hidden="true">↓</span></a></div></section>
+<section class="hero lean-hero opening-hero editorial-opening" aria-labelledby="headline">
+  <div class="wrap opening-layout">
+    <div class="opening-copy">
+      <span class="label opening-eyebrow">Sites para estética e harmonização</span>
+      <h1 id="headline"><span class="opening-reveal"><span>Seu próximo paciente</span></span> <span class="opening-reveal"><span><em>encontra você?</em></span></span></h1>
+      <p class="opening-sub">Um site à altura do seu trabalho, preparado para buscas no Google e com IA, com contato direto pelo WhatsApp.</p>
+      <div class="opening-price-line"><strong>R$ 699</strong><span>À vista · sem mensalidade no 1º ano</span></div><p class="opening-inclusion">Domínio .com.br disponível e hospedagem por 12 meses.</p>
+      <div class="actions">
+        <a class="btn" href="#atendimento">Quero meu site</a>
+        <a class="hero-demo-link" href="#vitta">Ver demonstração <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <figure class="opening-demo">
+      <a class="opening-preview-link" href="#vitta" aria-label="Conhecer a demonstração Vitta"><img src="assets/vitta-mobile.jpg" alt="Prévia do site da Vitta no celular" width="373" height="840" fetchpriority="high"></a>
+      <figcaption>Vitta é uma demonstração fictícia.</figcaption>
+    </figure>
+  </div>
+</section>
 <div class="brand-marquee"><div class="brand-marquee-viewport" aria-hidden="true"><div class="brand-marquee-track"><div class="brand-marquee-group"><span>IDENTIDADE PROFISSIONAL</span><b>✦</b><span>DOMÍNIO PRÓPRIO</span><b>✦</b><span>GOOGLE E IA</span><b>✦</b><span>ALTA PERFORMANCE</span><b>✦</b><span>PRESENÇA DIGITAL</span><b>✦</b></div><div class="brand-marquee-group"><span>IDENTIDADE PROFISSIONAL</span><b>✦</b><span>DOMÍNIO PRÓPRIO</span><b>✦</b><span>GOOGLE E IA</span><b>✦</b><span>ALTA PERFORMANCE</span><b>✦</b><span>PRESENÇA DIGITAL</span><b>✦</b></div></div></div></div>
-<section class="band journey-demo" id="vitta" aria-labelledby="vitta-heading"><div class="wrap"><div class="lean-demo"><div class="lean-demo-copy"><h2 id="vitta-heading">Imagine seu site assim</h2></div><div class="device-stage"><a class="vitta-preview" href="vitta.html" aria-label="Abrir a demonstração Vitta"><span class="vitta-preview-brand">Vitta</span><span class="vitta-preview-title">Realce sua beleza.<br>Preserve sua essência.</span></a><a class="phone-shot" href="vitta.html" aria-label="Abrir a versão mobile da demonstração Vitta"><img src="assets/vitta-mobile.jpg" alt="Prévia da demonstração Vitta no celular" width="373" height="840" loading="lazy"></a></div><a class="btn demo-main-cta" href="vitta.html">Explorar a demonstração <span aria-hidden="true">↗</span></a><p class="demo-disclaimer">Explore o tour, os procedimentos e o atendimento. Vitta é uma demonstração fictícia, criada para inspirar seu projeto.</p></div></div></section>
-<section class="band cream lean-benefits" id="estrutura"><div class="wrap"><span class="label">Mais oportunidades para sua clínica</span><h2>Seus próximos pacientes já estão pesquisando</h2><p class="intro">Quando alguém procura um procedimento na sua região, não encontrar informações sobre seu trabalho pode significar escolher outra clínica. Seu site ajuda a ampliar sua presença além das redes sociais.</p><div class="discovery-paths" aria-label="Exemplos de como pacientes pesquisam"><article class="discovery-path" data-search-story><div class="discovery-heading"><span class="discovery-channel">Google e Maps</span><button class="discovery-replay" type="button" aria-label="Repetir busca local" title="Repetir simulação" hidden><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div><div class="discovery-screen"><span class="discovery-simulation">Simulação ilustrativa</span><p class="discovery-query"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><span class="typed-copy " data-type-text><span class="typed-full">Harmonização facial perto de mim</span><span class="typed-visible" aria-hidden="true"></span></span></p><div class="discovery-result local-result" data-type-result><span class="discovery-result-kicker">Exemplo de resultado local</span><strong>Sua clínica de estética</strong><span class="typed-copy " data-type-text><span class="typed-full">Conheça os procedimentos e encontre o endereço e contato no site.</span><span class="typed-visible" aria-hidden="true"></span></span><span class="discovery-result-link">Site profissional · localização · contato</span></div></div><p>SEO local para facilitar a descoberta dos seus procedimentos na sua região.</p></article><article class="discovery-path" data-search-story><div class="discovery-heading"><span class="discovery-channel">ChatGPT e Meta AI</span><button class="discovery-replay" type="button" aria-label="Repetir busca com IA" title="Repetir simulação" hidden><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div><div class="discovery-screen discovery-ai"><span class="discovery-simulation">Simulação ilustrativa</span><p class="discovery-query"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></svg><span class="typed-copy " data-type-text><span class="typed-full">Onde fazer preenchimento labial na minha cidade?</span><span class="typed-visible" aria-hidden="true"></span></span></p><div class="discovery-result ai-result" data-type-result><span class="discovery-result-kicker">✦ Exemplo de resposta com IA</span><span class="typed-copy " data-type-text><span class="typed-full">Você pode consultar clínicas da sua região e comparar procedimentos, localização e informações de atendimento em seus sites.</span><span class="typed-visible" aria-hidden="true"></span></span></div></div><p>Conteúdo estruturado para que mecanismos de busca com IA possam entender seus serviços.</p></article></div><p class="discovery-note">Exemplos de pesquisa e resposta, não resultados reais. Visibilidade depende da relevância, concorrência e critérios de cada plataforma.</p><div class="lean-benefit-grid compact-benefit-rail" id="beneficios-rail" aria-label="Benefícios do seu site" tabindex="0"><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="15" height="13" rx="2"/><rect x="15" y="10" width="7" height="11" rx="1.5"/><path d="M7 20h5"/></svg></div><div><h3>Valorize seus diferenciais</h3><p>Apresente sua experiência, fotos e procedimentos para ajudar o paciente a escolher além do preço.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></div><div><h3>Atraia contatos pelas buscas</h3><p>SEO técnico e local para facilitar sua descoberta no Google. Preparação para buscas com IA (GEO), sem depender apenas de anúncios.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 1-8 8H8l-5 3 1.5-5A8 8 0 1 1 20 11Z"/><path d="M8 10h7m-7 4h5"/></svg></div><div><h3>Transforme visitas em oportunidades</h3><p>Conduza quem chega pelo Google, Instagram ou anúncios até o WhatsApp ou formulário de contato.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 15l5-5 4 3 5-7"/></svg></div><div><h3>Entenda de onde vêm seus contatos</h3><p>Acompanhe quais canais trazem visitas e contatos, com medição preparada conforme acessos e consentimento.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.1M7 16.5h.1"/></svg></div><div><h3>Seu endereço na internet</h3><p>Domínio .com.br disponível e hospedagem segura por 12 meses. Nós cuidamos da configuração.</p></div></article><article class="lean-benefit benefit-score" id="prova"><div><h3>Rápido e fácil de navegar</h3><p>Confira a qualidade técnica da Bside.</p></div><div class="quality-metrics"><div class="quality-metric"><span class="quality-ring"><strong>100</strong><small>/100</small></span><span>Desempenho</span></div><div class="quality-metric"><span class="quality-ring"><strong>100</strong><small>/100</small></span><span>SEO</span></div></div><a href="https://pagespeed.web.dev/analysis/https-coutinhoads-github-io-bside/jsxfaxuprzpgxuywnq02vn?form_factor=mobile" target="_blank" rel="noopener noreferrer" class="benefit-proof-link">Ver teste PageSpeed ↗</a><p class="quality-footnote">Teste mobile de referência, 03/12/2026. Notas não garantidas para outros sites.</p></article><article class="lean-benefit benefit-security" id="seguranca"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/></svg></div><div><h3>Segurança desde o início</h3><p>Conexão segura, cuidado com os dados e revisão técnica antes de publicar. Não basta colocar uma página no ar.</p><a class="benefit-proof-link" href="https://owasp.org/projects/asvs/" target="_blank" rel="noopener noreferrer">Referência técnica ↗</a></div></article></div><div class="benefit-controls" aria-label="Navegação dos benefícios"><div class="benefit-status"><div class="benefit-status-line"><strong id="benefit-count">01 / 07</strong><button type="button" id="benefit-motion" aria-label="Avanço automático dos benefícios" aria-pressed="true" title="Pausar avanço automático" hidden>Auto ligado</button></div><span class="benefit-hint">Deslize para ver mais</span></div><div class="benefit-arrows"><button type="button" id="benefit-prev" aria-label="Benefício anterior" aria-controls="beneficios-rail">←</button><button type="button" id="benefit-next" aria-label="Próximo benefício" aria-controls="beneficios-rail">→</button></div></div><div class="journey-cta"><a class="btn" href="#atendimento">Quero meu site ↗</a></div></div></section>
+<section class="band journey-demo" id="vitta" aria-labelledby="vitta-heading"><div class="wrap"><div class="lean-demo"><div class="lean-demo-copy"><h2 id="vitta-heading">Imagine seu site assim</h2><p class="demo-lead">A Vitta é uma clínica fictícia. O seu site segue essa estrutura com seu nome, seus procedimentos, suas fotos e seu contato.</p></div><div class="device-stage"><a class="vitta-preview" href="vitta.html" aria-label="Abrir a demonstração Vitta"><span class="vitta-preview-brand">Vitta</span><span class="vitta-preview-title">Realce sua beleza.<br>Preserve sua essência.</span></a><a class="phone-shot" href="vitta.html" aria-label="Abrir a versão mobile da demonstração Vitta"><img src="assets/vitta-mobile.jpg" alt="Prévia da demonstração Vitta no celular" width="373" height="840" loading="lazy"></a></div><a class="btn demo-main-cta" href="vitta.html">Explorar a demonstração <span aria-hidden="true">↗</span></a></div></div></section>
 
-<section class="band lean-offer" id="oferta"><div class="wrap offer"><div class="lean-offer-top"><div><span class="label">Sua presença digital completa</span><h2>Seu site pronto. Nós cuidamos de tudo.</h2><p>Sem mensalidade obrigatória no primeiro ano.</p></div><div class="lean-price"><strong class="price">R$ 699</strong><span>À vista no Pix ou parcelado no cartão</span></div></div><div class="lean-offer-grid"><div><h3>O que está incluso</h3><ul class="checks"><li>Site personalizado de uma página, para celular e computador</li><li>SEO técnico e local, preparação para buscas com IA (GEO), captação de contatos e medição de visitas</li><li>Domínio .com.br disponível em seu nome, hospedagem e SSL por 12 meses</li><li>Revisão técnica de segurança</li><li>Uma rodada de ajustes antes da publicação</li><li>Uma rodada de pequenas atualizações nos primeiros 30 dias após publicar</li></ul></div><div class="lean-bonuses"><h3>+ 3 bônus inclusos</h3><ul class="checks"><li><strong>Kit Google Meu Negócio</strong><span>Textos e guia para criar e melhorar sua presença no Google Maps.</span></li><li><strong>Textos estratégicos</strong><span>Apresentação profissional dos seus serviços.</span></li><li><strong>Backup de contatos</strong><span>Registros do formulário em planilha.</span></li></ul></div></div><a class="btn lean-offer-cta" href="#atendimento">Quero iniciar meu projeto ↗</a><p class="lean-offer-note">Cadastro sem cobrança. Condições de parcelamento e renovação informadas antes de contratar. Renovação opcional, sem cobrança automática.</p></div></section>
-<section class="band" id="atendimento" aria-labelledby="inline-project-heading"><div class="wrap inline-project-layout"><div class="inline-project-copy"><span class="label">O próximo passo é seu</span><h2 id="inline-project-heading">Vamos criar seu site?</h2><p>Gostou da proposta? Preencha o cadastro para que um desenvolvedor da Bside entre em contato e alinhe com você o início do projeto.</p></div><div class="project-inline-card" aria-labelledby="contact-title">
+<!-- Portfólio inerte até a inclusão de projetos reais e autorizados. -->
+<template id="portfolio-template">
+  <section class="band" id="portfolio" aria-labelledby="portfolio-heading">
+    <div class="wrap">
+      <h2 id="portfolio-heading">Sites que já criamos</h2>
+      <div class="grid three">
+        <!-- TODO caso 1: adicionar imagem em assets/caso-1.jpg, nome e URL real. -->
+        <article><img loading="lazy"><h3></h3><a>Ver site ↗</a></article>
+        <!-- TODO caso 2: adicionar imagem em assets/caso-2.jpg, nome e URL real. -->
+        <article><img loading="lazy"><h3></h3><a>Ver site ↗</a></article>
+        <!-- TODO caso 3: adicionar imagem em assets/caso-3.jpg, nome e URL real. -->
+        <article><img loading="lazy"><h3></h3><a>Ver site ↗</a></article>
+      </div>
+    </div>
+  </section>
+</template>
+<section class="band cream lean-benefits" id="estrutura"><div class="wrap"><span class="label">Mais oportunidades para sua clínica</span><h2>Seus próximos pacientes já estão pesquisando</h2><p class="intro">Quem conhece seu trabalho pelo Instagram também pode pesquisar no Google. Mostre seus procedimentos, sua experiência e seus diferenciais para que o preço não seja o único critério de escolha.</p><div class="discovery-paths" aria-label="Exemplos de como pacientes pesquisam"><article class="discovery-path" data-search-story><div class="discovery-heading"><span class="discovery-channel">Google e Maps · simulação</span><button class="discovery-replay" type="button" aria-label="Repetir busca local" title="Repetir simulação" hidden><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div><div class="discovery-screen"><p class="discovery-query"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><span class="typed-copy " data-type-text><span class="typed-full">Harmonização facial perto de mim</span><span class="typed-visible" aria-hidden="true"></span></span></p><div class="discovery-result local-result" data-type-result><span class="discovery-result-kicker">Exemplo de resultado local</span><strong>Sua clínica de estética</strong><span class="typed-copy " data-type-text><span class="typed-full">Conheça os procedimentos e encontre o endereço e contato no site.</span><span class="typed-visible" aria-hidden="true"></span></span><span class="discovery-result-link">Site profissional · localização · contato</span></div></div><p>SEO local para facilitar a descoberta dos seus procedimentos na sua região.</p></article><article class="discovery-path" data-search-story><div class="discovery-heading"><span class="discovery-channel">ChatGPT e Meta AI · simulação</span><button class="discovery-replay" type="button" aria-label="Repetir busca com IA" title="Repetir simulação" hidden><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div><div class="discovery-screen discovery-ai"><p class="discovery-query"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></svg><span class="typed-copy " data-type-text><span class="typed-full">Onde fazer preenchimento labial na minha cidade?</span><span class="typed-visible" aria-hidden="true"></span></span></p><div class="discovery-result ai-result" data-type-result><span class="discovery-result-kicker">✦ Exemplo de resposta com IA</span><span class="typed-copy " data-type-text><span class="typed-full">Você pode consultar clínicas da sua região e comparar procedimentos, localização e informações de atendimento em seus sites.</span><span class="typed-visible" aria-hidden="true"></span></span></div></div><p>Conteúdo estruturado para que mecanismos de busca com IA possam entender seus serviços.</p></article></div><div class="lean-benefit-grid compact-benefit-rail" id="beneficios-rail" aria-label="Benefícios do seu site" tabindex="0"><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="15" height="13" rx="2"/><rect x="15" y="10" width="7" height="11" rx="1.5"/><path d="M7 20h5"/></svg></div><div><h3>Valorize seus diferenciais</h3><p>Apresente seus procedimentos, formação e identidade profissional para ajudar o paciente a escolher além do preço.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></div><div><h3>Atraia contatos pelas buscas</h3><p>SEO técnico e local e preparação para buscas com IA ajudam as pessoas a descobrir seus serviços.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 1-8 8H8l-5 3 1.5-5A8 8 0 1 1 20 11Z"/><path d="M8 10h7m-7 4h5"/></svg></div><div><h3>Transforme visitas em oportunidades</h3><p>Facilite o contato de quem chega pelo Google, pelo Instagram ou por anúncios com acesso ao WhatsApp ou ao formulário.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 15l5-5 4 3 5-7"/></svg></div><div><h3>Entenda de onde vêm seus contatos</h3><p>Prepare a mensuração de visitas e contatos para identificar os canais que geram oportunidades.</p></div></article><article class="lean-benefit" id="prova"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg></div><div><h3>Rápido e fácil de navegar</h3><p>Layout mobile-first, imagens otimizadas e revisão de desempenho no PageSpeed antes da entrega.</p></div></article><article class="lean-benefit benefit-security" id="seguranca"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/></svg></div><div><h3>Segurança desde o início</h3><p>Conexão segura, cuidado com os dados e revisão técnica antes de publicar. Não basta colocar uma página no ar.</p><a class="benefit-proof-link" href="https://owasp.org/projects/asvs/" target="_blank" rel="noopener noreferrer">Referência técnica ↗</a></div></article></div><div class="benefit-controls" aria-label="Navegação dos benefícios"><div class="benefit-status"><strong id="benefit-count" aria-live="polite">01 / 06</strong><span class="benefit-hint">Deslize para ver mais</span></div><div class="benefit-arrows"><button type="button" id="benefit-prev" aria-label="Benefício anterior" aria-controls="beneficios-rail">←</button><button type="button" id="benefit-next" aria-label="Próximo benefício" aria-controls="beneficios-rail">→</button></div></div><div class="journey-cta"><a class="btn" href="#atendimento">Quero meu site ↗</a></div></div></section>
+
+<section class="band cream lean-process" id="processo"><div class="wrap"><span class="label">Simples e online</span><h2>Do pedido à publicação.</h2><ol class="lean-steps process-timeline"><li><div class="timeline-marker"><span class="timeline-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 9h18M7 15h3"/></svg></span><span class="timeline-number" aria-hidden="true">01</span></div><div class="timeline-copy"><span class="timeline-phase">Início</span><h3>Contrate</h3><p>Receba as condições e escolha como pagar.</p></div></li><li><div class="timeline-marker"><span class="timeline-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 9h6m-6 4h6m-6 4h4"/></svg></span><span class="timeline-number" aria-hidden="true">02</span></div><div class="timeline-copy"><span class="timeline-phase">Preparação</span><h3>Conte sobre seu trabalho</h3><p>Responda ao questionário e envie os materiais.</p></div></li><li><div class="timeline-marker"><span class="timeline-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V3m0 1c3-3 5 3 8 0s5 3 8 0v11c-3 3-5-3-8 0s-5-3-8 0"/><path d="M12 4v5m0 2v4m-4-1V9m8 0V5"/></svg></span><span class="timeline-number" aria-hidden="true">03</span></div><div class="timeline-copy"><span class="timeline-phase">Linha de chegada</span><h3>Aprove seu site</h3><p>Apresentamos em até <strong>7 dias úteis</strong> após contratação, pagamento inicial e materiais completos. Publicamos após aprovação e quitação.</p></div></li></ol><div class="journey-cta"><a class="btn" href="#atendimento">Quero meu site ↗</a></div></div></section>
+<section class="band lean-offer" id="oferta"><div class="wrap offer"><div class="lean-offer-top"><div><span class="label">Sua presença digital completa</span><h2>Seu site pronto. Nós cuidamos de tudo.</h2><p>Sem mensalidade obrigatória no primeiro ano.</p></div><div class="lean-price"><strong class="price">R$ 699</strong><span>À vista no Pix ou parcelado no cartão</span><span class="lean-price-deadline">Apresentação em até 7 dias úteis</span></div></div><div class="lean-offer-grid"><div><h3>O que está incluso</h3><ul class="checks"><li>Site personalizado de uma página, para celular e computador</li><li>SEO técnico e local, preparação para buscas com IA (GEO) e captação por formulário ou WhatsApp</li><li>Estrutura de mensuração com GA4, Meta Pixel e UTMs, conforme acessos e consentimento</li><li>Domínio .com.br disponível em seu nome, hospedagem e SSL por 12 meses</li><li>Revisão técnica de segurança</li><li>Uma rodada de ajustes antes da publicação</li><li>Uma rodada de pequenas atualizações nos primeiros 30 dias após publicar</li></ul></div><div class="lean-bonuses"><h3>+ 3 bônus inclusos</h3><ul class="checks"><li><strong>Kit Google Meu Negócio</strong><span>Textos e guia para criar e melhorar sua presença no Google Maps.</span></li><li><strong>Textos estratégicos</strong><span>Apresentação profissional dos seus serviços.</span></li><li><strong>Backup de contatos</strong><span>Registros do formulário em planilha.</span></li></ul></div></div><a class="btn lean-offer-cta" href="#atendimento">Quero iniciar meu projeto ↗</a><p class="lean-offer-note">Cadastro sem cobrança. Condições de parcelamento e renovação informadas antes de contratar. Renovação opcional, sem cobrança automática.</p></div></section>
+<section class="band" id="atendimento" aria-labelledby="inline-project-heading"><div class="wrap inline-project-layout"><div class="inline-project-copy"><span class="label">O próximo passo é seu</span><h2 id="inline-project-heading">Vamos criar seu site?</h2><p>São 3 etapas rápidas. Depois, um desenvolvedor da Bside fala com você pelo canal escolhido para alinhar o início, formalizar a contratação e orientar o pagamento.</p></div><div class="project-inline-card" aria-labelledby="contact-title">
   <div class="project-header"><div><h3 id="contact-title">Iniciar meu projeto</h3></div><span class="form-time">Cadastro rápido</span></div>
-  <p class="project-intro" id="contact-note">Confirme sua intenção e escolha como prefere receber nosso contato. Sem cobrança neste cadastro.</p><div class="trust-line form-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/></svg><span>Não solicitamos cartão, senha ou dados de pacientes.</span></div>
+  <p class="project-intro" id="contact-note">Confirme seu momento e escolha como prefere receber nosso contato. Sem cobrança neste cadastro.</p><div class="trust-line form-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/></svg><span>Não solicitamos cartão, senha ou dados de pacientes.</span></div>
   <p id="preview-notice" class="preview-notice" hidden>Prévia de teste: utilize dados fictícios. A integração de recebimento ainda não está ativa.</p>
   <form id="contact-form" method="post" aria-describedby="contact-note">
     <div id="project-steps">
-      <div class="project-progress"><span id="project-step-title">Seu projeto</span><span id="project-step-count" aria-live="polite">Etapa 1 de 5</span></div>
-      <progress id="project-progress" value="1" max="5" aria-label="Progresso do formulário"></progress>
-      <fieldset data-project-step><legend tabindex="-1">Vamos dar o primeiro passo?</legend><div class="project-start-offer"><span>Seu site personalizado</span><strong>R$ 699 <small>à vista no Pix</small></strong><p>SEO local, preparação para buscas com IA, domínio .com.br disponível e hospedagem por 12 meses. Cartão com possibilidade de parcelamento.</p></div>
+      <div class="project-progress"><span id="project-step-title">Seu projeto</span><span id="project-step-count" aria-live="polite">Etapa 1 de 3</span></div>
+      <progress id="project-progress" value="1" max="3" aria-label="Progresso do formulário"></progress>
+      <fieldset data-project-step><legend tabindex="-1">Em que momento você está?</legend>
+        <p class="project-offer-reminder"><strong>R$ 699 à vista</strong> · site personalizado, SEO local, preparação para buscas com IA, domínio e hospedagem no 1º ano.</p>
         <div class="choice-list">
-          <label class="choice"><input type="radio" name="intencao" value="ready_now" required><span><strong>Quero iniciar meu site</strong><small>Gostei da proposta e quero alinhar a contratação e o início do projeto.</small></span></label>
-          <label class="choice"><input type="radio" name="intencao" value="next_weeks"><span><strong>Quero começar nas próximas semanas</strong><small>Gostei da proposta, mas ainda estou organizando o início.</small></span></label>
+          <label class="choice"><input type="radio" name="intencao" value="ready_now" required><span><strong>Quero iniciar meu site</strong><small>Entendi a proposta e o investimento e quero alinhar a contratação.</small></span></label>
+          <label class="choice"><input type="radio" name="intencao" value="next_weeks"><span><strong>Quero começar nas próximas semanas</strong><small>Entendi a proposta, mas ainda estou organizando o início.</small></span></label>
           <label class="choice"><input type="radio" name="intencao" value="exploring"><span><strong>Ainda estou avaliando</strong><small>Preciso esclarecer dúvidas antes de decidir.</small></span></label>
         </div>
-        </fieldset>
-      <fieldset data-project-step hidden><legend tabindex="-1" id="site-question">Você já tem um site profissional?</legend>
+        <p id="site-question" class="project-optional-question">Você já tem um site? <small class="optional">(opcional)</small></p>
         <div class="choice-list compact-choices" role="group" aria-labelledby="site-question">
-          <label class="choice"><input type="radio" name="tem_site" value="no" required><span><strong>Ainda não tenho</strong><small>Quero construir minha presença digital.</small></span></label>
+          <label class="choice"><input type="radio" name="tem_site" value="no"><span><strong>Ainda não tenho</strong><small>Quero construir minha presença digital.</small></span></label>
           <label class="choice"><input type="radio" name="tem_site" value="yes"><span><strong>Já tenho um site</strong><small>Quero melhorar ou substituir o atual.</small></span></label>
         </div>
       </fieldset>
@@ -1299,11 +1255,9 @@ header{background:#15110e}
         <label class="field-label contact-field" data-contact="email" hidden>Seu e-mail<input name="email" type="email" autocomplete="email" maxlength="160" placeholder="seu@email.com" disabled></label>
         <label class="field-label contact-field" data-contact="direct" hidden>Seu Instagram<input name="instagram" maxlength="31" autocomplete="off" placeholder="@seuperfil" disabled></label>
         <p class="field-hint">Pedimos apenas o contato do canal escolhido.</p>
-      </fieldset>
-      <fieldset data-project-step hidden><legend tabindex="-1">Tudo certo para o próximo passo?</legend>
         <div class="project-recap"><span class="label">Seu setup de presença digital</span><strong>R$ 699</strong><small>À vista no Pix ou parcelado no cartão · domínio .com.br disponível e hospedagem inclusos no primeiro ano.</small><dl id="project-summary"></dl></div>
         <div class="project-next-expectation"><strong id="project-next-expectation-title">O que acontece agora?</strong><p id="project-next-expectation-text">Nosso desenvolvedor vai entrar em contato pelo canal escolhido para alinhar o início, formalizar a contratação e orientar o pagamento e o envio dos materiais.</p></div><label class="project-ack"><input type="checkbox" name="ciencia_proposta" required><span id="project-ack-text">Entendi a proposta, o investimento e os próximos passos. Quero receber o contato da Bside para iniciar meu projeto.</span></label><p class="field-hint">Este cadastro não confirma a compra, não gera cobrança e não substitui a formalização da contratação.</p>
-        <p class="field-hint">Os dados serão utilizados para responder à sua solicitação pelo canal escolhido. <button type="button" class="text-button" id="show-privacy">Veja como tratamos seus dados.</button></p>
+        <p class="field-hint">Os dados serão utilizados para responder à sua solicitação pelo canal escolhido. <button type="button" class="text-button" id="show-privacy" aria-controls="privacy-inline" aria-expanded="false">Veja como tratamos seus dados.</button></p>
         <div id="privacy-inline" class="privacy-inline" hidden><p>Informações desta solicitação: nome, perfil profissional ou empresa (se informado), momento do projeto, situação do site, canal e contato escolhido. Finalidade: responder à solicitação, qualificar e organizar o atendimento. Não informe dados de pacientes. A prévia não transmite informações enquanto a integração estiver desativada.</p></div>
       </fieldset>
       <p id="status" role="status" aria-live="polite"></p>
@@ -1313,11 +1267,11 @@ header{background:#15110e}
   </form>
 </div>
 </div></section>
-<section class="band cream lean-process" id="processo"><div class="wrap"><span class="label">Simples e online</span><h2>Do pedido à publicação.</h2><ol class="lean-steps process-timeline"><li><div class="timeline-marker"><span class="timeline-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 9h18M7 15h3"/></svg></span><span class="timeline-number" aria-hidden="true">01</span></div><div class="timeline-copy"><span class="timeline-phase">Início</span><h3>Contrate</h3><p>Receba as condições e escolha como pagar.</p></div></li><li><div class="timeline-marker"><span class="timeline-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 9h6m-6 4h6m-6 4h4"/></svg></span><span class="timeline-number" aria-hidden="true">02</span></div><div class="timeline-copy"><span class="timeline-phase">Preparação</span><h3>Conte sobre seu trabalho</h3><p>Responda ao questionário e envie os materiais.</p></div></li><li><div class="timeline-marker"><span class="timeline-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V3m0 1c3-3 5 3 8 0s5 3 8 0v11c-3 3-5-3-8 0s-5-3-8 0"/><path d="M12 4v5m0 2v4m-4-1V9m8 0V5"/></svg></span><span class="timeline-number" aria-hidden="true">03</span></div><div class="timeline-copy"><span class="timeline-phase">Linha de chegada</span><h3>Aprove seu site</h3><p>Apresentamos em até <strong>7 dias úteis</strong> após contratação, pagamento inicial e materiais completos. Publicamos após aprovação e quitação.</p></div></li></ol><div class="journey-cta"><a class="btn" href="#atendimento">Quero meu site ↗</a></div></div></section>
-<section class="band cream" id="faq"><div class="wrap"><span class="label">Antes de contratar</span><h2>Perguntas frequentes</h2><div class="faq lean-faq"><details><summary>Preciso ter clínica ou já ter um site?</summary><p>Não. Atendemos profissionais autônomos, espaços compartilhados e clínicas. Criamos seu primeiro site ou uma nova versão do atual, conforme o escopo e os acessos disponíveis.</p></details><details><summary>Como pago e quando começa o projeto?</summary><p>R$ 699 à vista no Pix ou pagamento integral via link InfinitePay no cartão, com possibilidade de parcelamento. O total e as condições são informados antes do pagamento. A produção começa após formalização, pagamento inicial e envio de todas as informações e materiais.</p></details><details><summary>O domínio e a hospedagem estão inclusos?</summary><p>Sim. Um domínio padrão .com.br disponível, registrado em seu CPF ou CNPJ por 12 meses, e hospedagem com HTTPS por 12 meses após publicação. Se já possui domínio, configuramos o existente com sua autorização. Outros registros e custos especiais são avaliados separadamente.</p></details><details><summary>Depois do primeiro ano, tenho que pagar mensalidade?</summary><p>Não há renovação automática. Informamos o valor da renovação antes da contratação. Após a quitação, você pode solicitar os arquivos para migrar seu site conforme as condições contratadas. Se não renovar nem migrar, a hospedagem será encerrada; o domínio precisa ser renovado para continuar ativo.</p></details><details><summary>Qual o prazo e quantos ajustes posso pedir?</summary><p>Até 7 dias úteis para apresentação após formalização, pagamento inicial e materiais completos. Incluímos uma rodada consolidada de ajustes antes de publicar e uma rodada de pequenas mudanças de textos, fotos ou contatos nos primeiros 30 dias após publicar. Mudanças estruturais, funcionalidades e pedidos extras são orçados à parte. Correções de falhas seguem as garantias aplicáveis.</p></details><details><summary>Preciso escrever textos ou configurar o Google?</summary><p>Não precisa escrever os textos: fazemos isso a partir das suas informações. O kit Google Meu Negócio inclui textos e orientações; você realiza a criação e verificação do perfil seguindo nosso guia. A visibilidade no Google e em buscas com IA depende das plataformas.</p></details><details><summary>Meu site pode atrair pacientes pelo Google e pelas IAs?</summary><p>Sim, ele é preparado para facilitar a descoberta dos seus serviços em buscas orgânicas. Aplicamos SEO técnico e local e estruturamos o conteúdo para mecanismos de busca com IA. A classificação depende de fatores como concorrência, relevância e localização; não garantimos posições, recomendações ou volume de contatos. Gestão contínua de SEO e anúncios não está incluída neste setup.</p></details><details><summary>Posso usar o site para anúncios e mostrar meus procedimentos?</summary><p>Sim. Configuramos a medição permitida conforme acessos, consentimento e políticas. Fotos, informações e alegações precisam ser autorizadas e verificadas pelo responsável técnico conforme as normas profissionais. Não usamos resultados fictícios como reais. Integrações especiais com CRM são avaliadas à parte.</p></details><details><summary>Como vocês cuidam da segurança?</summary><p>Usamos HTTPS, solicitamos apenas dados necessários, protegemos senhas e acessos e revisamos o site antes da entrega. Integrações previstas são verificadas no servidor. Seguimos referências da OWASP, sem alegar certificação, teste de invasão ou garantia absoluta contra incidentes.</p></details></div><a class="btn faq-final" href="#atendimento">Iniciar meu projeto ↗</a></div></section>
+
+<section class="band cream" id="faq"><div class="wrap"><span class="label">Antes de contratar</span><h2>Perguntas frequentes</h2><div class="faq lean-faq"><details><summary>Já tenho Instagram. Por que ter um site?</summary><p>O Instagram mostra seu dia a dia; o site reúne seus procedimentos, localização e contato em um endereço próprio, preparado para quem pesquisa no Google, no Maps e em buscas com IA. Ele também serve como link da bio e destino dos seus anúncios. Os dois se complementam. A visibilidade depende dos critérios de cada plataforma.</p></details><details><summary>Preciso ter clínica ou já ter um site?</summary><p>Não. Atendemos profissionais autônomos, espaços compartilhados e clínicas. Criamos seu primeiro site ou uma nova versão do atual, conforme o escopo e os acessos disponíveis.</p></details><details><summary>Como pago e quando começa o projeto?</summary><p>R$ 699 à vista no Pix ou pagamento integral via link InfinitePay no cartão, com possibilidade de parcelamento. O total e as condições são informados antes do pagamento. A produção começa após formalização, pagamento inicial e envio de todas as informações e materiais.</p></details><details><summary>O domínio e a hospedagem estão inclusos?</summary><p>Sim. Um domínio padrão .com.br disponível, registrado em seu CPF ou CNPJ por 12 meses, e hospedagem com HTTPS por 12 meses após publicação. Se já possui domínio, configuramos o existente com sua autorização. Outros registros e custos especiais são avaliados separadamente.</p></details><details><summary>Depois do primeiro ano, tenho que pagar mensalidade?</summary><p>Não há renovação automática. Informamos o valor da renovação antes da contratação. Após a quitação, você pode solicitar os arquivos para migrar seu site conforme as condições contratadas. Se não renovar nem migrar, a hospedagem será encerrada; o domínio precisa ser renovado para continuar ativo.</p></details><details><summary>Qual o prazo e quantos ajustes posso pedir?</summary><p>Até 7 dias úteis para apresentação após formalização, pagamento inicial e materiais completos. Incluímos uma rodada consolidada de ajustes antes de publicar e uma rodada de pequenas mudanças de textos, fotos ou contatos nos primeiros 30 dias após publicar. Mudanças estruturais, funcionalidades e pedidos extras são orçados à parte. Correções de falhas seguem as garantias aplicáveis.</p></details><details><summary>Preciso escrever textos ou configurar o Google?</summary><p>Não precisa escrever os textos: fazemos isso a partir das suas informações. O kit Google Meu Negócio inclui textos e orientações; você realiza a criação e verificação do perfil seguindo nosso guia. A visibilidade no Google e em buscas com IA depende das plataformas.</p></details><details><summary>Meu site pode atrair pacientes pelo Google e pelas IAs?</summary><p>Sim, ele é preparado para facilitar a descoberta dos seus serviços em buscas orgânicas. Aplicamos SEO técnico e local e estruturamos o conteúdo para mecanismos de busca com IA. A classificação depende de fatores como concorrência, relevância e localização; não garantimos posições, recomendações ou volume de contatos. Gestão contínua de SEO e anúncios não está incluída neste setup.</p></details><details><summary>Posso usar o site para anúncios e mostrar meus procedimentos?</summary><p>Sim. Configuramos a medição permitida conforme acessos, consentimento e políticas. Fotos, informações e alegações precisam ser autorizadas e verificadas pelo responsável técnico conforme as normas profissionais. Não usamos resultados fictícios como reais. Integrações especiais com CRM são avaliadas à parte.</p></details><details><summary>Como vocês cuidam da segurança?</summary><p>Usamos HTTPS, solicitamos apenas dados necessários, protegemos senhas e acessos e revisamos o site antes da entrega. Integrações previstas são verificadas no servidor. Seguimos referências da OWASP, sem alegar certificação, teste de invasão ou garantia absoluta contra incidentes.</p></details></div><a class="btn faq-final" href="#atendimento">Iniciar meu projeto ↗</a></div></section>
 </main>
 
-<footer><div class="wrap"><a class="brand brand-full footer-brand" href="#top" aria-label="Bside Assessoria, início da página"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 751 444" width="751" height="444" class="official-logo" aria-hidden="true" focusable="false"><path fill="#AE7C3C" fill-rule="evenodd" d="M728,404 714,439 718,439 722,431 739,431 743,439 747,439 733,404ZM730,410 732,411 737,427 723,426ZM703,404 703,439 707,439 707,404ZM668,404 668,439 671,439 672,426 680,426 689,439 694,439 685,427 693,419 693,411 691,407 686,404ZM671,408 684,407 689,411 689,418 685,422 673,423 671,421ZM525,404 525,439 547,439 547,436 529,435 530,423 545,423 545,419 530,419 529,408 546,407 546,404ZM432,404 418,439 422,439 426,431 443,431 446,438 451,439 437,405ZM434,410 441,424 440,427 427,426ZM633,404 623,413 623,429 625,433 633,439 647,439 657,430 659,421 658,415 648,404ZM635,407 645,407 649,409 654,416 654,427 644,436 632,434 626,426 626,416 629,411ZM596,403 589,409 590,418 606,424 610,427 611,431 606,436 598,436 592,431 592,429 588,429 590,435 596,439 608,439 614,434 614,426 608,421 595,417 592,411 600,406 607,408 610,413 614,413 614,411 608,404ZM560,404 555,410 556,417 563,422 574,425 577,428 577,432 572,436 562,435 558,429 555,429 555,432 562,439 575,439 581,433 580,425 574,421 563,418 559,414 559,410 567,406 574,408 577,413 580,413 580,410 572,403ZM498,403 493,405 490,409 490,416 498,422 509,425 512,432 507,436 499,436 493,429 489,429 493,437 506,440 514,436 516,428 511,422 496,417 494,415 494,410 497,407 503,406 507,407 511,413 515,413 514,408 507,403ZM464,403 457,408 457,417 462,421 475,425 478,428 478,433 474,436 466,436 461,433 460,429 456,429 456,432 463,439 476,439 482,433 481,425 473,420 464,418 460,414 460,411 462,408 468,406 475,408 478,413 482,413 481,409 476,404ZM674,271 674,379 684,377 732,377 733,379 746,377 746,368 734,370 732,375 687,374 687,326 689,324 730,315 723,314 701,321 688,323 687,274 732,273 733,284 746,282 746,269 737,271 688,271 687,269ZM560,271 560,379 570,377 608,379 621,376 634,369 647,354 653,336 653,310 645,290 631,277 613,270 570,269ZM575,270 602,271 616,276 630,288 638,303 640,312 640,336 638,346 629,365 614,376 598,378 576,376 573,374 573,272ZM535,269 522,271 522,379 535,377ZM421,276 414,284 412,290 412,302 416,309 429,316 463,321 475,326 486,336 490,350 488,360 481,370 473,375 461,378 448,377 435,372 429,368 417,354 412,362 419,369 430,375 448,379 478,378 492,373 499,366 503,354 503,345 499,336 491,329 481,324 468,320 446,317 433,312 425,302 425,291 434,277 447,271 459,270 474,273 483,278 491,286 498,278 484,272 468,269 437,270ZM3,12 3,422 52,414 145,422 205,422 246,419 279,414 311,405 330,397 355,380 372,359 378,347 384,327 386,313 386,285 381,258 370,233 361,220 348,207 331,195 292,179 313,171 327,161 337,149 346,130 351,103 350,81 345,63 334,45 319,31 296,18 268,9 238,4 54,3ZM311,222 324,245 330,264 334,297 333,313 328,335 321,351 311,366 290,386 261,402 238,409 207,414 169,415 65,407 57,406 55,404 56,216 96,210 193,184 217,181 241,181 256,184 276,192 294,204ZM55,13 57,11 208,11 236,16 260,26 270,33 284,47 293,63 297,77 297,110 293,126 287,139 271,158 264,163 245,171 195,176 163,183 92,203 56,208Z"/></svg></a><p class="small">Marketing, tecnologia e presença digital</p><button class="btn outline" type="button" data-open="termos">Privacidade e termos</button></div></footer>
+<footer id="rodape"><div class="wrap"><a class="brand brand-full footer-brand" href="#top" aria-label="Bside Assessoria, início da página"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 751 444" width="751" height="444" class="official-logo" aria-hidden="true" focusable="false"><path fill="#AE7C3C" fill-rule="evenodd" d="M728,404 714,439 718,439 722,431 739,431 743,439 747,439 733,404ZM730,410 732,411 737,427 723,426ZM703,404 703,439 707,439 707,404ZM668,404 668,439 671,439 672,426 680,426 689,439 694,439 685,427 693,419 693,411 691,407 686,404ZM671,408 684,407 689,411 689,418 685,422 673,423 671,421ZM525,404 525,439 547,439 547,436 529,435 530,423 545,423 545,419 530,419 529,408 546,407 546,404ZM432,404 418,439 422,439 426,431 443,431 446,438 451,439 437,405ZM434,410 441,424 440,427 427,426ZM633,404 623,413 623,429 625,433 633,439 647,439 657,430 659,421 658,415 648,404ZM635,407 645,407 649,409 654,416 654,427 644,436 632,434 626,426 626,416 629,411ZM596,403 589,409 590,418 606,424 610,427 611,431 606,436 598,436 592,431 592,429 588,429 590,435 596,439 608,439 614,434 614,426 608,421 595,417 592,411 600,406 607,408 610,413 614,413 614,411 608,404ZM560,404 555,410 556,417 563,422 574,425 577,428 577,432 572,436 562,435 558,429 555,429 555,432 562,439 575,439 581,433 580,425 574,421 563,418 559,414 559,410 567,406 574,408 577,413 580,413 580,410 572,403ZM498,403 493,405 490,409 490,416 498,422 509,425 512,432 507,436 499,436 493,429 489,429 493,437 506,440 514,436 516,428 511,422 496,417 494,415 494,410 497,407 503,406 507,407 511,413 515,413 514,408 507,403ZM464,403 457,408 457,417 462,421 475,425 478,428 478,433 474,436 466,436 461,433 460,429 456,429 456,432 463,439 476,439 482,433 481,425 473,420 464,418 460,414 460,411 462,408 468,406 475,408 478,413 482,413 481,409 476,404ZM674,271 674,379 684,377 732,377 733,379 746,377 746,368 734,370 732,375 687,374 687,326 689,324 730,315 723,314 701,321 688,323 687,274 732,273 733,284 746,282 746,269 737,271 688,271 687,269ZM560,271 560,379 570,377 608,379 621,376 634,369 647,354 653,336 653,310 645,290 631,277 613,270 570,269ZM575,270 602,271 616,276 630,288 638,303 640,312 640,336 638,346 629,365 614,376 598,378 576,376 573,374 573,272ZM535,269 522,271 522,379 535,377ZM421,276 414,284 412,290 412,302 416,309 429,316 463,321 475,326 486,336 490,350 488,360 481,370 473,375 461,378 448,377 435,372 429,368 417,354 412,362 419,369 430,375 448,379 478,378 492,373 499,366 503,354 503,345 499,336 491,329 481,324 468,320 446,317 433,312 425,302 425,291 434,277 447,271 459,270 474,273 483,278 491,286 498,278 484,272 468,269 437,270ZM3,12 3,422 52,414 145,422 205,422 246,419 279,414 311,405 330,397 355,380 372,359 378,347 384,327 386,313 386,285 381,258 370,233 361,220 348,207 331,195 292,179 313,171 327,161 337,149 346,130 351,103 350,81 345,63 334,45 319,31 296,18 268,9 238,4 54,3ZM311,222 324,245 330,264 334,297 333,313 328,335 321,351 311,366 290,386 261,402 238,409 207,414 169,415 65,407 57,406 55,404 56,216 96,210 193,184 217,181 241,181 256,184 276,192 294,204ZM55,13 57,11 208,11 236,16 260,26 270,33 284,47 293,63 297,77 297,110 293,126 287,139 271,158 264,163 245,171 195,176 163,183 92,203 56,208Z"/></svg></a><p class="small">Marketing, tecnologia e presença digital</p><p class="small">Os exemplos de busca são simulações. A visibilidade depende dos critérios de cada plataforma e da concorrência.</p><button class="btn outline" type="button" data-open="termos">Privacidade e termos</button></div><div class="wrap"><small>CNPJ 04.864.626/0001-43</small></div></footer>
 <aside class="sticky" aria-label="Oferta Bside" hidden><strong>R$ 699</strong><a class="btn" href="#atendimento">Iniciar meu projeto ↗</a></aside>
 <dialog id="termos" aria-labelledby="terms-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><h2 id="terms-title">Privacidade e solicitação de projeto</h2><p><strong>Uso dos dados:</strong> o formulário foi projetado para receber somente os dados necessários para responder ao pedido, identificar o momento da contratação e organizar o início do projeto.</p><p><strong>Dados solicitados:</strong> nome, perfil profissional ou nome da empresa (opcional), situação do site, intenção e contato no canal escolhido. Não informe dados de saúde, dados de pacientes ou informações de cartão.</p><p><strong>Medição de visitas:</strong> a origem da visita poderá ser registrada para avaliação comercial. Os campos do formulário não devem ser enviados a plataformas de publicidade. O rastreamento não está ativo nesta prévia.</p><p><strong>Contratação:</strong> o cadastro solicita contato, não confirma pagamento ou compra. A Bside apresentará o contrato, as condições de pagamento e os valores de renovação antes da contratação. O desenvolvimento começa após a formalização, o pagamento inicial acordado e o envio dos materiais. A publicação e a entrega definitiva dependem de aprovação e quitação integral.</p><p><strong>Status:</strong> este aviso informa o funcionamento da prévia; a política definitiva de privacidade, a identificação legal, o canal de direitos dos titulares e as condições de contratação serão publicados antes da abertura da captação real.</p></dialog>
 <script src="assets/commerce.js"></script>
@@ -1328,8 +1282,8 @@ let offerFrame = 0;
 function refreshOfferBar() {
   const box = offer.getBoundingClientRect();
   const formBox = document.querySelector('#atendimento').getBoundingClientRect();
-  const heroBox = document.querySelector('.lean-hero').getBoundingClientRect();
-  offerBar.hidden = heroBox.bottom > innerHeight * .18 || box.top < innerHeight * .9 || formBox.top < innerHeight;
+  const heroBox = document.querySelector('.opening-hero').getBoundingClientRect();
+  offerBar.hidden = heroBox.bottom > 0 || box.top < innerHeight * .9 || formBox.top < innerHeight;
   offerFrame = 0;
 }
 function scheduleOfferBar() {
@@ -1341,14 +1295,14 @@ addEventListener('hashchange', scheduleOfferBar);
 addEventListener('load', refreshOfferBar);
 refreshOfferBar();
 const contactForm = document.querySelector('#contact-form');
-const projectSection = document.querySelector('#atendimento');
 const statusMessage = document.querySelector('#status');
 const projectSteps = Array.from(contactForm.querySelectorAll('[data-project-step]'));
 const projectNext = document.querySelector('#project-next');
 const projectBack = document.querySelector('#project-back');
 const projectProgress = document.querySelector('#project-progress');
-const projectStepNames = ['Seu momento','Seu site','Sobre você','Seu contato','Confirmação'];
+const projectStepNames = ['Seu momento','Sobre você','Contato e confirmação'];
 const intentLabels = {ready_now:'Quero iniciar meu site',next_weeks:'Nas próximas semanas',exploring:'Ainda estou avaliando'};
+const siteLabels = {yes:'Já tenho um site',no:'Ainda não tenho'};
 const channelLabels = {whatsapp:'WhatsApp',email:'E-mail',direct:'Instagram Direct',phone:'Ligação'};
 let projectIndex=0,returnFocus,sending=false;
 function chosen(name){return contactForm.querySelector('input[name="'+name+'"]:checked')?.value||'';}
@@ -1372,10 +1326,9 @@ function projectData(){
 }
 function renderSummary(){
   const data=projectData();const dl=document.querySelector('#project-summary');
-  const pairs=[['Nome',data.nome],['Perfil ou empresa',data.clinica||'Não informado'],['Momento',intentLabels[data.intencao]||''],['Site atual',data.tem_site==='yes'?'Já tenho um site':'Ainda não tenho'],['Canal',channelLabels[data.canal]||''],['Contato',data.contato]];
-  const ack=contactForm.querySelector('[name="ciencia_proposta"]');ack.checked=false;
+  const pairs=[['Nome',data.nome],['Perfil ou empresa',data.clinica||'Não informado'],['Momento',intentLabels[data.intencao]||''],['Site atual',siteLabels[data.tem_site]||'Não informado'],['Canal',channelLabels[data.canal]||''],['Contato',data.contato]];
   document.querySelector('#project-ack-text').textContent=data.intencao==='ready_now'?'Entendi a proposta, o investimento e os próximos passos. Quero receber o contato da Bside para iniciar meu projeto.':data.intencao==='next_weeks'?'Entendi a proposta e o investimento. Quero receber o contato da Bside para planejar o início do projeto.':'Entendi a proposta e o investimento. Quero receber o contato da Bside para esclarecer minhas dúvidas.';
-  document.querySelector('#project-next-expectation-text').textContent=data.intencao==='ready_now'?'Nosso desenvolvedor vai entrar em contato por '+channelLabels[data.canal]+' para alinhar o início, formalizar a contratação e orientar o pagamento e o envio dos materiais.':data.intencao==='next_weeks'?'A Bside entrará em contato por '+channelLabels[data.canal]+' para alinhar quando podemos iniciar seu projeto.':'A Bside entrará em contato por '+channelLabels[data.canal]+' para esclarecer suas dúvidas sobre a proposta.';
+  document.querySelector('#project-next-expectation-text').textContent=!data.canal?'A Bside vai entrar em contato pelo canal que você escolher.':data.intencao==='ready_now'?'Nosso desenvolvedor vai entrar em contato por '+channelLabels[data.canal]+' para alinhar o início, formalizar a contratação e orientar o pagamento e o envio dos materiais.':data.intencao==='next_weeks'?'A Bside entrará em contato por '+channelLabels[data.canal]+' para alinhar quando podemos iniciar seu projeto.':'A Bside entrará em contato por '+channelLabels[data.canal]+' para esclarecer suas dúvidas sobre a proposta.';
   dl.replaceChildren();
   pairs.forEach(([label,value])=>{const dt=document.createElement('dt');dt.textContent=label;const dd=document.createElement('dd');dd.textContent=value;dl.append(dt,dd);});
 }
@@ -1386,22 +1339,35 @@ function showProjectStep(index,focus=true){
   document.querySelector('#project-step-count').textContent='Etapa '+(index+1)+' de '+projectSteps.length;
   projectBack.hidden=index===0;projectNext.textContent=index===projectSteps.length-1?(chosen('intencao')==='ready_now'?'Solicitar início do projeto ↗':'Registrar interesse ↗'):'Continuar ↗';
   statusMessage.textContent='';
-  if(index===3)updateChannel();
-  if(index===projectSteps.length-1)renderSummary();
+  if(index===projectSteps.length-1){
+    updateChannel();
+    contactForm.querySelector('[name="ciencia_proposta"]').checked=false;
+    renderSummary();
+  }
   if(focus){const legend=projectSteps[index].querySelector('legend');legend.focus({preventScroll:true});if(legend.getBoundingClientRect().top<0||legend.getBoundingClientRect().top>innerHeight*.65){legend.scrollIntoView({block:'center',behavior:'instant'});}}
 }
 function resetProject(){
   contactForm.reset();contactForm.querySelectorAll('input').forEach(x=>x.setCustomValidity(''));
   document.querySelector('#project-steps').hidden=false;document.querySelector('#project-success').hidden=true;
   document.querySelector('#privacy-inline').hidden=true;
+  document.querySelector('#show-privacy').setAttribute('aria-expanded','false');
   document.querySelector('#preview-notice').hidden=Boolean(bsideCommerce.leadEndpoint);
   showProjectStep(0,false);
 }
 document.querySelectorAll('button[data-open="termos"]').forEach(button=>button.addEventListener('click',()=>{returnFocus=button;document.getElementById('termos').showModal();}));
 document.querySelector('#termos').addEventListener('close',()=>returnFocus?.focus());
-contactForm.querySelectorAll('input[name="canal"]').forEach(radio=>radio.addEventListener('change',updateChannel));
+contactForm.querySelectorAll('input[name="canal"]').forEach(radio=>radio.addEventListener('change',()=>{
+  updateChannel();
+  contactForm.querySelector('[name="ciencia_proposta"]').checked=false;
+  renderSummary();
+}));
 contactForm.querySelectorAll('input').forEach(input=>input.addEventListener('input',()=>input.setCustomValidity('')));
-document.querySelector('#show-privacy').addEventListener('click',()=>{const notice=document.querySelector('#privacy-inline');notice.hidden=!notice.hidden;});
+contactForm.querySelectorAll('[data-contact] input').forEach(input=>input.addEventListener('input',renderSummary));
+document.querySelector('#show-privacy').addEventListener('click',event=>{
+  const notice=document.querySelector('#privacy-inline');
+  notice.hidden=!notice.hidden;
+  event.currentTarget.setAttribute('aria-expanded',String(!notice.hidden));
+});
 projectBack.addEventListener('click',()=>showProjectStep(projectIndex-1));
 function validContact(){
   const ch=chosen('canal');let input;
@@ -1414,8 +1380,7 @@ function validContact(){
 }
 contactForm.addEventListener('submit',async event=>{
   event.preventDefault();if(sending)return;
-  if(projectIndex===3&&!validContact())return;
-  if(!contactForm.reportValidity())return;
+  if(!(projectIndex===projectSteps.length-1?validContact():contactForm.reportValidity()))return;
   if(projectIndex<projectSteps.length-1){showProjectStep(projectIndex+1);return;}
   if(!bsideCommerce.leadEndpoint){
     statusMessage.textContent='Prévia concluída. Nenhuma informação foi enviada; o recebimento ainda não está configurado.';return;
@@ -1439,9 +1404,9 @@ resetProject();
 
 /* Movimento editorial inspirado nas referências. Sem rolagem vertical forçada. */
 (function(){
- const rail=document.getElementById('beneficios-rail'),prev=document.getElementById('benefit-prev'),next=document.getElementById('benefit-next'),counter=document.getElementById('benefit-count'),toggle=document.getElementById('benefit-motion');
+ const rail=document.getElementById('beneficios-rail'),prev=document.getElementById('benefit-prev'),next=document.getElementById('benefit-next'),counter=document.getElementById('benefit-count');
  const cards=Array.from(rail.children),reduce=matchMedia('(prefers-reduced-motion: reduce)');
- let active=0,frame=0,timer=0,visible=false,paused=false,started=false,hovered=false,dragging=false;
+ let active=0,frame=0;
  const offset=i=>cards[i].offsetLeft-cards[0].offsetLeft;
  function sync(){
   frame=0;const max=Math.max(0,rail.scrollWidth-rail.clientWidth),x=rail.scrollLeft;
@@ -1457,26 +1422,22 @@ resetProject();
   if(dir<0&&rail.scrollLeft>=max-3){i=cards.length-1;while(i>0&&offset(i)>=max-3)i--;}
   rail.scrollTo({left:offset(i),behavior:reduce.matches?'instant':'smooth'});
  }
- function renderToggle(){toggle.hidden=!started||reduce.matches;toggle.textContent=paused?'Auto pausado':'Auto ligado';toggle.setAttribute('aria-pressed',String(!paused));toggle.title=paused?'Retomar avanço automático':'Pausar avanço automático';}
- function schedule(){
-  clearTimeout(timer);const focused=document.activeElement;const keyboardFocus=focused&&(rail.contains(focused)||focused===prev||focused===next)&&focused.matches(':focus-visible');if(!started||!visible||paused||hovered||dragging||keyboardFocus||reduce.matches||document.hidden||rail.scrollWidth<=rail.clientWidth+3)return;
-  timer=setTimeout(()=>{if(next.disabled){rail.scrollTo({left:0,behavior:'smooth'});}else go(1);schedule();},8000);
- }
- function begin(){if(started||reduce.matches)return;started=true;document.documentElement.classList.add('editorial-motion');renderToggle();schedule();}
- ['pointerdown','touchstart','wheel','scroll','keydown'].forEach(type=>addEventListener(type,begin,{passive:true,once:true}));
- setTimeout(begin,2200);
- prev.addEventListener('click',()=>{go(-1);schedule()});next.addEventListener('click',()=>{go(1);schedule()});
- toggle.addEventListener('click',()=>{paused=!paused;renderToggle();schedule()});
- rail.addEventListener('pointerdown',()=>{dragging=true;schedule()},{passive:true});['pointerup','pointercancel'].forEach(type=>addEventListener(type,()=>{if(dragging){dragging=false;schedule()}},{passive:true}));rail.addEventListener('mouseenter',()=>{if(matchMedia('(hover: hover)').matches){hovered=true;schedule()}});rail.addEventListener('mouseleave',()=>{hovered=false;schedule()});[rail,prev,next].forEach(el=>{el.addEventListener('focusin',schedule);el.addEventListener('focusout',()=>requestAnimationFrame(schedule))});
- rail.addEventListener('scroll',()=>{queue();schedule()},{passive:true});addEventListener('resize',()=>{queue();schedule()},{passive:true});
- rail.addEventListener('keydown',e=>{if(e.target===rail&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){e.preventDefault();go(e.key==='ArrowRight'?1:-1);schedule()}});
- document.addEventListener('visibilitychange',schedule);reduce.addEventListener('change',()=>{renderToggle();schedule();});
+ prev.addEventListener('click',()=>go(-1));
+ next.addEventListener('click',()=>go(1));
+ rail.addEventListener('scroll',queue,{passive:true});
+ addEventListener('resize',queue,{passive:true});
+ rail.addEventListener('keydown',event=>{
+  if(event.target===rail&&(event.key==='ArrowLeft'||event.key==='ArrowRight')){
+   event.preventDefault();
+   go(event.key==='ArrowRight'?1:-1);
+  }
+ });
+ document.documentElement.classList.add('editorial-motion');
  if('IntersectionObserver'in window){
-  const watch=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;schedule()},{threshold:.55});watch.observe(rail);
   const motion=new IntersectionObserver((entries,o)=>{for(const e of entries){if(e.isIntersecting){e.target.classList.add('is-visible');o.unobserve(e.target)}}},{threshold:.25});
   document.querySelectorAll('.demo-main-cta,.journey-demo .lean-demo-copy,.journey-demo .device-stage,main section.band h2,#processo .process-timeline>li').forEach(el=>motion.observe(el));
- }else{visible=true;schedule()}
- sync();renderToggle();
+ }
+ sync();
  const marquee=document.querySelector('.brand-marquee');if('IntersectionObserver'in window){const marqueeObserver=new IntersectionObserver((entries,o)=>{if(entries[0].isIntersecting){marquee.classList.add('marquee-visible');o.disconnect()}},{threshold:.15});marqueeObserver.observe(marquee)}else marquee.classList.add('marquee-visible');
 })();
 
