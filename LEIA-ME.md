@@ -62,3 +62,10 @@ Checklist obrigatório antes da entrega/publicação comercial, com registro de 
 - [ ] Publicar somente após aprovação e checagem de ponta a ponta; para a Bside, manter captação em prévia até endpoint, documentação e rastreamento prontos.
 
 A copy comercial apresenta esse padrão de entrega como compromisso de processo; não afirma que controles de servidor ausente já foram testados. Não oferecer garantia de invulnerabilidade ou proteção absoluta. A Vitta continua demonstrativa.
+
+
+## SEO técnico — 03/12/2026
+
+Bside: título e descrição focados em sites para estética avançada e harmonização facial; canonical absoluto da URL pública atual; Open Graph e Twitter Card; JSON-LD Organization, WebSite, WebPage e Service com informações reais e sem avaliações inventadas; alt descritivo em imagens informativas, nomes de links explícitos. Não incluir dados de clínica fictícia como dados de negócio real.
+
+A página comercial permanece temporariamente com `noindex,nofollow`, pois o endpoint de captação ainda está vazio e os documentos definitivos pendentes. O Lighthouse penaliza esse bloqueio intencional; não prometer nota 100 sem novo teste. Na ativação comercial, remover a diretiva de bloqueio da Bside, conferir cabeçalhos HTTP, atualizar canonical/OG/JSON-LD para o domínio definitivo, publicar sitemap das URLs indexáveis e verificar robots.txt na raiz efetiva do domínio (em GitHub Pages de projeto, /bside/robots.txt não é o robots.txt da origem). Solicitar indexação no Search Console após validação. Manter Vitta fictícia com noindex. Validar dados estruturados e repetir PageSpeed mobile/desktop; pontuação SEO não equivale a posicionamento ou tráfego orgânico.
