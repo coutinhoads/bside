@@ -1104,6 +1104,25 @@ header{background:#15110e}
  .editorial-opening .opening-search{animation:opening-rise .65s ease .28s both}
  @keyframes opening-photo{from{transform:scale(1.045)}to{transform:none}}
 }
+
+/* Proporções mobile: marca discreta, abertura dominante e transição legível. */
+@media(max-width:849px){
+ header .wrap{min-height:48px}
+ header .brand-full{min-height:44px}
+ header .brand-full .official-logo{width:65px}
+ .editorial-opening{padding:clamp(1.25rem,3svh,1.9rem) 0 .9rem;min-height:calc(100svh - 140px);display:grid;align-items:center}
+ .editorial-opening .opening-layout{width:min(calc(100% - 2rem),600px);min-height:0;align-content:center;align-items:start;gap:clamp(1.05rem,2.4svh,1.55rem)}
+ .editorial-opening .opening-visual{aspect-ratio:1.95;min-height:150px;max-height:260px}
+ .editorial-opening .opening-offer{row-gap:.4rem}
+ .editorial-opening .opening-next{margin-top:.2rem;min-height:44px}
+ .brand-marquee{margin:0}
+ #vitta.journey-demo{padding-top:1.4rem!important}
+}
+@media(max-width:359px),(max-height:590px) and (max-width:849px){
+ .editorial-opening{min-height:0}
+ .editorial-opening .opening-layout{gap:1rem}
+ .editorial-opening .opening-visual{min-height:132px}
+}
 </style>
 </head>
 <body id="top">
