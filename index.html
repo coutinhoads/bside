@@ -287,6 +287,45 @@ section.band{padding-block:clamp(3rem,6.7vw,6.25rem)}
 @media(min-width:780px){.pain-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.specialty-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.ticket-calculator{grid-template-columns:1.3fr .7fr;align-items:stretch}.ticket-disclaimer{grid-column:1/-1}}
 @media(max-width:359px){.specialty-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:no-preference){.pain-grid article,.specialty-grid article{transition:transform .25s ease,box-shadow .25s ease}.pain-grid article:hover,.specialty-grid article:hover{transform:translateY(-3px)}}
+
+/* Solicitação comercial em etapas, sem fricção e sem prometer venda concluída */
+.project-dialog{width:min(570px,calc(100% - 1.25rem));max-height:calc(100dvh - 1.25rem);overflow:auto;padding:clamp(1rem,4vw,1.65rem);border:1px solid #ddb17655;border-radius:16px;background:#211b15;color:#f4ebdf}
+.project-header{display:flex;justify-content:space-between;align-items:flex-start;gap:.7rem}
+.project-header .label{margin-bottom:.45rem;font-size:.7rem}
+.project-header h2{margin:0;font-size:clamp(1.65rem,5vw,2.15rem);line-height:1.12}
+.project-header form{margin:0;flex:none}.project-header .close{min-width:40px;min-height:40px}
+.project-intro{font-size:.9rem;line-height:1.55;margin:.8rem 0 0}
+.preview-notice{margin:.75rem 0 0;padding:.55rem .7rem;border:1px solid #ddb17655;border-radius:6px;font-size:.75rem;color:#f1d5ae}
+#contact-form{margin-top:1.1rem;display:block}
+.project-progress{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.75rem;font-weight:700;color:#ddb176}
+#project-progress{width:100%;height:6px;accent-color:#ddb176;border:none;margin:.25rem 0 1rem;display:block}
+#project-progress::-webkit-progress-bar{background:#382e24;border-radius:999px}#project-progress::-webkit-progress-value{background:#ddb176;border-radius:999px}
+#contact-form fieldset{border:0;margin:0;padding:0;min-width:0}
+#contact-form fieldset[hidden],.contact-field[hidden],.project-success[hidden],#project-steps[hidden]{display:none!important}
+#contact-form legend{font-size:clamp(1.15rem,4vw,1.4rem);font-weight:800;color:#f4ebdf;margin-bottom:.75rem;line-height:1.25}
+.choice-list{display:grid;gap:.5rem}
+#contact-form label.choice{display:flex;align-items:center;gap:.65rem;border:1px solid #ae7c3c55;border-radius:9px;background:#110e0b;padding:.7rem .8rem;cursor:pointer;min-width:0;min-height:52px;font-size:.87rem;color:#f4ebdf}
+.choice input[type=radio]{appearance:none;width:18px;height:18px;margin:0;flex:0 0 18px;padding:0;border:1.5px solid #ad9880;border-radius:50%;background:#110e0b}
+.choice input[type=radio]:checked{border:5px solid #ddb176;background:#110e0b}
+.choice:has(input:checked){border-color:#ddb176!important;background:#30261b!important}
+.choice strong,.choice small{display:block}.choice small{font-size:.72rem;color:#b9a999;font-weight:500;line-height:1.4;margin-top:.2rem}
+.compact-choices,.channels{grid-template-columns:repeat(2,minmax(0,1fr))}
+.field-label{display:block;font-size:.86rem;font-weight:700;color:#f4ebdf;margin:.95rem 0 .4rem}
+.field-label input{width:100%;margin-top:.4rem;padding:.7rem .75rem;min-height:48px;border:1px solid #ae7c3c55;border-radius:8px;background:#110e0b;color:#f4ebdf;font:inherit}
+.field-label input:focus{border-color:#ddb176}
+.field-hint,.optional{font-size:.75rem;font-weight:500;color:#b9a999;line-height:1.5}
+.field-hint{margin:.7rem 0}.text-button{padding:0;color:#ddb176;text-decoration:underline;background:none;border:0;font:inherit;cursor:pointer}
+.privacy-inline{padding:.8rem;border:1px solid #ae7c3c55;border-radius:8px;font-size:.78rem;color:#e3d4c5}
+.project-recap{padding:1rem;border:1px solid #ddb17655;border-radius:10px;background:#110e0b;display:grid;gap:.3rem}
+.project-recap>.label{margin:0}.project-recap>strong{font-size:2.1rem;color:#ddb176;line-height:1.2}.project-recap>small{color:#cabaa9;font-size:.8rem}
+.project-recap dl{margin:.65rem 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.35rem .8rem;font-size:.82rem}.project-recap dt{color:#b9a999}.project-recap dd{margin:0;overflow-wrap:anywhere}
+.project-actions{display:flex;gap:.65rem;margin-top:.8rem}.project-actions #project-next{flex:1;min-height:52px}.project-actions #project-back{min-height:52px;flex:none}
+#status{font-size:.8rem;margin-top:.6rem;color:#f1d5ae}#status:empty{display:none}
+.project-success{display:grid;gap:.8rem;text-align:center;padding:1rem 0}.project-success h3{font-size:1.6rem}.project-success .btn{margin-top:.65rem}
+.offer-request-note{margin:0;flex:1 1 100%}
+#termos p{font-size:.86rem;margin-top:.8rem}
+@media(max-width:360px){.project-dialog{padding:.9rem}.choice small{font-size:.69rem}.project-actions #project-next{font-size:.85rem}.channels{gap:.35rem}}
+@media(prefers-reduced-motion:no-preference){#contact-form fieldset:not([hidden]){animation:projectStepIn .24s ease both}@keyframes projectStepIn{from{opacity:.65;transform:translateX(6px)}to{opacity:1;transform:none}}}
 </style>
 </head>
 <body id="top">
@@ -295,7 +334,7 @@ section.band{padding-block:clamp(3rem,6.7vw,6.25rem)}
 <section class="hero" aria-labelledby="headline"><div class="wrap hero-grid">
 <div><span class="label">Para profissionais de estética avançada e harmonização facial</span><h1 id="headline">Valorize seus procedimentos. <em>Não dispute pacientes apenas pelo preço.</em></h1><p>Tenha um site profissional que valoriza sua formação, seus procedimentos e sua clínica. Prepare sua presença digital para o Google, buscas com IA e a captação de pacientes pelo Instagram e anúncios.</p>
 <div class="buyline"><strong class="price">R$ 699</strong><span class="small">À vista · pagamento único · 12 meses de hospedagem</span></div>
-<div class="actions"><a class="btn" href="#oferta">Quero meu site profissional <span aria-hidden="true">↗</span></a><a class="hero-demo-link" href="vitta.html">Ver demonstração</a></div>
+<div class="actions"><a class="btn" href="#oferta">Quero iniciar meu projeto <span aria-hidden="true">↗</span></a><a class="hero-demo-link" href="vitta.html">Ver demonstração</a></div>
 <p class="micro">Projeto para aprovação em até 7 dias úteis após briefing, materiais e acessos.</p></div>
 <figure class="demo hero-devices"><a class="frame" href="vitta.html" aria-label="Ver demonstração Vitta"><div class="framebar"><span aria-hidden="true">● ● ●</span> Prévia da Vitta Estética Avançada</div><div class="scene"><div><div class="vitta">Vitta</div><strong>Realce sua beleza. Preserve sua essência.</strong><small>Explorar a experiência ↗</small></div></div></a><a class="hero-phone" href="vitta.html" aria-label="Abrir a versão mobile da demonstração"><img src="assets/vitta-mobile.jpg" alt="" width="373" height="840" loading="lazy"></a><figcaption>Vitta Estética Avançada · Projeto conceitual com imagem ilustrativa gerada por IA</figcaption></figure>
 </div></section>
@@ -332,26 +371,23 @@ section.band{padding-block:clamp(3rem,6.7vw,6.25rem)}
 <article class="card feature-leads"><svg class="feature-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8m-8 4h5"/></svg><div class="lead-flow" aria-hidden="true"><span>Site</span><b>→</b><span>Formulário</span><b>→</b><span>Atendimento</span></div><h3>Captação inteligente</h3><p>Formulário, WhatsApp, Instagram Direct ou destino compatível, com backup em planilha. Integrações personalizadas com CRM são avaliadas à parte.</p></article>
 <article class="card feature-host"><svg class="feature-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/></svg><div class="hosting-preview" aria-hidden="true"><strong>12 meses</strong><small>Hospedagem · SSL</small></div><h3>Hospedagem e segurança</h3><p>Subdomínio Bside ou domínio próprio contratado pelo cliente. Uma rodada de ajustes antes de publicar.</p></article>
 </div><p class="feature-note">SEO e GEO são preparação técnica: indexação, posicionamento e recomendações dependem das plataformas.</p></div></section>
-<section class="band" id="prova"><div class="wrap"><span class="label">Prova técnica</span><h2>Veja o site em funcionamento.</h2><div class="evidence"><p><strong>Teste a Vitta no seu celular.</strong> Abra uma foto, navegue pelos procedimentos e experimente o formulário em etapas.</p><p><strong>99/100 no PageSpeed mobile na prévia de 2 de dezembro de 2026.</strong> Resultado de laboratório da Bside naquela versão. <a href="https://pagespeed.web.dev/analysis/https-coutinhoads-github-io-bside/ockg4m8ds6o0ydpgt9fy56?form_factor=mobile">Consultar relatório ↗</a></p></div>  <div class="vitta-portfolio" aria-label="Portfólio de Carlos Coutinho">
-    <p><strong>Outros projetos de Carlos Coutinho</strong><small>Desenvolvidos na Castelo Ads e exibidos com autorização.</small></p>
-    <div><a href="https://coutinhoads.github.io/portfolio/bottega-ink/">Bottega Ink ↗</a><a href="https://coutinhoads.github.io/portfolio/art-by-raposo/">Art by Raposo ↗</a></div>
-  </div></div></section>
+<section class="band" id="prova"><div class="wrap"><span class="label">Prova técnica</span><h2>Veja o site em funcionamento.</h2><div class="evidence"><p><strong>Teste a Vitta no seu celular.</strong> Abra uma foto, navegue pelos procedimentos e experimente o formulário em etapas.</p><p><strong>99/100 no PageSpeed mobile na prévia de 2 de dezembro de 2026.</strong> Resultado de laboratório da Bside naquela versão. <a href="https://pagespeed.web.dev/analysis/https-coutinhoads-github-io-bside/ockg4m8ds6o0ydpgt9fy56?form_factor=mobile">Consultar relatório ↗</a></p></div>  <div class="vitta-portfolio" aria-label="Demonstração do produto"><p><strong>Experimente a Vitta</strong><small>Projeto conceitual, não um caso de cliente. Confira a apresentação profissional, a galeria e a simulação de contato.</small></p><div><a href="vitta.html">Navegar pela demonstração ↗</a></div></div></section>
 <section class="band" id="bonus"><div class="wrap"><span class="label">Incluídos nos R$ 699</span><h2>Você não precisa cuidar de nenhuma parte técnica.</h2><div class="grid four bonus-bento">
 <article class="card"><div class="bonus-sample"><strong>Perfil da clínica</strong><small>Descrição, categorias, serviços e orientações</small></div><span class="label bonus-label">Bônus 01 · incluso</span><h3>Kit Google Meu Negócio</h3><p>Descrição, categorias, sugestões de serviços e orientações para o Perfil da Empresa. A criação e a verificação ficam com o responsável pela clínica.</p></article>
 <article class="card"><div class="bonus-sample"><div class="photo-pair" aria-hidden="true"><figure><img src="assets/3ef3a98170155f23.jpg" alt="" width="478" height="850" loading="lazy"><figcaption>Imagem base</figcaption></figure><figure><img src="assets/3ef3a98170155f23.jpg" alt="" width="478" height="850" loading="lazy"><figcaption>Simulação de luz</figcaption></figure></div><small>Exemplo ilustrativo de ajuste de iluminação; não é um antes/depois de cliente.</small></div><span class="label bonus-label">Bônus 02 · incluso</span><h3>Fotos com tratamento por IA</h3><p>Tratamento de até três fotos fornecidas por você, preservando suas características reais.</p></article>
 <article class="card"><div class="bonus-sample"><strong>Preenchimento labial</strong><small>Procedimento → dúvidas → pedido de avaliação</small></div><span class="label bonus-label">Bônus 03 · incluso</span><h3>Copy estratégica</h3><p>Textos escritos a partir do briefing para apresentar seus procedimentos e diferenciais.</p></article>
 <article class="card"><div class="bonus-sample"><div class="sample-row"><span>Origem</span><span>Interesse</span><span>Status</span></div><small>Site · Avaliação · Novo (exemplo fictício)</small></div><span class="label bonus-label">Bônus 04 · incluso</span><h3>Backup de contatos</h3><p>Registro dos contatos captados pelo formulário em planilha para acompanhar as oportunidades.</p></article>
 </div></div></section>
-<section class="band cream"><div class="wrap"><h2>Da contratação online ao projeto para aprovação</h2><p class="intro">Briefing e aprovação online. Sem reuniões obrigatórias.</p><ol class="grid four steps">
-<li class="card"><h3>Contratação</h3><p>Escolha seu setup ou fale com a equipe para tirar dúvidas.</p></li>
-<li class="card"><h3>Briefing</h3><p>Envie identidade visual, procedimentos, fotos e os acessos necessários.</p></li>
+<section class="band cream"><div class="wrap"><h2>Do seu pedido ao projeto para aprovação</h2><p class="intro">Você solicita o início, a Bside confirma os detalhes e envia o briefing. Tudo online, sem reuniões obrigatórias.</p><ol class="grid four steps">
+<li class="card"><h3>Solicitação</h3><p>Solicite o início do seu projeto e indique como prefere receber nosso contato.</p></li>
+<li class="card"><h3>Briefing</h3><p>Após o contato e a formalização da contratação, envie as informações, fotos e acessos necessários.</p></li>
 <li class="card"><h3>Desenvolvimento</h3><p>A Bside monta a página, escreve a copy e prepara as integrações previstas.</p></li>
 <li class="card"><h3>Aprovação</h3><p>Receba o projeto em até 7 dias úteis após o briefing completo, materiais e acessos. Você tem uma rodada de ajustes.</p></li>
 </ol></div></section>
-<section class="band cream" id="ancoragem"><div class="wrap"><span class="label">Compare antes de contratar</span><h2>Quanto custa montar essa estrutura separadamente?</h2><p class="intro">Veja uma referência de preços publicados no mercado. Mesmo considerando apenas três itens, a diferença já é significativa.</p><div class="value-compare"><div class="market-values"><div><span>Landing page profissional</span><strong>R$ 960</strong></div><div><span>Configuração de Pixel e GA4</span><strong>R$ 200</strong></div><div><span>Hospedagem anual</span><strong>R$ 390</strong></div><div class="market-total"><span>Subtotal de referência</span><strong>R$ 1.550</strong></div><p class="market-source">Referências públicas: <a href="https://www.devla.com.br/" target="_blank" rel="noopener noreferrer">Dev LA ↗</a>, consultadas em 03/12/2026. Escopos distintos; não é preço anterior da Bside, nem média de mercado.</p></div><div class="value-bside"><span class="label">Setup completo Bside</span><strong class="price">R$ 699</strong><p>À vista, com todos os entregáveis e quatro bônus. Hospedagem por 12 meses.</p><a class="btn" href="#oferta">Conhecer a oferta ↘</a></div></div><div class="ticket-calculator" id="simulador"><div><span class="label">Simule o investimento</span><h3>Quanto vale um atendimento na sua clínica?</h3><p>Arraste e compare o ticket médio dos seus procedimentos com o investimento no site.</p><div class="ticket-label"><label for="ticket-medio">Ticket médio por atendimento</label><output id="ticket-value" for="ticket-medio">R$ 900</output></div><input id="ticket-medio" type="range" min="300" max="3000" step="100" value="900"><div class="range-ends"><span>R$ 300</span><span>R$ 3.000</span></div></div><div class="ticket-result" aria-live="polite"><span>Atendimentos equivalentes ao valor do site</span><strong id="ticket-count">1</strong><p id="ticket-summary">1 atendimento de R$ 900 equivale a R$ 900 de faturamento bruto.</p></div><p class="ticket-disclaimer">Simulação de faturamento bruto. Não considera custos, margem, nem promete novos pacientes ou retorno do investimento.</p></div></div></section><section class="band" id="oferta"><div class="wrap offer split"><div><span class="label">Condição comercial especial</span><h2>Setup de Presença Digital Completa</h2></div><div class="offer-action"><div class="price">R$ 699</div><p>À vista, em pagamento único. Hospedagem e SSL por 12 meses. Parcelamento sujeito às condições do checkout.</p><p class="micro">Domínio próprio opcional, contratado pelo cliente. As condições de renovação da hospedagem serão informadas antes da contratação.</p><div class="actions"><button type="button" class="btn" data-open="checkout">Quero contratar agora ↗</button><button type="button" class="btn outline" data-open="atendimento">Falar com a Bside</button></div></div><div class="offer-inclusions"><span class="label">Tudo isso está incluso</span><ul class="checks"><li>Site profissional e design responsivo</li><li>SEO técnico e local + preparação para buscas com IA</li><li>Formulário e integração com atendimento</li><li>Mensuração e configuração de eventos permitidos</li><li>12 meses de hospedagem com SSL</li><li>Uma rodada de ajustes</li></ul><span class="label bonus-title">+ Quatro bônus, sem custo adicional</span><ul class="checks bonus-checks"><li>Kit Google Meu Negócio</li><li>Tratamento de até três fotos com IA</li><li>Copy estratégica</li><li>Backup de contatos em planilha</li></ul></div></div></section>
-<section class="band" id="autoridade"><div class="wrap split"><h2>Marketing e desenvolvimento no mesmo projeto.</h2><div><p>Sou Carlos Coutinho. Desenvolvo sites para negócios locais e uso minha experiência em campanhas para planejar o caminho entre o anúncio, a página e o contato.</p><div class="actions"><a href="#prova">Ver exemplos do meu trabalho ↗</a></div></div></div></section><section class="band cream" id="faq"><div class="wrap"><h2>Perguntas frequentes</h2><div class="faq">
-<details><summary>Tenho que pagar mensalidade?</summary><p>O pagamento de R$ 699 inclui a implantação e os primeiros 12 meses de hospedagem. As condições de renovação serão informadas antes da contratação.</p></details>
-<details><summary>Preciso ter domínio próprio?</summary><p>Você pode usar um subdomínio da Bside. Se preferir um endereço próprio, contrate o domínio e a Bside configura a conexão.</p></details>
+<section class="band cream" id="ancoragem"><div class="wrap"><span class="label">Compare antes de contratar</span><h2>Quanto custa montar essa estrutura separadamente?</h2><p class="intro">Veja uma referência de preços publicados no mercado. Mesmo considerando apenas três itens, a diferença já é significativa.</p><div class="value-compare"><div class="market-values"><div><span>Landing page profissional</span><strong>R$ 960</strong></div><div><span>Configuração de Pixel e GA4</span><strong>R$ 200</strong></div><div><span>Hospedagem anual</span><strong>R$ 390</strong></div><div class="market-total"><span>Subtotal de referência</span><strong>R$ 1.550</strong></div><p class="market-source">Referências públicas: <a href="https://www.devla.com.br/" target="_blank" rel="noopener noreferrer">Dev LA ↗</a>, consultadas em 03/12/2026. Escopos distintos; não é preço anterior da Bside, nem média de mercado.</p></div><div class="value-bside"><span class="label">Setup completo Bside</span><strong class="price">R$ 699</strong><p>À vista, com todos os entregáveis e quatro bônus. Hospedagem por 12 meses.</p><a class="btn" href="#oferta">Conhecer a oferta ↘</a></div></div><div class="ticket-calculator" id="simulador"><div><span class="label">Simule o investimento</span><h3>Quanto vale um atendimento na sua clínica?</h3><p>Arraste e compare o ticket médio dos seus procedimentos com o investimento no site.</p><div class="ticket-label"><label for="ticket-medio">Ticket médio por atendimento</label><output id="ticket-value" for="ticket-medio">R$ 900</output></div><input id="ticket-medio" type="range" min="300" max="3000" step="100" value="900"><div class="range-ends"><span>R$ 300</span><span>R$ 3.000</span></div></div><div class="ticket-result" aria-live="polite"><span>Atendimentos equivalentes ao valor do site</span><strong id="ticket-count">1</strong><p id="ticket-summary">1 atendimento de R$ 900 equivale a R$ 900 de faturamento bruto.</p></div><p class="ticket-disclaimer">Simulação de faturamento bruto. Não considera custos, margem, nem promete novos pacientes ou retorno do investimento.</p></div></div></section><section class="band" id="oferta"><div class="wrap offer split"><div><span class="label">Condição comercial especial</span><h2>Setup de Presença Digital Completa</h2></div><div class="offer-action"><div class="price">R$ 699</div><p>À vista, em pagamento único. Hospedagem e SSL por 12 meses. Solicite o início e receba nosso contato para formalizar o projeto.</p><p class="micro">Domínio próprio opcional, contratado pelo cliente. Após 12 meses, renovar a hospedagem é opcional: você pode migrar o site para outro provedor. Não há cobrança automática.</p><div class="actions"><button type="button" class="btn" data-open="atendimento">Quero iniciar meu projeto ↗</button><p class="micro offer-request-note">Solicite em poucos passos. Sem pagamento ou cobrança nesta etapa. Entraremos em contato pelo canal que você escolher.</p></div></div><div class="offer-inclusions"><span class="label">Tudo isso está incluso</span><ul class="checks"><li>Site profissional e design responsivo</li><li>SEO técnico e local + preparação para buscas com IA</li><li>Formulário e integração com atendimento</li><li>Mensuração e configuração de eventos permitidos</li><li>12 meses de hospedagem com SSL</li><li>Uma rodada de ajustes</li></ul><span class="label bonus-title">+ Quatro bônus, sem custo adicional</span><ul class="checks bonus-checks"><li>Kit Google Meu Negócio</li><li>Tratamento de até três fotos com IA</li><li>Copy estratégica</li><li>Backup de contatos em planilha</li></ul></div></div></section>
+<section class="band" id="autoridade"><div class="wrap split"><h2>Marketing e desenvolvimento no mesmo projeto.</h2><div><p>A Bside desenvolve presença digital com foco no caminho entre a descoberta, o site e o contato. Unimos marketing de performance, design e desenvolvimento para criar uma estrutura que valoriza os profissionais de estética.</p><div class="actions"><a href="#vitta">Conheça nossa demonstração ↗</a></div></div></div></section><section class="band cream" id="faq"><div class="wrap"><h2>Perguntas frequentes</h2><div class="faq">
+<details><summary>Tenho que pagar mensalidade?</summary><p>Não durante os primeiros 12 meses. Os R$ 699 incluem a implantação e a hospedagem inicial. Depois, você escolhe renovar a hospedagem ou migrar o site. A renovação não é automática.</p></details>
+<details><summary>O site continua sendo meu se eu não renovar?</summary><p>Sim. Você poderá solicitar os arquivos do site para hospedá-los em outro provedor. Caso não renove nem migre, a publicação hospedada pela Bside será desativada ao final do período. A configuração de domínio próprio é opcional e o domínio é contratado por você.</p></details><details><summary>Como faço para contratar?</summary><p>Preencha a solicitação de início e escolha seu canal de contato. A Bside confirma os dados, apresenta as condições de contratação e encaminha o briefing. O formulário não gera cobrança nem pagamento automático.</p></details><details><summary>Preciso ter domínio próprio?</summary><p>Você pode usar um subdomínio da Bside. Se preferir um endereço próprio, contrate o domínio e a Bside configura a conexão.</p></details>
 <details><summary>Quando vou receber o projeto?</summary><p>Em até 7 dias úteis após o recebimento do briefing, materiais e acessos. Esse prazo é para apresentação do projeto para aprovação, com uma rodada de ajustes antes da publicação.</p></details>
 <details><summary>Preciso escrever os textos ou participar de uma reunião?</summary><p>A Bside escreve os textos a partir do briefing. O processo pode ser feito online, sem reunião obrigatória.</p></details>
 <details><summary>Como funciona o kit Google Meu Negócio?</summary><p>Você recebe textos, recomendações e orientações para o Perfil da Empresa no Google. A criação e a verificação do perfil ficam com o responsável pela clínica.</p></details>
@@ -359,13 +395,58 @@ section.band{padding-block:clamp(3rem,6.7vw,6.25rem)}
 <details><summary>Posso usar o site em campanhas?</summary><p>Sim. A configuração da captação e da mensuração depende dos acessos e respeita as políticas das plataformas e as regras de privacidade aplicáveis.</p></details>
 <details><summary>Posso apresentar meus protocolos e procedimentos de harmonização facial?</summary><p>Sim. A apresentação é personalizada conforme seu briefing e as normas profissionais aplicáveis. Fotografias, informações e alegações precisam ser autorizadas e verificadas pela clínica.</p></details><details><summary>Posso exibir imagens de resultados?</summary><p>A inclusão depende de autorização, consentimento e das regras de publicidade do seu conselho profissional. Não usamos resultados fictícios como se fossem reais.</p></details><details><summary>Já tenho um site. Posso contratar?</summary><p>Sim. O setup pode substituir ou complementar a estrutura existente, de acordo com o briefing e os acessos disponíveis.</p></details>
 </div></div></section>
-<section class="band"><div class="wrap split"><h2>Seus futuros pacientes precisam conhecer o valor do seu trabalho.</h2><div><p>Site profissional para estética avançada por R$ 699, com pagamento único.</p><div class="actions"><a href="#oferta" class="btn">Quero contratar ↗</a><button class="btn outline" type="button" data-open="atendimento">Falar com a Bside</button></div></div></div></section>
+<section class="band"><div class="wrap split"><h2>Seus futuros pacientes precisam conhecer o valor do seu trabalho.</h2><div><p>Site profissional para estética avançada por R$ 699, com pagamento único.</p><div class="actions"><button class="btn" type="button" data-open="atendimento">Quero iniciar meu projeto ↗</button><a class="hero-demo-link" href="#vitta">Ver demonstração</a></div></div></div></section>
 </main>
-<footer><div class="wrap"><a class="brand" href="#top">Bside</a><p class="small">Marketing, tecnologia e performance · Protótipo demonstrativo</p><button class="btn outline" type="button" data-open="termos">Privacidade e termos</button></div></footer>
-<aside class="sticky" aria-label="Oferta Bside"><strong>R$ 699</strong><a class="btn" href="#oferta">Quero contratar ↗</a></aside>
-<dialog id="checkout" aria-labelledby="checkout-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><span class="label">Simulação de contratação</span><h2 id="checkout-title">Setup Bside · R$ 699</h2><p>Pagamento único. Esta etapa mostra onde entrará o checkout. O protótipo não solicita pagamento nem dados de cartão.</p><div class="actions"><button type="button" class="btn" data-open="atendimento">Ver formulário de atendimento</button></div></dialog>
-<dialog id="atendimento" aria-labelledby="contact-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><span class="label">Formulário demonstrativo</span><h2 id="contact-title">Fale com a Bside</h2><p id="contact-note">Use dados fictícios para testar. Os dados não são enviados nem armazenados pelo protótipo.</p><form id="contact-form" aria-describedby="contact-note"><label class="form-choice">Já tem site?<select name="tem_site" id="has-site" required><option value="">Selecione</option><option>Sim</option><option>Não</option></select></label><label>Nome <input name="nome" required maxlength="80" placeholder="Nome fictício" autocomplete="off"></label><label>WhatsApp <input name="whatsapp" required type="tel" inputmode="tel" maxlength="24" placeholder="Número fictício"></label><label>Instagram da clínica <input name="instagram" required maxlength="80" placeholder="@clinica.exemplo"></label><button class="btn" type="submit">Simular envio</button><p id="status" role="status"></p></form></dialog>
-<dialog id="termos" aria-labelledby="terms-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><h2 id="terms-title">Privacidade e termos</h2><p>Espaço reservado aos documentos oficiais da Bside. Os fluxos demonstrativos deste protótipo não enviam dados ou iniciam transações.</p></dialog>
+<footer><div class="wrap"><a class="brand" href="#top">Bside</a><p class="small">Marketing, tecnologia e performance · Bside</p><button class="btn outline" type="button" data-open="termos">Privacidade e termos</button></div></footer>
+<aside class="sticky" aria-label="Oferta Bside"><strong>R$ 699</strong><button class="btn" type="button" data-open="atendimento">Iniciar meu projeto ↗</button></aside>
+<dialog id="atendimento" class="project-dialog" aria-labelledby="contact-title">
+  <div class="project-header"><div><span class="label">Setup Bside · R$ 699</span><h2 id="contact-title">Vamos iniciar seu projeto.</h2></div><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form></div>
+  <p class="project-intro" id="contact-note">Conte um pouco sobre sua clínica e escolha como prefere receber nosso contato. Não há cobrança nesta etapa.</p>
+  <p id="preview-notice" class="preview-notice" hidden>Prévia de teste: utilize dados fictícios. A integração de recebimento ainda não está ativa.</p>
+  <form id="contact-form" aria-describedby="contact-note">
+    <div id="project-steps">
+      <div class="project-progress"><span id="project-step-title">Seu projeto</span><span id="project-step-count" aria-live="polite">Etapa 1 de 3</span></div>
+      <progress id="project-progress" value="1" max="3" aria-label="Progresso do formulário"></progress>
+      <fieldset data-project-step><legend tabindex="-1">Em que momento você está?</legend>
+        <div class="choice-list">
+          <label class="choice"><input type="radio" name="intencao" value="ready_now" required><span><strong>Quero começar meu projeto</strong><small>Já quero avançar com o setup de R$ 699.</small></span></label>
+          <label class="choice"><input type="radio" name="intencao" value="next_weeks"><span><strong>Quero começar nas próximas semanas</strong><small>Estou organizando minha presença digital.</small></span></label>
+          <label class="choice"><input type="radio" name="intencao" value="exploring"><span><strong>Ainda estou avaliando</strong><small>Quero entender se faz sentido para minha clínica.</small></span></label>
+        </div>
+        <label class="field-label" for="has-site">Sua clínica já possui site?</label>
+        <div class="choice-list compact-choices">
+          <label class="choice"><input type="radio" name="tem_site" value="no" required><span>Não</span></label>
+          <label class="choice"><input type="radio" name="tem_site" value="yes"><span>Sim</span></label>
+        </div>
+      </fieldset>
+      <fieldset data-project-step hidden><legend tabindex="-1">Como podemos falar com você?</legend>
+        <label class="field-label">Seu nome<input name="nome" required maxlength="80" autocomplete="name" placeholder="Como podemos chamar você?"></label>
+        <label class="field-label">Nome ou Instagram da clínica <small class="optional">(opcional)</small><input name="clinica" maxlength="120" placeholder="Ex.: Vitta Estética"></label>
+        <div class="field-label">Qual canal você prefere?</div>
+        <div class="choice-list channels">
+          <label class="choice"><input type="radio" name="canal" value="whatsapp" required><span>WhatsApp</span></label>
+          <label class="choice"><input type="radio" name="canal" value="email"><span>E-mail</span></label>
+          <label class="choice"><input type="radio" name="canal" value="direct"><span>Instagram Direct</span></label>
+          <label class="choice"><input type="radio" name="canal" value="phone"><span>Ligação</span></label>
+        </div>
+        <label class="field-label contact-field" data-contact="phone" hidden>Seu número com DDD<input name="telefone" type="tel" inputmode="tel" autocomplete="tel" maxlength="25" placeholder="(21) 99999-9999" disabled></label>
+        <label class="field-label contact-field" data-contact="email" hidden>Seu e-mail<input name="email" type="email" autocomplete="email" maxlength="160" placeholder="seu@email.com" disabled></label>
+        <label class="field-label contact-field" data-contact="direct" hidden>Seu Instagram<input name="instagram" maxlength="31" autocomplete="off" placeholder="@seuperfil" disabled></label>
+        <p class="field-hint">Pedimos apenas o contato do canal escolhido.</p>
+      </fieldset>
+      <fieldset data-project-step hidden><legend tabindex="-1">Confira seu pedido.</legend>
+        <div class="project-recap"><span class="label">Seu setup de presença digital</span><strong>R$ 699</strong><small>Pagamento único · 12 meses de hospedagem e SSL.</small><dl id="project-summary"></dl></div>
+        <p class="field-hint">Ao enviar, você solicita o contato da Bside para alinhar e formalizar o início do projeto. Não é uma compra concluída e não haverá cobrança agora.</p>
+        <p class="field-hint">Os dados serão utilizados para responder à sua solicitação pelo canal escolhido. <button type="button" class="text-button" id="show-privacy">Veja como tratamos seus dados.</button></p>
+        <div id="privacy-inline" class="privacy-inline" hidden><p>Informações desta solicitação: nome, clínica (se informado), momento do projeto, situação do site, canal e contato escolhido. Finalidade: responder à solicitação, qualificar e organizar o atendimento. Não informe dados de pacientes. A prévia não transmite informações enquanto a integração estiver desativada.</p></div>
+      </fieldset>
+      <p id="status" role="status" aria-live="polite"></p>
+      <div class="project-actions"><button class="btn outline" type="button" id="project-back" hidden>Voltar</button><button class="btn" type="submit" id="project-next">Continuar ↗</button></div>
+    </div>
+    <div id="project-success" class="project-success" hidden><span class="label">Solicitação recebida</span><h3>Seu pedido foi registrado.</h3><p id="project-success-text">A Bside entrará em contato pelo canal escolhido para combinar os próximos passos.</p><button type="button" class="btn" id="project-close">Concluir</button></div>
+  </form>
+</dialog>
+<dialog id="termos" aria-labelledby="terms-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><h2 id="terms-title">Privacidade e solicitação de projeto</h2><p><strong>Uso dos dados:</strong> o formulário foi projetado para receber somente os dados necessários para responder ao pedido, identificar o momento da contratação e organizar o início do projeto.</p><p><strong>Dados solicitados:</strong> nome, nome ou Instagram da clínica (opcional), situação do site, intenção e contato no canal escolhido. Não informe dados de saúde, dados de pacientes ou informações de cartão.</p><p><strong>Mensuração:</strong> a origem da visita poderá ser registrada para avaliação comercial. Os campos do formulário não devem ser enviados a plataformas de publicidade. O rastreamento não está ativo nesta prévia.</p><p><strong>Contratação:</strong> o cadastro solicita contato, não confirma pagamento ou compra. A Bside apresentará as condições formais antes da contratação.</p><p><strong>Status:</strong> este aviso informa o funcionamento da prévia; a política definitiva de privacidade, a identificação legal, o canal de direitos dos titulares e as condições de contratação serão publicados antes da abertura da captação real.</p></dialog>
 <script src="assets/commerce.js"></script>
 <script>
 const ticketInput = document.querySelector('#ticket-medio');
@@ -395,63 +476,101 @@ addEventListener('hashchange', scheduleOfferBar);
 addEventListener('load', refreshOfferBar);
 refreshOfferBar();
 const contactForm = document.querySelector('#contact-form');
+const projectDialog = document.querySelector('#atendimento');
 const statusMessage = document.querySelector('#status');
-let returnFocus;
-document.querySelectorAll('button[data-open]').forEach((button) => {
-  button.addEventListener('click', () => {
-    const destination = button.dataset.open === 'checkout' ? bsideCommerce.checkoutUrl :
-      button.dataset.open === 'atendimento' ? bsideCommerce.contactUrl : '';
-    if (destination) {
-      const url = new URL(destination, location.href);
-      if (url.protocol !== 'https:') return;
-      if (button.dataset.open === 'checkout') bsideConversion('checkout_click');
-      location.assign(url);
-      return;
-    }
-    const openDialog = document.querySelector('dialog[open]');
-    if (!openDialog) returnFocus = button;
-    openDialog?.close('switch');
-    document.getElementById(button.dataset.open).showModal();
+const projectSteps = Array.from(contactForm.querySelectorAll('[data-project-step]'));
+const projectNext = document.querySelector('#project-next');
+const projectBack = document.querySelector('#project-back');
+const projectProgress = document.querySelector('#project-progress');
+const projectStepNames = ['Seu projeto','Seu contato','Confirmação'];
+const intentLabels = {ready_now:'Quero começar meu projeto',next_weeks:'Nas próximas semanas',exploring:'Ainda estou avaliando'};
+const channelLabels = {whatsapp:'WhatsApp',email:'E-mail',direct:'Instagram Direct',phone:'Ligação'};
+let projectIndex=0,returnFocus,sending=false;
+function chosen(name){return contactForm.querySelector('input[name="'+name+'"]:checked')?.value||'';}
+function fieldValue(name){return contactForm.querySelector('[name="'+name+'"]')?.value.trim()||'';}
+function selectedContact(){
+  const channel=chosen('canal');
+  return channel==='email'?fieldValue('email'):channel==='direct'?fieldValue('instagram'):fieldValue('telefone');
+}
+function updateChannel(){
+  const channel=chosen('canal');
+  const key=channel==='whatsapp'||channel==='phone'?'phone':channel;
+  contactForm.querySelectorAll('[data-contact]').forEach(label=>{
+    const active=label.dataset.contact===key;
+    const input=label.querySelector('input');
+    label.hidden=!active;input.disabled=!active;input.required=active;input.setCustomValidity('');
   });
-});
-document.querySelectorAll('dialog').forEach((dialog) => {
-  dialog.addEventListener('close', () => {
-    if (dialog.id === 'atendimento') {
-      contactForm.reset();
-      statusMessage.textContent = '';
-    }
-    if (dialog.returnValue !== 'switch' && !document.querySelector('dialog[open]')) returnFocus?.focus();
-    dialog.returnValue = '';
-  });
-});
-contactForm.addEventListener('submit', async (event) => {
-  event.preventDefault();
-  if (!bsideCommerce.leadEndpoint) {
-    contactForm.reset();
-    statusMessage.textContent = 'Envio simulado. Nenhum dado saiu desta página.';
-    return;
+}
+function projectData(){
+  const intent=chosen('intencao');
+  return {nome:fieldValue('nome'),clinica:fieldValue('clinica'),tem_site:chosen('tem_site'),intencao:intent,canal:chosen('canal'),contato:selectedContact(),oferta:'setup_presenca_digital',valor_brl:699,qualificacao:intent==='ready_now'?'MQL':intent==='next_weeks'?'interesse_futuro':'pesquisa',origem:'bside_landing_page'};
+}
+function renderSummary(){
+  const data=projectData();const dl=document.querySelector('#project-summary');
+  const pairs=[['Nome',data.nome],['Clínica',data.clinica||'Não informado'],['Momento',intentLabels[data.intencao]||''],['Canal',channelLabels[data.canal]||''],['Contato',data.contato]];
+  dl.replaceChildren();
+  pairs.forEach(([label,value])=>{const dt=document.createElement('dt');dt.textContent=label;const dd=document.createElement('dd');dd.textContent=value;dl.append(dt,dd);});
+}
+function showProjectStep(index,focus=true){
+  projectIndex=index;
+  projectSteps.forEach((step,i)=>{step.hidden=i!==index;step.disabled=i!==index;});
+  projectProgress.value=index+1;document.querySelector('#project-step-title').textContent=projectStepNames[index];
+  document.querySelector('#project-step-count').textContent='Etapa '+(index+1)+' de 3';
+  projectBack.hidden=index===0;projectNext.textContent=index===2?(chosen('intencao')==='ready_now'?'Solicitar início por R$ 699 ↗':'Registrar interesse ↗'):'Continuar ↗';
+  statusMessage.textContent='';
+  if(index===1)updateChannel();
+  if(index===2)renderSummary();
+  if(focus){projectSteps[index].querySelector('legend').focus({preventScroll:true});projectDialog.scrollTop=0;}
+}
+function resetProject(){
+  contactForm.reset();contactForm.querySelectorAll('input').forEach(x=>x.setCustomValidity(''));
+  document.querySelector('#project-steps').hidden=false;document.querySelector('#project-success').hidden=true;
+  document.querySelector('#privacy-inline').hidden=true;
+  document.querySelector('#preview-notice').hidden=Boolean(bsideCommerce.leadEndpoint);
+  showProjectStep(0,false);
+}
+function openProject(button){returnFocus=button;resetProject();projectDialog.showModal();}
+document.querySelectorAll('button[data-open]').forEach(button=>button.addEventListener('click',()=>{
+  if(button.dataset.open==='atendimento'||button.dataset.open==='checkout'){openProject(button);return;}
+  returnFocus=button;document.getElementById(button.dataset.open)?.showModal();
+}));
+document.querySelectorAll('dialog').forEach(dialog=>dialog.addEventListener('close',()=>{if(dialog===projectDialog&&!sending)resetProject();returnFocus?.focus();}));
+contactForm.querySelectorAll('input[name="canal"]').forEach(radio=>radio.addEventListener('change',updateChannel));
+contactForm.querySelectorAll('input').forEach(input=>input.addEventListener('input',()=>input.setCustomValidity('')));
+document.querySelector('#show-privacy').addEventListener('click',()=>{const notice=document.querySelector('#privacy-inline');notice.hidden=!notice.hidden;});
+projectBack.addEventListener('click',()=>showProjectStep(projectIndex-1));
+document.querySelector('#project-close').addEventListener('click',()=>projectDialog.close());
+function validContact(){
+  const ch=chosen('canal');let input;
+  if(ch==='whatsapp'||ch==='phone'){
+    input=contactForm.querySelector('[name="telefone"]');const digits=input.value.replace(/\D/g,'');input.setCustomValidity(digits.length<10||digits.length>15?'Informe um número com DDD.':'');
+  }else if(ch==='direct'){
+    input=contactForm.querySelector('[name="instagram"]');input.setCustomValidity(!/^@?[A-Za-z0-9._]{1,30}$/.test(input.value.trim())?'Informe seu @ do Instagram.':'');
   }
-  const submit = contactForm.querySelector('[type="submit"]');
-  submit.disabled = true;
-  try {
-    const values = Object.fromEntries(new FormData(contactForm));
-    const endpoint = new URL(bsideCommerce.leadEndpoint, location.href);
-    if (endpoint.protocol !== 'https:') throw new Error('Endpoint inválido');
-    const response = await fetch(endpoint, {
-      method: 'POST',
-      headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({lead: values, attribution: bsideAttribution()}),
-    });
-    if (!response.ok) throw new Error('Envio indisponível');
-    contactForm.reset();
-    statusMessage.textContent = 'Contato recebido.';
-    bsideConversion('lead_received');
-  } catch {
-    statusMessage.textContent = 'Não foi possível enviar. Tente novamente.';
-  } finally {
-    submit.disabled = false;
+  return contactForm.reportValidity();
+}
+contactForm.addEventListener('submit',async event=>{
+  event.preventDefault();if(sending)return;
+  if(projectIndex===1&&!validContact())return;
+  if(!contactForm.reportValidity())return;
+  if(projectIndex<2){showProjectStep(projectIndex+1);return;}
+  if(!bsideCommerce.leadEndpoint){
+    statusMessage.textContent='Prévia concluída. Nenhuma informação foi enviada; o recebimento ainda não está configurado.';return;
   }
+  sending=true;projectNext.disabled=true;projectBack.disabled=true;projectNext.textContent='Enviando…';
+  try{
+    const lead=projectData();const endpoint=new URL(bsideCommerce.leadEndpoint,location.href);
+    if(endpoint.protocol!=='https:')throw new Error('Endpoint inválido');
+    const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({lead,attribution:bsideAttribution()})});
+    if(!response.ok)throw new Error('Envio indisponível');
+    document.querySelector('#project-steps').hidden=true;document.querySelector('#project-success').hidden=false;
+    document.querySelector('#project-success-text').textContent='A Bside entrará em contato por '+channelLabels[lead.canal]+' para '+(lead.intencao==='ready_now'?'formalizar o início do seu projeto.':'conversar sobre os próximos passos.');
+    document.querySelector('#project-close').focus({preventScroll:true});
+    bsideConversion(lead.qualificacao==='MQL'?'project_mql_received':'project_interest_received');
+  }catch{statusMessage.textContent='Não foi possível registrar seu pedido. Confira sua conexão e tente novamente.';}
+  finally{sending=false;projectNext.disabled=false;projectBack.disabled=false;projectNext.textContent=chosen('intencao')==='ready_now'?'Solicitar início por R$ 699 ↗':'Registrar interesse ↗';}
 });
+resetProject();
 </script>
 </body>
 </html>
