@@ -122,3 +122,9 @@ Data / commit base / referência ou feedback / problema observado / hipótese / 
 - Feedback: manter rolagem automática e retirar o botão quadrado de pausa que compete com as setas.
 - Decisão: controle textual Auto ligado/Auto pausado integrado ao contador, mantendo operação por teclado e escolha explícita de pausa. Intervalo de 8 s após a última rolagem; gestos e setas não desativam permanentemente o avanço. Suspender enquanto houver interação, foco de teclado, hover em desktop, seção fora da vista, aba oculta ou preferência de movimento reduzido.
 - Escopo: somente controles e lógica do carrossel de benefícios Bside; Vitta, copy, oferta, formulário e integrações preservados. Revisão estática e confirmação de commit; teste de navegador pendente se a conexão continuar indisponível.
+
+### Busca animada — 03/12/2026
+
+- Feedback: simular digitação humana e resposta progressiva, em vez de texto estático ou revelação por máscara.
+- Decisão: reutilizar data-search-story na abertura e nos exemplos Google/Maps e ChatGPT/Meta AI; digitação por caracteres e resposta ilustrativa progressiva, com espaço reservado, replay opcional, movimento finito e fallback estático para movimento reduzido ou JS indisponível. Não imitar resultado real, ranking ou recomendação verificada. Sem bibliotecas ou chamadas externas.
+- Validação: sintaxe do script, IDs, âncoras e escopo revisados estaticamente; navegador integrado continua bloqueado por falta do contexto de origem. Revisão visual e PageSpeed pendentes.
