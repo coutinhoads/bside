@@ -114,3 +114,17 @@ Feedback de navegação no iPhone 14 Plus: excesso de extensão, texto pequeno, 
 ## Refinamento estratégico premium — 03/12/2026
 
 Referências discutidas: Squarespace (personalização e clareza), Hyper3D (profundidade e iluminação), Postideal (identificação com o nicho) e Raposo/Giulia (microinterações). Bside reforça serviço pronto e conhecimento aplicado, sem desqualificar ferramentas de IA; acabamento com gradientes estáticos, sombras seletivas e carrossel mais lento (8s), pausado por interação. Vitta mantém identidade editorial, hero aprovado, fotografias, tour e formulário demonstrativo, com ajustes de contraste, leitura e navegação mobile. Sem WebGL, bibliotecas novas, mudanças de preço, escopo, fluxo comercial ou integração. Decisões são hipóteses de melhoria, não resultados comprovados de conversão. Revisão visual em dispositivos e nova medição PageSpeed pendentes.
+
+
+## Componentes editoriais replicáveis — 03/12/2026
+
+Vitta: carrossel horizontal dos três procedimentos com fotografias, gestos nativos, setas, contador e suporte de teclado; procedimentos adicionais permanecem visíveis. Sem autoplay nos cards clínicos para preservar leitura. Fotografias de apresentação e experiência recebem moldura editorial e revelação suave ao entrar na tela. CSS e JS em assets/editorial-motion.css e assets/editorial-motion.js; sem bibliotecas, sem WebGL, respeitando preferência por movimento reduzido. Bside: chamada da demonstração explicita a experiência interativa, sem mudar oferta, formulário ou estrutura.
+
+### Replicação por cliente
+
+1. Briefing único: nome/marca, paleta, fotos autorizadas (retrato, hero, procedimentos, ambiente), serviços, diferenciais, dados profissionais verificados, canais de atendimento e dados realmente necessários no formulário.
+2. Clonar estrutura estática para repositório do cliente, adaptar identidade, conteúdo e imagens; manter os componentes editoriais, os atributos de navegação e os nomes de classes. Configurar variáveis de cor --editorial-card, --editorial-line e --editorial-accent.
+3. Validar links e navegação, formulário e destino real, rastreamento permitido/consentimento, privacidade, SEO, desempenho e responsividade. Remover todos os dados demonstrativos, noindex da Vitta apenas quando houver conteúdo real aprovado e configuração correta; não usar imagens, credenciais ou resultados fictícios como reais.
+4. Apresentar em até sete dias úteis após formalização, pagamento inicial e recebimento integral de informações e acessos. Publicar em domínio do cliente após aprovação e quitação. Não aumentar escopo com efeitos personalizados ou integrações complexas sem novo orçamento.
+
+Componente reutilizável: contêiner data-editorial-carousel com .editorial-rail e filhos .editorial-card, botões data-editorial-prev/next e contador data-editorial-count. Usar IDs únicos para aria-controls. data-editorial-reveal em fotografias editoriais. Teste visual em Safari/iPhone, teclado e novo PageSpeed continua pendente.
