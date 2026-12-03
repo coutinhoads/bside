@@ -916,6 +916,10 @@ footer .small,footer .wrap .btn{font-size:.94rem}
  @keyframes opening-nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
  @keyframes demo-pulse{0%,100%{box-shadow:0 0 0 0 #ddb17600}50%{box-shadow:0 0 0 5px #ddb17635}}
 }
+
+/* Small phones: the label can wrap rather than clip. */
+@media(max-width:340px){.opening-hero .opening-eyebrow{white-space:normal}.opening-hero h1{font-size:2.05rem}}
+@media(prefers-reduced-motion:no-preference){.opening-arrow{animation-iteration-count:4}}
 </style>
 </head>
 <body id="top">
