@@ -280,6 +280,28 @@ header .btn{padding-inline:.65rem;font-size:.78rem;text-align:center}
 .mobile-return{display:none}
 @media(max-width:849px){.mobile-return{display:flex;align-items:center;justify-content:space-between;gap:.65rem;position:fixed;inset:auto 0 0;z-index:5;padding:.45rem 1rem calc(.45rem + env(safe-area-inset-bottom));background:#f5eee6f5;border-top:1px solid #694a3850}.mobile-return>a:first-child{font-weight:800;font-size:.79rem;color:#694a38;min-height:44px;display:flex;align-items:center}.mobile-return .btn{min-height:48px}.demo-credit{padding-bottom:6rem}html{scroll-padding-bottom:76px}}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.btn,.gallery button,.hero-clinician{transition:transform .22s ease,background-color .22s ease}.btn:hover,.hero-clinician:hover{transform:translateY(-2px)}}
+
+/* Experiência editorial interativa: comparador nativo, sem bibliotecas */
+.comparison-section{background:#e9dbcc;border-block:1px solid #694a3827}
+.comparison-layout{display:grid;gap:1.6rem;align-items:center}
+.comparison-copy h2{max-width:11em}.comparison-copy .btn{margin-top:.6rem}
+.comparison-instructions{display:flex;align-items:center;gap:.65rem;color:#694a38;font-size:.85rem;font-weight:700;margin:1.15rem 0 .5rem}
+.comparison-instructions svg{width:28px;height:28px;flex:none}
+.comparison-figure{margin:0;min-width:0}
+.skin-compare{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:620/410;background:#b59d85;border:1px solid #694a3866;border-radius:5px;--compare:50%;touch-action:pan-y}
+.skin-compare img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:center}
+.skin-compare .skin-altered{clip-path:inset(0 0 0 var(--compare));filter:brightness(1.11) contrast(.91) saturate(.87) blur(.5px)}
+.comparison-divider{position:absolute;z-index:2;left:var(--compare);top:0;bottom:0;width:2px;transform:translateX(-50%);background:#fff7ed;pointer-events:none;box-shadow:0 0 7px #23170f66}
+.comparison-handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:50px;height:50px;display:grid;place-items:center;border:1px solid #fff8f0;border-radius:50%;color:#694a38;background:#fff6eb;box-shadow:0 4px 18px #25181055}
+.comparison-handle svg{width:30px;height:30px}
+.comparison-label{position:absolute;z-index:3;top:.8rem;max-width:48%;background:#251810d9;color:#fff6eb;padding:.3rem .6rem;border-radius:3px;font-size:clamp(.6rem,1.5vw,.75rem);line-height:1.35;pointer-events:none}
+.label-left{left:.65rem}.label-right{right:.65rem}
+#skin-range{position:absolute;z-index:4;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.skin-compare:focus-within{outline:3px solid #694a38;outline-offset:4px}
+.comparison-figure figcaption{margin-top:.75rem;color:#67564a;font-size:.76rem;line-height:1.45}
+@media(min-width:850px){.comparison-layout{grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,5rem)}}
+@media(prefers-reduced-motion:no-preference){.comparison-handle{transition:box-shadow .22s ease}.skin-compare:hover .comparison-handle,.skin-compare:focus-within .comparison-handle{box-shadow:0 0 0 7px #f5eee640,0 4px 18px #25181055}.comparison-copy.vitta-arrive{animation:vitta-compare-arrive .65s ease both}}
+@keyframes vitta-compare-arrive{from{transform:translateY(12px);opacity:.7}to{transform:translateY(0);opacity:1}}
 </style>
 </head>
 <body id="inicio">
@@ -294,6 +316,7 @@ header .btn{padding-inline:.65rem;font-size:.78rem;text-align:center}
 <article class="card"><img src="assets/5e5d7a81243aa6d9.jpg" alt="" width="660" height="495" loading="lazy"><div class="card-body"><h3>Harmonização facial</h3><p>Uma avaliação das proporções do rosto para entender quais opções fazem sentido para você.</p><details><summary>O que conversar na avaliação</summary><p>A conversa começa com seus objetivos e com a análise das proporções do rosto. A indicação depende da avaliação individual.</p></details><a href="#avaliacao" data-procedure="Harmonização facial">Quero saber sobre harmonização facial ↘</a></div></article>
 <article class="card"><img src="assets/966e47c829936279.jpg" alt="" width="660" height="495" loading="lazy"><div class="card-body"><h3>Tratamentos para a pele</h3><p>Uma conversa sobre suas dúvidas com textura, firmeza e cuidados com a pele.</p><details><summary>O que conversar na avaliação</summary><p>A primeira visita ajuda a descrever o que incomoda, entender a rotina de cuidados e conversar sobre as opções disponíveis.</p></details><a href="#avaliacao" data-procedure="Tratamentos para a pele">Quero saber sobre tratamentos para a pele ↘</a></div></article>
 <article class="card extra-treatment"><div class="card-body"><h3>Toxina botulínica</h3><p>Converse sobre as marcas de expressão que você gostaria de avaliar.</p><details><summary>O que conversar na avaliação</summary><p>Na consulta, você pode perguntar sobre indicação, cuidados e limites do procedimento.</p></details><a href="#avaliacao" data-procedure="Toxina botulínica">Pedir avaliação ↘</a></div></article><article class="card extra-treatment"><div class="card-body"><h3>Bioestimuladores</h3><p>Converse sobre firmeza, qualidade da pele e expectativas antes de decidir.</p><details><summary>O que conversar na avaliação</summary><p>Na consulta, você pode perguntar sobre indicação, cuidados e limites do procedimento.</p></details><a href="#avaliacao" data-procedure="Bioestimuladores">Pedir avaliação ↘</a></div></article></div><div class="services"><h3>Serviços da clínica</h3><ul><li>Avaliação estética individual</li><li>Planejamento dos cuidados faciais e da pele</li><li>Orientações e acompanhamento após o procedimento</li></ul></div></section>
+<section class="section comparison-section" id="experimente" aria-labelledby="comparison-title"><div class="wrap comparison-layout"><div class="comparison-copy"><span class="label eyeline">Uma experiência interativa</span><h2 id="comparison-title">A beleza está nos detalhes.</h2><p class="intro">Explore de perto como a iluminação e a textura influenciam a apresentação da pele. Arraste o divisor para comparar duas versões da mesma fotografia conceitual.</p><div class="comparison-instructions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M7 8l-4 4 4 4m10-8 4 4-4 4"/></svg><span>Deslize para os lados com o dedo ou mouse.</span></div><a href="#avaliacao" data-procedure="Tratamentos para a pele" class="btn">Conhecer os cuidados com a pele ↘</a></div><figure class="comparison-figure"><div class="skin-compare" id="skin-compare" style="--compare:50%"><img class="skin-original" src="assets/966e47c829936279.jpg" alt="Retrato conceitual para demonstração de comparação de imagens" width="620" height="410" loading="lazy"><img class="skin-altered" src="assets/966e47c829936279.jpg" alt="" aria-hidden="true" width="620" height="410" loading="lazy"><span class="comparison-label label-left">Original</span><span class="comparison-label label-right">Simulação digital</span><span class="comparison-divider" aria-hidden="true"><span class="comparison-handle"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10l-5 5 5 5m8-10 5 5-5 5"/></svg></span></span><input id="skin-range" type="range" min="0" max="100" value="50" aria-label="Comparar fotografia original e simulação digital" aria-describedby="comparison-caption"></div><figcaption id="comparison-caption">Comparação ilustrativa da mesma imagem com tratamento digital de luz e textura. Não representa resultado de procedimento estético, paciente real ou promessa de resultado.</figcaption></figure></div></section>
 <section class="section about" id="quem-sou"><div class="wrap split"><figure><img src="assets/3ef3a98170155f23.jpg" alt="Retrato da personagem Mariana no material original da Vitta" width="478" height="850" loading="lazy"></figure><div><span class="label eyeline">Por trás da Vitta</span><h2>Sou Mariana Costa. Meu trabalho começa por ouvir você.</h2><p class="intro">Na Vitta, meu trabalho começa por ouvir o que trouxe você até aqui. Na primeira avaliação, conversamos sobre as suas expectativas e os cuidados que fazem sentido para o seu rosto e a sua rotina.</p><p class="intro">Acredito que cuidar da aparência também significa respeitar a individualidade. A avaliação é um espaço para esclarecer dúvidas, entender possibilidades e tomar decisões com tranquilidade.</p><div class="care-values"><span>Escuta individual</span><span>Planejamento personalizado</span><span>Orientação e acompanhamento</span></div><a class="btn" href="#avaliacao">Conhecer a avaliação ↘</a></div></div></section>
 <section class="section experience" id="experiencia"><div class="wrap split"><figure><img src="assets/a93991a90b01512e.jpg" alt="Ambiente conceitual com paredes em pedra clara e cortinas de linho" width="700" height="560" loading="lazy"></figure><div><span class="label eyeline">Sua primeira visita</span><h2>Um tempo para conversar sobre você.</h2><ol><li><div><strong>Ouvimos o que você procura.</strong> Conte o que motivou sua visita e tire suas primeiras dúvidas.</div></li><li><div><strong>Conversamos sobre suas opções.</strong> A avaliação ajuda a entender quais cuidados podem fazer sentido.</div></li><li><div><strong>Você decide com calma.</strong> Receba orientação sobre etapas, valores e cuidados antes de decidir.</div></li></ol><a href="#avaliacao" class="btn">Solicitar avaliação ↘</a></div></div></section>
 <section class="section wrap" id="clinica"><span class="label eyeline">O espaço</span><h2>Cada detalhe pensado para acolher você.</h2><p class="intro">Conheça os ambientes conceituais da Vitta, da chegada ao atendimento. Um espaço pensado para uma experiência de cuidado e tranquilidade.</p>
@@ -341,13 +364,54 @@ if (!motionPreference.matches && 'IntersectionObserver' in window) {
     }
   }, {threshold: 0.15, rootMargin: '0px 0px -12px 0px'});
 
-  document.querySelectorAll('.procedures-head, .card, .about figure, #clinica .gallery button, .contact form').forEach((element) => {
+  document.querySelectorAll('.procedures-head, .card, .about figure, #clinica .gallery button, .contact form, .comparison-copy').forEach((element) => {
     if (element.matches('.card, .gallery button')) {
       const index = Array.from(element.parentElement.children).indexOf(element);
       element.style.setProperty('--enter-delay', (index * 65) + 'ms');
     }
     reveal.observe(element);
   });
+}
+
+
+const compareBox = document.querySelector('#skin-compare');
+const compareRange = document.querySelector('#skin-range');
+let compareAnimation = 0;
+let compareTouched = false;
+function setCompare(value){
+  const bounded=Math.max(0,Math.min(100,Math.round(value)));
+  compareRange.value=String(bounded);
+  compareBox.style.setProperty('--compare',bounded+'%');
+  compareRange.setAttribute('aria-valuetext',bounded+'% da imagem original');
+}
+function stopCompareIntro(){compareTouched=true;if(compareAnimation)cancelAnimationFrame(compareAnimation);compareAnimation=0;}
+compareRange.addEventListener('input',()=>{stopCompareIntro();setCompare(Number(compareRange.value));});
+compareRange.addEventListener('pointerdown',stopCompareIntro);
+compareRange.addEventListener('keydown',stopCompareIntro);
+compareBox.addEventListener('pointermove',event=>{
+  if(event.pointerType!=='mouse'||document.activeElement===compareRange&&event.buttons===0)return;
+  stopCompareIntro();
+  const bounds=compareBox.getBoundingClientRect();
+  if(bounds.width>0)setCompare((event.clientX-bounds.left)/bounds.width*100);
+});
+setCompare(50);
+if(!motionPreference.matches&&'IntersectionObserver' in window){
+  const preview=new IntersectionObserver(([entry],observer)=>{
+    if(!entry.isIntersecting)return;
+    observer.disconnect();
+    if(compareTouched)return;
+    let start;
+    function animateCompare(now){
+      if(compareTouched||motionPreference.matches)return;
+      if(start===undefined)start=now;
+      const t=Math.min(1,(now-start)/1800);
+      setCompare(50+24*Math.sin(t*Math.PI*2)*Math.sin(t*Math.PI));
+      if(t<1)compareAnimation=requestAnimationFrame(animateCompare);
+      else{setCompare(50);compareAnimation=0;}
+    }
+    compareAnimation=requestAnimationFrame(animateCompare);
+  },{threshold:.55});
+  preview.observe(compareBox);
 }
 
 const gallery = document.querySelector('#galeria');
