@@ -1020,6 +1020,33 @@ header{border-bottom:0;background:#15110e}
  .editorial-motion .brand-marquee.marquee-visible .brand-marquee-track{animation:marquee-intro 4.6s linear 1 both}
  @keyframes marquee-intro{from{transform:translateX(0)}to{transform:translateX(-clamp(180px,48vw,480px))}}
 }
+
+/* Mobile editorial: usar a largura útil, não comprimir o conteúdo no centro. */
+#vitta .lean-demo-copy h2{color:#241910}
+#vitta .demo-disclaimer{color:#625143}
+#vitta .demo-main-cta{color:#21160d}
+@media(max-width:849px){
+ .opening-hero{padding:clamp(1.6rem,4.5svh,2.6rem) 0 1rem}
+ .opening-hero .opening-layout{width:min(100% - 2rem,600px);min-height:clamp(400px,calc(100svh - 225px),640px);justify-content:space-evenly;align-items:stretch;gap:clamp(1.35rem,3.2svh,2.1rem);text-align:left}
+ .opening-hero .opening-copy{width:100%;max-width:none}
+ .opening-hero .opening-eyebrow{max-width:none;margin:0 0 .85rem;font-size:clamp(.7rem,2.65vw,.84rem);letter-spacing:.025em;text-align:left}
+ .opening-hero h1{font-size:clamp(2.1rem,10.2vw,4rem);line-height:1.08;letter-spacing:-.05em;max-width:none;margin:0;text-align:left;text-wrap:initial}
+ .opening-reveal{display:block;width:fit-content;max-width:100%}
+ .opening-hero .opening-sub{max-width:none;width:100%;font-size:clamp(1rem,4.15vw,1.13rem);line-height:1.5;margin:.9rem 0 0}
+ .opening-hero .opening-offer{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:1rem;row-gap:.35rem;align-items:center;width:100%;text-align:left}
+ .opening-hero .opening-price-label{grid-column:1/-1;margin:0;font-size:.9rem}
+ .opening-hero .opening-price{font-size:clamp(2.85rem,12.3vw,4.15rem);line-height:1.06}
+ .opening-hero .opening-payment{font-size:.85rem;line-height:1.45;margin:0;max-width:18ch}
+ .opening-hero .opening-included{grid-column:1/-1;max-width:none;margin:.25rem 0 0;font-size:.85rem;line-height:1.45}
+ .opening-hero .opening-next{align-self:flex-start;justify-content:flex-start;gap:.7rem}
+ #vitta .lean-demo-copy{text-align:left}
+ #vitta .demo-disclaimer{text-align:left;margin:0}
+}
+@media(max-width:359px){
+ .opening-hero .opening-layout{width:calc(100% - 1.5rem);min-height:0}
+ .opening-hero .opening-offer{column-gap:.65rem}
+ .opening-hero .opening-payment{font-size:.79rem}
+}
 </style>
 </head>
 <body id="top">
