@@ -134,3 +134,9 @@ Data / commit base / referência ou feedback / problema observado / hipótese / 
 - Feedback: explicar visualmente o início, meio e chegada, reduzindo a dependência de texto corrido.
 - Decisão: lista ordenada de três etapas com marcadores conectados, ícones de pagamento, preparação e bandeira de chegada; vertical no mobile, horizontal no desktop, animação breve de entrada, respeitando movimento reduzido. Destaque para 7 dias úteis, sem alterar as condições de contagem, aprovação e publicação.
 - Escopo: seção #processo; demais seções e integrações preservadas. Validação estática de sintaxe e referências. Navegador integrado indisponível nesta sessão; revisão visual e de desempenho pendentes.
+
+### Formulário orientado ao início do projeto — 03/12/2026
+
+- Feedback: a página deve vender; o formulário deve confirmar que o visitante entendeu a proposta e quer receber contato para iniciar o projeto, não solicitar orçamento genérico.
+- Decisão: apresentar investimento e principais inclusões na primeira etapa, destacar intenção imediata sem pré-selecioná-la, manter opções de planejamento e avaliação para qualificação honesta. Confirmar dados, canal e expectativa de contato do desenvolvedor na última etapa. Checkbox obrigatório de ciência da proposta e intenção de contato, adaptado à intenção selecionada; não equivale a contrato, consentimento publicitário ou cobrança. Preservar cinco etapas, schema do payload, classificação MQL, envio seguro e fallback de prévia. A ciência é validação local, não registro contratual no backend.
+- Escopo: #atendimento, textos relacionados à confirmação e estilos locais; oferta, cronograma, integrações e demais seções preservados. Validação estática, sem confirmação visual no navegador integrado (contexto de origem indisponível). Endpoint comercial continua vazio; não iniciar mídia antes de conectar e testar captação.
