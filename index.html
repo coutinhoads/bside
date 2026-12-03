@@ -154,12 +154,12 @@ input,textarea{display:block;width:100%;padding:.65rem;background:#100e0c;color:
 @keyframes bside-gold{from{color:#f4ebdf}to{color:var(--lightgold)}}
 @keyframes bside-preview{from{transform:translateY(8px);opacity:.82}to{transform:none;opacity:1}}
 
-:root{--brand-mark:url(assets/c657cc33ce7147aa.png);--brand-questions:url(assets/1cc9956b28349461.png)}
+
 .brand{display:inline-flex;align-items:center;gap:.52rem;font-size:1.56rem;white-space:nowrap}
-.brand::before{content:"";width:1.24em;height:1.24em;flex:none;background:var(--brand-mark) center/contain no-repeat}
-.hero::before{background:var(--brand-mark) right -5rem center/min(68vw,52rem) auto no-repeat;mask-image:none;opacity:.08}
+
+.hero::before{content:none}
 #faq h2{display:flex;align-items:center;gap:.68rem}
-#faq h2::before{content:"";width:.82em;height:.82em;flex:none;background:var(--brand-questions) center/contain no-repeat}
+
 @media(max-width:359px){.brand{font-size:1.38rem}}
 
 header .wrap{min-height:58px}
@@ -601,17 +601,99 @@ footer .wrap{gap:.9rem}
 header .brand img{width:auto;height:46px;max-width:105px;object-fit:contain}
 footer .footer-brand img{width:124px;height:auto;aspect-ratio:751/444;object-fit:contain}
 @media(max-width:849px){header .brand img{height:42px}footer .footer-brand img{width:112px}}
+
+/* Revisão visual: marca original completa, sem monograma no corpo da página. */
+header .wrap{min-height:88px;gap:1.1rem}
+header .brand-full,footer .brand-full{flex:0 0 auto;white-space:normal;min-width:0;min-height:44px}
+.brand-full::before{content:none!important;display:none!important}
+.brand-full .official-logo{display:block;width:136px;height:auto;aspect-ratio:751/444;flex:none}
+footer .brand-full .official-logo{width:151px}
+.header-mobile-link{display:none}
+.hero-grid>*,.split>*,.inline-project-layout>*,.security-panel>*,.value-compare>*,.faq-layout>*{min-width:0}
+.hero h1,h2,h3{overflow-wrap:break-word;word-break:normal}
+.hero h1{max-width:100%;text-wrap:balance}
+.hero h1 em{display:inline;color:var(--lightgold)}
+.hero .label{max-width:100%;white-space:normal}
+.hero .scene{isolation:isolate}
+.hero .scene::before{background-image:linear-gradient(90deg,#1a100ae8 0%,#1a100a60 58%,transparent),var(--portrait)}
+.hero .scene>div{min-width:0}
+.hero .scene small{font-weight:700}
+.hero .demo figcaption{font-size:.78rem;line-height:1.45}
+#faq h2{display:block;gap:0}
+#oferta .offer-action .actions{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:.8rem}
+#oferta .offer-action .actions>.btn{width:100%;min-height:52px;text-align:center;white-space:normal}
+#oferta .offer-request-note{margin-top:0!important}
+#oferta .offer-trust{margin-top:0}
+#estrutura .bento-features .card{justify-content:flex-start}
+#estrutura .bento-features .feature-link{align-self:flex-start}
+.metric-reference{font-size:.73rem;color:#d4c6b7;line-height:1.4}
+.quality-metric span:last-child{overflow-wrap:normal}
+.feature-search .search-preview,.feature-ai .ai-preview,.feature-track .track-preview{min-width:0;max-width:100%}
+.lead-flow{flex-wrap:wrap;row-gap:.4rem}
+#bonus .bonus-sample{min-width:0;width:100%}
+#bonus .sheet-grid>*{padding:.45rem .3rem}
+.proof-stage{padding-right:42%}
+.proof-stage strong{line-height:1.3}
+.proof-stage small{line-height:1.35}
+.proof-content .btn{width:100%;text-align:center;white-space:normal}
+.proof-content small{line-height:1.45}
+.project-inline-card .project-header>div{min-width:0}
+#contact-form .choice span{min-width:0;overflow-wrap:break-word}
+#contact-form input:not([type=radio]){min-width:0;max-width:100%}
+.project-actions .btn{white-space:normal;text-align:center}
+footer .wrap{align-items:center}
+footer .small{line-height:1.5}
+@media(min-width:850px) and (max-width:1050px){
+  header nav{gap:.85rem;flex-wrap:wrap;justify-content:flex-end}
+  header nav a{font-size:.84rem}
+  .hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:1.5rem}
+}
+@media(max-width:849px){
+  header .wrap{min-height:83px;justify-content:space-between}
+  header .brand-full .official-logo{width:119px}
+  .header-mobile-link{display:inline-flex;align-items:center;gap:.3rem;justify-content:flex-end;min-height:44px;text-decoration:none;color:#e4c08c;font-weight:700;font-size:.82rem;line-height:1.25;text-align:right}
+  .hero .label{font-size:.68rem;letter-spacing:.08em;align-items:flex-start}
+  .hero .label::before{margin-top:.5em}
+  .hero h1{font-size:clamp(1.86rem,7.25vw,2.65rem);letter-spacing:-.04em}
+  .hero .actions{align-items:center}
+  .hero .actions .btn{min-width:0;max-width:100%;text-align:center}
+  .hero .hero-demo-link{font-size:.84rem}
+  .strip .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .strip .wrap>div{min-width:0}
+  .strip strong,.strip span{overflow-wrap:break-word}
+  .rail-controls .rail-buttons{flex:none}
+  .rail-controls .rail-hint{min-width:0}
+  #estrutura .bento-features .feature-main .feature-devices{flex:0 0 auto}
+  .quality-ring{max-width:100%}
+  .proof-stage{padding:.8rem 38% .8rem .8rem}
+  .proof-stage span{font-size:1.9rem}
+  .proof-stage strong{font-size:.95rem}
+  #oferta .offer-group .checks li{line-height:1.5}
+  .sticky{gap:.6rem;padding-inline:clamp(.65rem,4vw,1.25rem)}
+  .sticky strong{flex:none}
+  .sticky .btn{min-width:0;max-width:100%;text-align:center;line-height:1.25;font-size:.87rem;padding:.55rem .75rem}
+  footer .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:.7rem}
+  footer .brand-full .official-logo{width:135px}
+  footer .wrap .btn{grid-column:auto;justify-self:center;font-size:.85rem}
+}
+@media(max-width:359px){
+  header .brand-full .official-logo{width:110px}
+  .header-mobile-link{font-size:.76rem}
+  .hero h1{font-size:1.86rem}
+  .hero .actions .btn{font-size:.82rem}
+  .quality-metric span:last-child{overflow-wrap:anywhere}
+}
 </style>
 </head>
 <body id="top">
-<header><div class="wrap"><a class="brand" href="#top" aria-label="Bside, início"><img src="assets/bside-logo.svg" width="751" height="444" alt=""></a><nav aria-label="Menu principal"><a href="#estrutura">O que está incluso</a><a href="#vitta">Demo Vitta</a><a href="#faq">Perguntas frequentes</a><a href="#atendimento">Iniciar projeto</a></nav></div></header>
+<header><div class="wrap"><a class="brand brand-full" href="#top" aria-label="Bside Assessoria, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 751 444" width="751" height="444" class="official-logo" aria-hidden="true" focusable="false"><path fill="#AE7C3C" fill-rule="evenodd" d="M728,404 714,439 718,439 722,431 739,431 743,439 747,439 733,404ZM730,410 732,411 737,427 723,426ZM703,404 703,439 707,439 707,404ZM668,404 668,439 671,439 672,426 680,426 689,439 694,439 685,427 693,419 693,411 691,407 686,404ZM671,408 684,407 689,411 689,418 685,422 673,423 671,421ZM525,404 525,439 547,439 547,436 529,435 530,423 545,423 545,419 530,419 529,408 546,407 546,404ZM432,404 418,439 422,439 426,431 443,431 446,438 451,439 437,405ZM434,410 441,424 440,427 427,426ZM633,404 623,413 623,429 625,433 633,439 647,439 657,430 659,421 658,415 648,404ZM635,407 645,407 649,409 654,416 654,427 644,436 632,434 626,426 626,416 629,411ZM596,403 589,409 590,418 606,424 610,427 611,431 606,436 598,436 592,431 592,429 588,429 590,435 596,439 608,439 614,434 614,426 608,421 595,417 592,411 600,406 607,408 610,413 614,413 614,411 608,404ZM560,404 555,410 556,417 563,422 574,425 577,428 577,432 572,436 562,435 558,429 555,429 555,432 562,439 575,439 581,433 580,425 574,421 563,418 559,414 559,410 567,406 574,408 577,413 580,413 580,410 572,403ZM498,403 493,405 490,409 490,416 498,422 509,425 512,432 507,436 499,436 493,429 489,429 493,437 506,440 514,436 516,428 511,422 496,417 494,415 494,410 497,407 503,406 507,407 511,413 515,413 514,408 507,403ZM464,403 457,408 457,417 462,421 475,425 478,428 478,433 474,436 466,436 461,433 460,429 456,429 456,432 463,439 476,439 482,433 481,425 473,420 464,418 460,414 460,411 462,408 468,406 475,408 478,413 482,413 481,409 476,404ZM674,271 674,379 684,377 732,377 733,379 746,377 746,368 734,370 732,375 687,374 687,326 689,324 730,315 723,314 701,321 688,323 687,274 732,273 733,284 746,282 746,269 737,271 688,271 687,269ZM560,271 560,379 570,377 608,379 621,376 634,369 647,354 653,336 653,310 645,290 631,277 613,270 570,269ZM575,270 602,271 616,276 630,288 638,303 640,312 640,336 638,346 629,365 614,376 598,378 576,376 573,374 573,272ZM535,269 522,271 522,379 535,377ZM421,276 414,284 412,290 412,302 416,309 429,316 463,321 475,326 486,336 490,350 488,360 481,370 473,375 461,378 448,377 435,372 429,368 417,354 412,362 419,369 430,375 448,379 478,378 492,373 499,366 503,354 503,345 499,336 491,329 481,324 468,320 446,317 433,312 425,302 425,291 434,277 447,271 459,270 474,273 483,278 491,286 498,278 484,272 468,269 437,270ZM3,12 3,422 52,414 145,422 205,422 246,419 279,414 311,405 330,397 355,380 372,359 378,347 384,327 386,313 386,285 381,258 370,233 361,220 348,207 331,195 292,179 313,171 327,161 337,149 346,130 351,103 350,81 345,63 334,45 319,31 296,18 268,9 238,4 54,3ZM311,222 324,245 330,264 334,297 333,313 328,335 321,351 311,366 290,386 261,402 238,409 207,414 169,415 65,407 57,406 55,404 56,216 96,210 193,184 217,181 241,181 256,184 276,192 294,204ZM55,13 57,11 208,11 236,16 260,26 270,33 284,47 293,63 297,77 297,110 293,126 287,139 271,158 264,163 245,171 195,176 163,183 92,203 56,208Z"/></svg></a><nav aria-label="Menu principal"><a href="#estrutura">O que está incluso</a><a href="#vitta">Demo Vitta</a><a href="#faq">Perguntas frequentes</a><a href="#atendimento">Iniciar projeto</a></nav><a class="header-mobile-link" href="vitta.html">Ver demonstração <span aria-hidden="true">↗</span></a></div></header>
 <main>
 <section class="hero" aria-labelledby="headline"><div class="wrap hero-grid">
 <div><span class="label">Para profissionais e clínicas de estética avançada</span><h1 id="headline">Valorize seus procedimentos. <em>Não dispute pacientes apenas pelo preço.</em></h1><p>Seu primeiro site ou uma nova versão para valorizar seu trabalho, apresentar seus procedimentos e facilitar o contato de novos pacientes. Seja você autônomo ou tenha uma clínica.</p>
 <div class="buyline"><strong class="price">R$ 699</strong><span class="small">À vista · pagamento único · 12 meses de hospedagem</span></div>
 <div class="actions"><a class="btn" href="#atendimento">Quero iniciar meu projeto <span aria-hidden="true">↗</span></a><a class="hero-demo-link" href="vitta.html">Ver demonstração</a></div>
 <p class="micro">Projeto para aprovação em até 7 dias úteis após recebermos as informações e materiais necessários.</p><div class="trust-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/></svg><span>Conexão segura e cuidado com seus dados desde o desenvolvimento.</span></div></div>
-<figure class="demo hero-devices"><a class="frame" href="vitta.html" aria-label="Ver demonstração Vitta"><div class="framebar"><span aria-hidden="true">● ● ●</span> Prévia da Vitta Estética Avançada</div><div class="scene"><div><div class="vitta">Vitta</div><strong>Realce sua beleza. Preserve sua essência.</strong><small>Explorar a experiência ↗</small></div></div></a><a class="hero-phone" href="vitta.html" aria-label="Abrir a versão mobile da demonstração"><img src="assets/vitta-mobile.jpg" alt="" width="373" height="840" loading="lazy"></a><figcaption>Vitta Estética Avançada · Projeto conceitual com imagem ilustrativa gerada por IA</figcaption></figure>
+<figure class="demo hero-devices"><a class="frame" href="vitta.html" aria-label="Ver demonstração Vitta"><div class="framebar"><span aria-hidden="true">● ● ●</span> Prévia da Vitta Estética Avançada</div><div class="scene"><div><div class="vitta">Vitta</div><strong>Realce sua beleza. Preserve sua essência.</strong><small>Explorar a experiência ↗</small></div></div></a><a class="hero-phone" href="vitta.html" aria-label="Abrir a versão mobile da demonstração"><img src="assets/vitta-mobile.jpg" alt="" width="373" height="840" loading="lazy"></a><figcaption>Vitta · Demonstração de site profissional. Imagem conceitual.</figcaption></figure>
 <a class="section-cue hero-cue" href="#identificacao">Entenda por que isso importa <span aria-hidden="true">↓</span></a></div></section>
 <div class="strip"><div class="wrap"><div><strong>Identidade própria</strong><span>Visual e textos personalizados</span></div><div><strong>Pensado para o celular</strong><span>Feito para navegar no celular</span></div><div><strong>12 meses incluídos</strong><span>Site online com conexão segura</span></div></div></div>
 <section class="band cream" id="identificacao"><div class="wrap"><span class="label">Você se identifica com alguma dessas situações?</span><h2>Seu trabalho vale mais do que uma comparação de preços.</h2><p class="intro">Você investe em formação, técnicas e atendimento. Mas será que quem conhece seu trabalho pela internet percebe todo esse valor?</p><div class="pain-grid" id="dores-rail" data-mobile-rail="Situações do seu dia a dia" aria-label="Situações do seu dia a dia"><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l1.5-3A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 10h6m-6 4h4"/></svg><h3>Pacientes pedem orçamento e desaparecem?</h3><p>Quando seus diferenciais não estão claros, o preço pode virar o principal critério de comparação.</p></article><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="m8.5 13-2 8 5.5-3 5.5 3-2-8"/></svg><h3>Você divulga seu trabalho no Instagram, mas falta algo?</h3><p>Quem chega ao seu perfil precisa entender o que você faz, por que escolher você e como agendar uma avaliação.</p></article><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><h3>Seu site não existe ou não traz contatos?</h3><p>Se você ainda não tem um site ou o atual não funciona como gostaria, pode estar deixando de mostrar seus diferenciais.</p></article></div><p class="pain-close">Ajude seus futuros pacientes a entender seu valor antes de decidir apenas pelo preço.</p></div></section>
@@ -641,7 +723,7 @@ footer .footer-brand img{width:124px;height:auto;aspect-ratio:751/444;object-fit
 <article class="card feature-main"><div class="feature-devices" aria-hidden="true"><div class="feature-browser"><div class="feature-browser-bar">● ● ●</div><div class="feature-screen"><span>Vitta</span><strong>Realce sua beleza.<br>Preserve sua essência.</strong><small>Conheça os procedimentos ↗</small></div></div><img src="assets/vitta-mobile.jpg" alt="" width="373" height="840" loading="lazy"></div><span class="label">Design personalizado</span><h3>Seu trabalho em outro nível.</h3><p>Um site com a sua identidade, suas fotos e seus procedimentos, que transmite profissionalismo e funciona bem no celular.</p><a class="feature-link" href="vitta.html">Explore a demonstração de site Vitta ↗</a></article>
 <article class="card feature-search"><svg class="feature-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><div class="search-preview" aria-hidden="true"><span>⌕ &nbsp; Estética na minha região</span><strong>Seu nome ou sua marca</strong><small>Procedimentos · Sobre você · Contato</small></div><h3>Facilite sua descoberta no Google</h3><p>Preparamos seu site para ajudar o Google a entender quem você é, o que faz e onde atende. Isso é o SEO local.</p></article>
 <article class="card feature-ai"><svg class="feature-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6L12 2z"/></svg><div class="ai-preview" aria-hidden="true"><span>ChatGPT · Google AI</span><small>Conteúdo estruturado<br>Informações claras sobre seu trabalho</small></div><h3>Preparado para buscas com IA</h3><p>Organizamos as informações do seu site para facilitar a leitura por ferramentas como o ChatGPT, sem prometer recomendações.</p></article>
-<article class="card feature-speed"><div class="quality-metrics compact-quality"><div class="quality-metric"><span class="quality-ring"><strong>100</strong><small>/ 100</small></span><span>Desempenho</span></div><div class="quality-metric"><span class="quality-ring"><strong>100</strong><small>/ 100</small></span><span>SEO</span></div></div><h3>Um site rápido, sem complicação</h3><p>Uma experiência rápida no celular, sem fazer seus visitantes esperar para conhecer seu trabalho. Confira as notas de referência da Bside.</p><a class="feature-link" href="https://pagespeed.web.dev/analysis/https-coutinhoads-github-io-bside/jsxfaxuprzpgxuywnq02vn?form_factor=mobile" target="_blank" rel="noopener noreferrer">Consultar PageSpeed Insights ↗</a></article>
+<article class="card feature-speed"><div class="quality-metrics compact-quality"><div class="quality-metric"><span class="quality-ring"><strong>100</strong><small>/ 100</small></span><span>Desempenho</span></div><div class="quality-metric"><span class="quality-ring"><strong>100</strong><small>/ 100</small></span><span>SEO</span></div></div><h3>Um site rápido, sem complicação</h3><p>Uma experiência rápida no celular, sem fazer seus visitantes esperar para conhecer seu trabalho. Confira as notas de referência da Bside.</p><small class="metric-reference">Teste mobile de referência · 03/12/2026</small><a class="feature-link" href="https://pagespeed.web.dev/analysis/https-coutinhoads-github-io-bside/jsxfaxuprzpgxuywnq02vn?form_factor=mobile" target="_blank" rel="noopener noreferrer">Consultar PageSpeed Insights ↗</a></article>
 <article class="card feature-track"><svg class="feature-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 15l5-5 4 3 5-7"/></svg><div class="track-preview" aria-hidden="true"><span>Origem</span><strong>Meta Ads</strong><span>Evento</span><strong>Contato</strong></div><h3>Entenda de onde vêm seus contatos</h3><p>Preparamos seu site para medir visitas e ações de interesse com Google Analytics e Pixel da Meta, conforme acessos e consentimento. Sem envio de dados sensíveis.</p></article>
 <article class="card feature-leads"><svg class="feature-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8m-8 4h5"/></svg><div class="lead-flow" aria-hidden="true"><span>Site</span><b>→</b><span>Formulário</span><b>→</b><span>Atendimento</span></div><h3>Facilite o contato de novos pacientes</h3><p>Quem se interessa encontra um caminho fácil para falar com você: WhatsApp, Instagram ou formulário, com backup dos contatos do formulário em planilha. Integrações especiais são avaliadas à parte.</p></article>
 <article class="card feature-host"><svg class="feature-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/></svg><div class="hosting-preview" aria-hidden="true"><strong>12 meses</strong><small>Hospedagem · SSL</small></div><h3>Hospedagem e segurança</h3><p>Seu site fica online por 12 meses, com conexão segura e revisão técnica antes da publicação. Endereço próprio opcional.</p></article>
@@ -724,7 +806,7 @@ footer .footer-brand img{width:124px;height:auto;aspect-ratio:751/444;object-fit
 
 
 </main>
-<footer><div class="wrap"><a class="brand footer-brand" href="#top" aria-label="Bside, início da página"><img src="assets/bside-logo.svg" width="751" height="444" alt="Bside Assessoria"></a><p class="small">Marketing, tecnologia e presença digital</p><button class="btn outline" type="button" data-open="termos">Privacidade e termos</button></div></footer>
+<footer><div class="wrap"><a class="brand brand-full footer-brand" href="#top" aria-label="Bside Assessoria, início da página"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 751 444" width="751" height="444" class="official-logo" aria-hidden="true" focusable="false"><path fill="#AE7C3C" fill-rule="evenodd" d="M728,404 714,439 718,439 722,431 739,431 743,439 747,439 733,404ZM730,410 732,411 737,427 723,426ZM703,404 703,439 707,439 707,404ZM668,404 668,439 671,439 672,426 680,426 689,439 694,439 685,427 693,419 693,411 691,407 686,404ZM671,408 684,407 689,411 689,418 685,422 673,423 671,421ZM525,404 525,439 547,439 547,436 529,435 530,423 545,423 545,419 530,419 529,408 546,407 546,404ZM432,404 418,439 422,439 426,431 443,431 446,438 451,439 437,405ZM434,410 441,424 440,427 427,426ZM633,404 623,413 623,429 625,433 633,439 647,439 657,430 659,421 658,415 648,404ZM635,407 645,407 649,409 654,416 654,427 644,436 632,434 626,426 626,416 629,411ZM596,403 589,409 590,418 606,424 610,427 611,431 606,436 598,436 592,431 592,429 588,429 590,435 596,439 608,439 614,434 614,426 608,421 595,417 592,411 600,406 607,408 610,413 614,413 614,411 608,404ZM560,404 555,410 556,417 563,422 574,425 577,428 577,432 572,436 562,435 558,429 555,429 555,432 562,439 575,439 581,433 580,425 574,421 563,418 559,414 559,410 567,406 574,408 577,413 580,413 580,410 572,403ZM498,403 493,405 490,409 490,416 498,422 509,425 512,432 507,436 499,436 493,429 489,429 493,437 506,440 514,436 516,428 511,422 496,417 494,415 494,410 497,407 503,406 507,407 511,413 515,413 514,408 507,403ZM464,403 457,408 457,417 462,421 475,425 478,428 478,433 474,436 466,436 461,433 460,429 456,429 456,432 463,439 476,439 482,433 481,425 473,420 464,418 460,414 460,411 462,408 468,406 475,408 478,413 482,413 481,409 476,404ZM674,271 674,379 684,377 732,377 733,379 746,377 746,368 734,370 732,375 687,374 687,326 689,324 730,315 723,314 701,321 688,323 687,274 732,273 733,284 746,282 746,269 737,271 688,271 687,269ZM560,271 560,379 570,377 608,379 621,376 634,369 647,354 653,336 653,310 645,290 631,277 613,270 570,269ZM575,270 602,271 616,276 630,288 638,303 640,312 640,336 638,346 629,365 614,376 598,378 576,376 573,374 573,272ZM535,269 522,271 522,379 535,377ZM421,276 414,284 412,290 412,302 416,309 429,316 463,321 475,326 486,336 490,350 488,360 481,370 473,375 461,378 448,377 435,372 429,368 417,354 412,362 419,369 430,375 448,379 478,378 492,373 499,366 503,354 503,345 499,336 491,329 481,324 468,320 446,317 433,312 425,302 425,291 434,277 447,271 459,270 474,273 483,278 491,286 498,278 484,272 468,269 437,270ZM3,12 3,422 52,414 145,422 205,422 246,419 279,414 311,405 330,397 355,380 372,359 378,347 384,327 386,313 386,285 381,258 370,233 361,220 348,207 331,195 292,179 313,171 327,161 337,149 346,130 351,103 350,81 345,63 334,45 319,31 296,18 268,9 238,4 54,3ZM311,222 324,245 330,264 334,297 333,313 328,335 321,351 311,366 290,386 261,402 238,409 207,414 169,415 65,407 57,406 55,404 56,216 96,210 193,184 217,181 241,181 256,184 276,192 294,204ZM55,13 57,11 208,11 236,16 260,26 270,33 284,47 293,63 297,77 297,110 293,126 287,139 271,158 264,163 245,171 195,176 163,183 92,203 56,208Z"/></svg></a><p class="small">Marketing, tecnologia e presença digital</p><button class="btn outline" type="button" data-open="termos">Privacidade e termos</button></div></footer>
 <aside class="sticky" aria-label="Oferta Bside"><strong>R$ 699</strong><a class="btn" href="#atendimento">Iniciar meu projeto ↗</a></aside>
 <dialog id="termos" aria-labelledby="terms-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><h2 id="terms-title">Privacidade e solicitação de projeto</h2><p><strong>Uso dos dados:</strong> o formulário foi projetado para receber somente os dados necessários para responder ao pedido, identificar o momento da contratação e organizar o início do projeto.</p><p><strong>Dados solicitados:</strong> nome, perfil profissional ou nome da empresa (opcional), situação do site, intenção e contato no canal escolhido. Não informe dados de saúde, dados de pacientes ou informações de cartão.</p><p><strong>Medição de visitas:</strong> a origem da visita poderá ser registrada para avaliação comercial. Os campos do formulário não devem ser enviados a plataformas de publicidade. O rastreamento não está ativo nesta prévia.</p><p><strong>Contratação:</strong> o cadastro solicita contato, não confirma pagamento ou compra. A Bside apresentará as condições formais antes da contratação.</p><p><strong>Status:</strong> este aviso informa o funcionamento da prévia; a política definitiva de privacidade, a identificação legal, o canal de direitos dos titulares e as condições de contratação serão publicados antes da abertura da captação real.</p></dialog>
 <script src="assets/commerce.js"></script>
