@@ -472,7 +472,7 @@ section.band{padding-block:clamp(3rem,6.7vw,6.25rem)}
   <div class="project-header"><div><span class="label">Setup Bside · R$ 699</span><h2 id="contact-title">Vamos iniciar seu projeto.</h2></div><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form></div>
   <p class="project-intro" id="contact-note">Conte um pouco sobre sua clínica e escolha como prefere receber nosso contato. Não há cobrança nesta etapa.</p><div class="trust-line form-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/></svg><span>Apenas o contato que você escolher. Não solicitamos cartão, senha ou dados de pacientes.</span></div>
   <p id="preview-notice" class="preview-notice" hidden>Prévia de teste: utilize dados fictícios. A integração de recebimento ainda não está ativa.</p>
-  <form id="contact-form" aria-describedby="contact-note">
+  <form id="contact-form" method="post" aria-describedby="contact-note">
     <div id="project-steps">
       <div class="project-progress"><span id="project-step-title">Seu projeto</span><span id="project-step-count" aria-live="polite">Etapa 1 de 3</span></div>
       <progress id="project-progress" value="1" max="3" aria-label="Progresso do formulário"></progress>
