@@ -413,8 +413,8 @@ section.band{padding-block:clamp(3rem,6.7vw,6.25rem)}
           <label class="choice"><input type="radio" name="intencao" value="next_weeks"><span><strong>Quero começar nas próximas semanas</strong><small>Estou organizando minha presença digital.</small></span></label>
           <label class="choice"><input type="radio" name="intencao" value="exploring"><span><strong>Ainda estou avaliando</strong><small>Quero entender se faz sentido para minha clínica.</small></span></label>
         </div>
-        <label class="field-label" for="has-site">Sua clínica já possui site?</label>
-        <div class="choice-list compact-choices">
+        <p class="field-label" id="site-question">Sua clínica já possui site?</p>
+        <div class="choice-list compact-choices" role="group" aria-labelledby="site-question">
           <label class="choice"><input type="radio" name="tem_site" value="no" required><span>Não</span></label>
           <label class="choice"><input type="radio" name="tem_site" value="yes"><span>Sim</span></label>
         </div>
@@ -422,8 +422,8 @@ section.band{padding-block:clamp(3rem,6.7vw,6.25rem)}
       <fieldset data-project-step hidden><legend tabindex="-1">Como podemos falar com você?</legend>
         <label class="field-label">Seu nome<input name="nome" required maxlength="80" autocomplete="name" placeholder="Como podemos chamar você?"></label>
         <label class="field-label">Nome ou Instagram da clínica <small class="optional">(opcional)</small><input name="clinica" maxlength="120" placeholder="Ex.: Vitta Estética"></label>
-        <div class="field-label">Qual canal você prefere?</div>
-        <div class="choice-list channels">
+        <div class="field-label" id="channel-question">Qual canal você prefere?</div>
+        <div class="choice-list channels" role="group" aria-labelledby="channel-question">
           <label class="choice"><input type="radio" name="canal" value="whatsapp" required><span>WhatsApp</span></label>
           <label class="choice"><input type="radio" name="canal" value="email"><span>E-mail</span></label>
           <label class="choice"><input type="radio" name="canal" value="direct"><span>Instagram Direct</span></label>
@@ -535,6 +535,8 @@ document.querySelectorAll('button[data-open]').forEach(button=>button.addEventLi
   returnFocus=button;document.getElementById(button.dataset.open)?.showModal();
 }));
 document.querySelectorAll('dialog').forEach(dialog=>dialog.addEventListener('close',()=>{if(dialog===projectDialog&&!sending)resetProject();returnFocus?.focus();}));
+projectDialog.addEventListener('cancel',event=>{if(sending)event.preventDefault();});
+projectDialog.querySelector('.close').addEventListener('click',event=>{if(sending)event.preventDefault();});
 contactForm.querySelectorAll('input[name="canal"]').forEach(radio=>radio.addEventListener('change',updateChannel));
 contactForm.querySelectorAll('input').forEach(input=>input.addEventListener('input',()=>input.setCustomValidity('')));
 document.querySelector('#show-privacy').addEventListener('click',()=>{const notice=document.querySelector('#privacy-inline');notice.hidden=!notice.hidden;});
