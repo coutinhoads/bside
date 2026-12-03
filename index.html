@@ -151,6 +151,8 @@ header .brand{justify-content:center;min-width:44px;min-height:44px}
 header .brand::before{content:none}
 header .brand img{display:block;width:35px;height:35px;flex:none}
 @media(min-width:850px){header .wrap{min-height:65px}}
+
+.sticky[hidden]{display:none}
 </style>
 </head>
 <body id="top">
@@ -175,7 +177,7 @@ header .brand img{display:block;width:35px;height:35px;flex:none}
 <article class="card"><h3>Uma rodada de ajustes</h3><p>Revise o projeto e envie seus ajustes antes da publicação.</p></article></div></div></section>
 <section class="band cream" id="vitta"><div class="wrap split">
 <div><span class="label">Demonstração</span><h2>Explore a Vitta Estética Avançada</h2><p class="intro">Abra a página no celular, escolha um procedimento e experimente o caminho que um paciente faria até pedir uma avaliação.</p><div class="actions"><a class="btn" href="vitta.html">Explorar a Vitta ↗</a></div><p class="demo-details">Procedimentos, profissional, clínica e mapa em uma experiência navegável.</p></div>
-<div class="proof"><h3>Projetos de Carlos Coutinho</h3><p class="intro">Exemplos de desenvolvimento web realizados na Castelo Ads em outros segmentos. Os projetos são versões demonstrativas autorizadas para portfólio.</p><div class="actions"><a href="https://coutinhoads.github.io/portfolio/bottega-ink/">Bottega Ink ↗</a><a href="https://coutinhoads.github.io/portfolio/art-by-raposo/">Art by Raposo ↗</a></div><p class="micro">Espaço reservado para cases Bside, métricas verificadas e apresentação da equipe.</p></div>
+<div class="proof"><h3>Quem faz seu site</h3><p class="intro">Sou Carlos Coutinho. Estes são projetos de outros segmentos que desenvolvi na Castelo Ads, apresentados com autorização.</p><div class="actions"><a href="https://coutinhoads.github.io/portfolio/bottega-ink/">Bottega Ink ↗</a><a href="https://coutinhoads.github.io/portfolio/art-by-raposo/">Art by Raposo ↗</a></div></div>
 </div></section>
 <section class="band"><div class="wrap"><span class="label">Incluídos nos R$ 699</span><h2>Quatro bônus para colocar o site em operação</h2><div class="grid four">
 <article class="card"><h3>Kit Google Meu Negócio</h3><p>Descrição, categorias, sugestões de serviços e orientações para o Perfil da Empresa. A criação e a verificação ficam com o responsável pela clínica.</p></article>
@@ -189,7 +191,7 @@ header .brand img{display:block;width:35px;height:35px;flex:none}
 <li class="card"><h3>Desenvolvimento</h3><p>A Bside monta a página, escreve a copy e prepara as integrações previstas.</p></li>
 <li class="card"><h3>Aprovação</h3><p>Receba o projeto em até 7 dias úteis após o briefing completo, materiais e acessos. Você tem uma rodada de ajustes.</p></li>
 </ol></div></section>
-<section class="band" id="oferta"><div class="wrap offer split"><div><span class="label">Setup de presença digital Bside</span><h2>Seu site pronto para receber futuros pacientes</h2><ul class="checks"><li>Site responsivo, copy e até três fotos tratadas com IA</li><li>SEO técnico e local, com preparação para buscas com IA</li><li>Formulário, atendimento, backup e mensuração</li><li>Kit assistido para o Perfil da Empresa no Google</li><li>12 meses de hospedagem com SSL e uma rodada de ajustes</li></ul></div><div><div class="price">R$ 699</div><p>Pagamento único pela implantação. Hospedagem incluída no primeiro ano.</p><p class="micro">Domínio próprio opcional, contratado pelo cliente.</p><div class="actions"><button type="button" class="btn" data-open="checkout">Contratar setup ↗</button><button type="button" class="btn outline" data-open="atendimento">Falar com a Bside</button></div></div></div></section>
+<section class="band" id="oferta"><div class="wrap offer split"><div><span class="label">Setup de presença digital Bside</span><h2>Seu site pronto para receber futuros pacientes</h2><ul class="checks"><li>Site responsivo, copy e até três fotos tratadas com IA</li><li>SEO técnico e local, com preparação para buscas com IA</li><li>Formulário, atendimento, backup e mensuração</li><li>Kit assistido para o Perfil da Empresa no Google</li><li>12 meses de hospedagem com SSL e uma rodada de ajustes</li></ul></div><div><div class="price">R$ 699</div><p>Pagamento único pela implantação. Hospedagem incluída no primeiro ano.</p><p class="micro">Domínio próprio opcional, contratado pelo cliente.</p><div class="actions"><button type="button" class="btn" data-open="checkout">Contratar por R$ 699 ↗</button><button type="button" class="btn outline" data-open="atendimento">Falar com a Bside</button></div></div></div></section>
 <section class="band cream" id="faq"><div class="wrap"><h2>Perguntas frequentes</h2><div class="faq">
 <details><summary>Tenho que pagar mensalidade?</summary><p>O pagamento de R$ 699 inclui a implantação e os primeiros 12 meses de hospedagem. As condições de renovação serão informadas antes da contratação.</p></details>
 <details><summary>Preciso ter domínio próprio?</summary><p>Você pode usar um subdomínio da Bside. Se preferir um endereço próprio, contrate o domínio e a Bside configura a conexão.</p></details>
@@ -208,6 +210,14 @@ header .brand img{display:block;width:35px;height:35px;flex:none}
 <dialog id="atendimento" aria-labelledby="contact-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><span class="label">Formulário demonstrativo</span><h2 id="contact-title">Fale com a Bside</h2><p id="contact-note">Use dados fictícios para testar. Os dados não são enviados nem armazenados pelo protótipo.</p><form id="contact-form" aria-describedby="contact-note"><label>Nome <input required maxlength="80" placeholder="Nome fictício" autocomplete="off"></label><label>E-mail <input type="email" required maxlength="160" placeholder="nome@example.com" autocomplete="off"></label><label>Sua dúvida <textarea rows="3" maxlength="500" placeholder="Quero entender como funciona o setup"></textarea></label><button class="btn" type="submit">Simular envio</button><p id="status" role="status"></p></form></dialog>
 <dialog id="termos" aria-labelledby="terms-title"><form method="dialog"><button class="close" aria-label="Fechar">✕</button></form><h2 id="terms-title">Privacidade e termos</h2><p>Espaço reservado aos documentos oficiais da Bside. Os fluxos demonstrativos deste protótipo não enviam dados ou iniciam transações.</p></dialog>
 <script>
+const offer = document.querySelector("#oferta");
+const offerBar = document.querySelector(".sticky");
+if (offer && offerBar && "IntersectionObserver" in window) {
+  new IntersectionObserver(([entry]) => {
+    offerBar.hidden = entry.isIntersecting;
+  }, {rootMargin: "0px 0px 72px 0px"}).observe(offer);
+}
+
 const contactForm = document.querySelector('#contact-form');
 const statusMessage = document.querySelector('#status');
 let returnFocus;
