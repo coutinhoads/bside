@@ -281,52 +281,57 @@ header .btn{padding-inline:.65rem;font-size:.78rem;text-align:center}
 @media(max-width:849px){.mobile-return{display:flex;align-items:center;justify-content:space-between;gap:.65rem;position:fixed;inset:auto 0 0;z-index:5;padding:.45rem 1rem calc(.45rem + env(safe-area-inset-bottom));background:#f5eee6f5;border-top:1px solid #694a3850}.mobile-return>a:first-child{font-weight:800;font-size:.79rem;color:#694a38;min-height:44px;display:flex;align-items:center}.mobile-return .btn{min-height:48px}.demo-credit{padding-bottom:6rem}html{scroll-padding-bottom:76px}}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.btn,.gallery button,.hero-clinician{transition:transform .22s ease,background-color .22s ease}.btn:hover,.hero-clinician:hover{transform:translateY(-2px)}}
 
-/* Experiência editorial interativa: comparador nativo, sem bibliotecas */
-.comparison-section{background:#e9dbcc;border-block:1px solid #694a3827}
-.comparison-layout{display:grid;gap:1.6rem;align-items:center}
-.comparison-copy h2{max-width:11em}.comparison-copy .btn{margin-top:.6rem}
-.comparison-instructions{display:flex;align-items:center;gap:.65rem;color:#694a38;font-size:.85rem;font-weight:700;margin:1.15rem 0 .5rem}
-.comparison-instructions svg{width:28px;height:28px;flex:none}
-.comparison-figure{margin:0;min-width:0}
-.skin-compare{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:620/410;background:#b59d85;border:1px solid #694a3866;border-radius:5px;--compare:50%;touch-action:pan-y}
-.skin-compare img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:center}
-.skin-compare .skin-altered{clip-path:inset(0 0 0 var(--compare));filter:brightness(1.11) contrast(.91) saturate(.87) blur(.5px)}
-.comparison-divider{position:absolute;z-index:2;left:var(--compare);top:0;bottom:0;width:2px;transform:translateX(-50%);background:#fff7ed;pointer-events:none;box-shadow:0 0 7px #23170f66}
-.comparison-handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:50px;height:50px;display:grid;place-items:center;border:1px solid #fff8f0;border-radius:50%;color:#694a38;background:#fff6eb;box-shadow:0 4px 18px #25181055}
-.comparison-handle svg{width:30px;height:30px}
-.comparison-label{position:absolute;z-index:3;top:.8rem;max-width:48%;background:#251810d9;color:#fff6eb;padding:.3rem .6rem;border-radius:3px;font-size:clamp(.6rem,1.5vw,.75rem);line-height:1.35;pointer-events:none}
-.label-left{left:.65rem}.label-right{right:.65rem}
-#skin-range{position:absolute;z-index:4;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
-.skin-compare:focus-within{outline:3px solid #694a38;outline-offset:4px}
-.comparison-figure figcaption{margin-top:.75rem;color:#67564a;font-size:.76rem;line-height:1.45}
-@media(min-width:850px){.comparison-layout{grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,5rem)}}
-@media(prefers-reduced-motion:no-preference){.comparison-handle{transition:box-shadow .22s ease}.skin-compare:hover .comparison-handle,.skin-compare:focus-within .comparison-handle{box-shadow:0 0 0 7px #f5eee640,0 4px 18px #25181055}.comparison-copy.vitta-arrive{animation:vitta-compare-arrive .65s ease both}}
-@keyframes vitta-compare-arrive{from{transform:translateY(12px);opacity:.7}to{transform:translateY(0);opacity:1}}
+
+/* Tour da clínica, mapa real de exemplo e clareza do formulário */
+.clinic-tour{margin:1.5rem 0 2rem;scroll-margin-top:5rem}
+.tour-heading{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:.75rem;margin-bottom:.9rem}
+.tour-heading h3{font-size:clamp(1.65rem,3vw,2.5rem)}.tour-heading p{max-width:40ch;font-size:.95rem;color:#5a493d}
+.tour-stage{position:relative;isolation:isolate;overflow:hidden;background:#d4c0ab;border:1px solid #694a3830;border-radius:6px;aspect-ratio:16/10;min-height:225px;touch-action:pan-y}
+.tour-stage>img{width:100%;height:100%;object-fit:cover;display:block}
+.tour-stage::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#251810c9,transparent 50%);pointer-events:none}
+.tour-caption{position:absolute;z-index:1;left:clamp(.8rem,3vw,1.7rem);bottom:clamp(.8rem,3vw,1.7rem);color:#fff7ef;display:grid;gap:.3rem;pointer-events:none}
+.tour-caption .label{margin:0;color:#f1ddc7;font-size:.67rem}.tour-caption strong{font:400 clamp(1.55rem,4vw,3rem)/1.1 Georgia,serif}.tour-caption>span:last-child{font-size:.79rem;color:#eadbca}
+.tour-arrows{position:absolute;z-index:2;bottom:.8rem;right:.8rem;display:flex;gap:.45rem}
+.tour-arrows button,.tour-expand{min-height:44px;min-width:44px;border:1px solid #fff3e1a0;background:#251810d9;color:#fff7ef;border-radius:4px;cursor:pointer;font:700 .85rem Manrope,sans-serif}
+.tour-arrows button{font-size:1.2rem}.tour-expand{position:absolute;z-index:2;right:.8rem;top:.8rem;padding:.35rem .65rem}
+#clinica .tour-thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto;gap:.55rem;margin:.7rem 0}
+#clinica .tour-thumbs button,#clinica .tour-thumbs button:first-child{grid-column:auto;grid-row:auto;border:2px solid transparent;cursor:pointer;background:#f7f0e8;border-radius:4px;overflow:hidden}
+#clinica .tour-thumbs button[aria-pressed="true"]{border-color:#694a38}
+#clinica .tour-thumbs img,#clinica .tour-thumbs button:first-child img{aspect-ratio:16/10;height:auto;width:100%;object-fit:cover}
+#clinica .tour-thumbs span{position:static;display:block;color:#251810;background:#f7f0e8;font-size:clamp(.72rem,1.5vw,.9rem);padding:.55rem;overflow-wrap:anywhere}
+#clinica .photo-note,.photo-note{font-size:.85rem;line-height:1.55;color:#5a493d}
+.real-map{border:1px solid #694a3840;background:#faf6f1;border-radius:5px;overflow:hidden;min-width:0}
+.map-heading{display:grid;gap:.25rem;padding:1rem}.map-heading .label{margin:0}.map-heading small{color:#67564a;font-size:.85rem}
+.map-embed{height:280px;background:#e9dbcc}.map-embed iframe{border:0;display:block;width:100%;height:100%}
+.map-footer{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;flex-wrap:wrap;padding:.75rem;font-size:.8rem}.map-footer a:first-child{font-weight:800;color:#593f2d}
+#pedido .lead-example{font-size:1rem;line-height:1.6}.lead-example-label{color:#3e2a1e}.lead-example-note{font-size:.86rem!important;line-height:1.55}
+@media(max-width:430px){.tour-stage{aspect-ratio:4/3}.tour-caption .label{max-width:15ch}.tour-caption strong{max-width:9ch}.tour-arrows{right:.55rem;bottom:.6rem}.tour-arrows button{min-width:42px}.tour-expand{top:.55rem;right:.55rem}}
+@media(prefers-reduced-motion:no-preference){.tour-switch{animation:tour-switch-in .35s ease both}@keyframes tour-switch-in{from{opacity:.72;transform:scale(1.015)}to{opacity:1;transform:scale(1)}}}
 </style>
 </head>
 <body id="inicio">
 <div class="notice"><div class="wrap"><strong>Demonstração Bside · Clínica fictícia</strong><a data-return href="index.html#oferta">Quero um site assim ↗</a></div></div>
 <header><div class="wrap"><a class="brand original-brand" href="#inicio" aria-label="Vitta Estética Avançada, início"><img src="assets/c05e794927449e45.png" alt="" width="42" height="31"><span>Vitta<small>Estética avançada</small></span></a><nav aria-label="Menu principal"><a href="#procedimentos">Procedimentos</a><a href="#perguntas">Perguntas frequentes</a></nav><a href="#avaliacao" class="btn">Solicitar avaliação</a></div></header>
 <main>
-<section class="hero" aria-labelledby="titulo"><div class="wrap hero-copy"><span class="label">Estética facial e cuidados com a pele</span><h1 id="titulo"><span class="hero-line">Realce sua beleza.</span> <em class="hero-line">Preserve sua essência.</em></h1><p>Estética facial e cuidados com a pele, com uma abordagem individual que respeita seus traços, seus objetivos e seu tempo.</p><a href="#avaliacao" class="btn light">Quero minha avaliação ↘</a><a class="hero-clinician" href="#quem-sou"><img src="assets/3ef3a98170155f23.jpg" width="43" height="43" alt=""><span>Mariana Costa<small>Conheça a profissional por trás da Vitta ↗</small></span></a></div><figure class="hero-media"><img src="assets/4e3f71065d7480a4.jpg" alt="" width="1050" height="700" fetchpriority="high"></figure></section>
+<section class="hero" aria-labelledby="titulo"><div class="wrap hero-copy"><span class="label">Estética facial e cuidados com a pele</span><h1 id="titulo"><span class="hero-line">Realce sua beleza.</span> <em class="hero-line">Preserve sua essência.</em></h1><p>Estética facial e cuidados com a pele, com uma abordagem individual que respeita seus traços, seus objetivos e seu tempo.</p><a href="#avaliacao" class="btn light">Quero minha avaliação ↘</a><a class="hero-clinician" href="#quem-sou"><img src="assets/3ef3a98170155f23.jpg" width="43" height="43" alt=""><span>Mariana Costa<small>Conheça a profissional por trás da Vitta ↗</small></span></a></div><figure class="hero-media"><img src="assets/4e3f71065d7480a4.jpg" alt="" width="1050" height="700" fetchpriority="high"><figcaption>Imagem conceitual · no seu site, suas fotos</figcaption></figure></section>
 <div class="ribbon"><div class="wrap"><span>Avaliação individual</span><span>Plano de cuidado</span><span>Orientação pós-procedimento</span></div></div>
-<nav class="section-nav" aria-label="Explore a clínica"><div class="wrap"><a href="#procedimentos">Procedimentos</a><a href="#quem-sou">Quem sou</a><a href="#clinica">Clínica e mapa</a><a href="#avaliacao">Avaliação</a><a class="commercial-return" data-return href="index.html#oferta">Quero um site assim ↗</a></div></nav><section class="section wrap" id="procedimentos"><div class="procedures-head"><div><span class="label eyeline">Procedimentos</span><h2>Tratamentos que respeitam sua individualidade.</h2></div><p class="intro">Conheça as possibilidades de cuidado e escolha o que gostaria de conversar na primeira avaliação.</p></div>
+<nav class="section-nav" aria-label="Explore a clínica"><div class="wrap"><a href="#procedimentos">Procedimentos</a><a href="#quem-sou">Quem sou</a><a href="#clinica">Clínica e mapa</a><a href="#avaliacao">Avaliação</a><a class="commercial-return" data-return href="index.html#oferta">Quero um site assim ↗</a></div></nav><section class="section wrap" id="procedimentos"><div class="procedures-head"><div><span class="label eyeline">Procedimentos</span><h2>Tratamentos que respeitam sua individualidade.</h2></div><p class="intro">Conheça as possibilidades de cuidado e escolha o que gostaria de conversar na primeira avaliação. As fotos são ilustrativas; um projeto real utiliza imagens autorizadas da própria clínica.</p></div>
 <div class="grid">
 <article class="card"><img src="assets/55b55d57a73154c4.jpg" alt="" width="660" height="495" loading="lazy"><div class="card-body"><h3>Preenchimento labial</h3><p>Para quem deseja conversar sobre contorno, proporções e volume dos lábios.</p><details><summary>O que conversar na avaliação</summary><p>Na avaliação, você conversa sobre o que gostaria de valorizar e quais cuidados precisaria considerar antes de decidir.</p></details><a href="#avaliacao" data-procedure="Preenchimento labial">Quero saber sobre preenchimento labial ↘</a></div></article>
 <article class="card"><img src="assets/5e5d7a81243aa6d9.jpg" alt="" width="660" height="495" loading="lazy"><div class="card-body"><h3>Harmonização facial</h3><p>Uma avaliação das proporções do rosto para entender quais opções fazem sentido para você.</p><details><summary>O que conversar na avaliação</summary><p>A conversa começa com seus objetivos e com a análise das proporções do rosto. A indicação depende da avaliação individual.</p></details><a href="#avaliacao" data-procedure="Harmonização facial">Quero saber sobre harmonização facial ↘</a></div></article>
 <article class="card"><img src="assets/966e47c829936279.jpg" alt="" width="660" height="495" loading="lazy"><div class="card-body"><h3>Tratamentos para a pele</h3><p>Uma conversa sobre suas dúvidas com textura, firmeza e cuidados com a pele.</p><details><summary>O que conversar na avaliação</summary><p>A primeira visita ajuda a descrever o que incomoda, entender a rotina de cuidados e conversar sobre as opções disponíveis.</p></details><a href="#avaliacao" data-procedure="Tratamentos para a pele">Quero saber sobre tratamentos para a pele ↘</a></div></article>
 <article class="card extra-treatment"><div class="card-body"><h3>Toxina botulínica</h3><p>Converse sobre as marcas de expressão que você gostaria de avaliar.</p><details><summary>O que conversar na avaliação</summary><p>Na consulta, você pode perguntar sobre indicação, cuidados e limites do procedimento.</p></details><a href="#avaliacao" data-procedure="Toxina botulínica">Pedir avaliação ↘</a></div></article><article class="card extra-treatment"><div class="card-body"><h3>Bioestimuladores</h3><p>Converse sobre firmeza, qualidade da pele e expectativas antes de decidir.</p><details><summary>O que conversar na avaliação</summary><p>Na consulta, você pode perguntar sobre indicação, cuidados e limites do procedimento.</p></details><a href="#avaliacao" data-procedure="Bioestimuladores">Pedir avaliação ↘</a></div></article></div><div class="services"><h3>Serviços da clínica</h3><ul><li>Avaliação estética individual</li><li>Planejamento dos cuidados faciais e da pele</li><li>Orientações e acompanhamento após o procedimento</li></ul></div></section>
-<section class="section comparison-section" id="experimente" aria-labelledby="comparison-title"><div class="wrap comparison-layout"><div class="comparison-copy"><span class="label eyeline">Uma experiência interativa</span><h2 id="comparison-title">A beleza está nos detalhes.</h2><p class="intro">Explore de perto como a iluminação e a textura influenciam a apresentação da pele. Arraste o divisor para comparar duas versões da mesma fotografia conceitual.</p><div class="comparison-instructions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M7 8l-4 4 4 4m10-8 4 4-4 4"/></svg><span>Deslize para os lados com o dedo ou mouse.</span></div><a href="#avaliacao" data-procedure="Tratamentos para a pele" class="btn">Conhecer os cuidados com a pele ↘</a></div><figure class="comparison-figure"><div class="skin-compare" id="skin-compare" style="--compare:50%"><img class="skin-original" src="assets/966e47c829936279.jpg" alt="Retrato conceitual para demonstração de comparação de imagens" width="620" height="410" loading="lazy"><img class="skin-altered" src="assets/966e47c829936279.jpg" alt="" aria-hidden="true" width="620" height="410" loading="lazy"><span class="comparison-label label-left">Original</span><span class="comparison-label label-right">Simulação digital</span><span class="comparison-divider" aria-hidden="true"><span class="comparison-handle"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10l-5 5 5 5m8-10 5 5-5 5"/></svg></span></span><input id="skin-range" type="range" min="0" max="100" value="50" aria-label="Comparar fotografia original e simulação digital" aria-describedby="comparison-caption"></div><figcaption id="comparison-caption">Comparação ilustrativa da mesma imagem com tratamento digital de luz e textura. Não representa resultado de procedimento estético, paciente real ou promessa de resultado.</figcaption></figure></div></section>
+
 <section class="section about" id="quem-sou"><div class="wrap split"><figure><img src="assets/3ef3a98170155f23.jpg" alt="Retrato da personagem Mariana no material original da Vitta" width="478" height="850" loading="lazy"></figure><div><span class="label eyeline">Por trás da Vitta</span><h2>Sou Mariana Costa. Meu trabalho começa por ouvir você.</h2><p class="intro">Na Vitta, meu trabalho começa por ouvir o que trouxe você até aqui. Na primeira avaliação, conversamos sobre as suas expectativas e os cuidados que fazem sentido para o seu rosto e a sua rotina.</p><p class="intro">Acredito que cuidar da aparência também significa respeitar a individualidade. A avaliação é um espaço para esclarecer dúvidas, entender possibilidades e tomar decisões com tranquilidade.</p><div class="care-values"><span>Escuta individual</span><span>Planejamento personalizado</span><span>Orientação e acompanhamento</span></div><a class="btn" href="#avaliacao">Conhecer a avaliação ↘</a></div></div></section>
 <section class="section experience" id="experiencia"><div class="wrap split"><figure><img src="assets/a93991a90b01512e.jpg" alt="Ambiente conceitual com paredes em pedra clara e cortinas de linho" width="700" height="560" loading="lazy"></figure><div><span class="label eyeline">Sua primeira visita</span><h2>Um tempo para conversar sobre você.</h2><ol><li><div><strong>Ouvimos o que você procura.</strong> Conte o que motivou sua visita e tire suas primeiras dúvidas.</div></li><li><div><strong>Conversamos sobre suas opções.</strong> A avaliação ajuda a entender quais cuidados podem fazer sentido.</div></li><li><div><strong>Você decide com calma.</strong> Receba orientação sobre etapas, valores e cuidados antes de decidir.</div></li></ol><a href="#avaliacao" class="btn">Solicitar avaliação ↘</a></div></div></section>
 <section class="section wrap" id="clinica"><span class="label eyeline">O espaço</span><h2>Cada detalhe pensado para acolher você.</h2><p class="intro">Conheça os ambientes conceituais da Vitta, da chegada ao atendimento. Um espaço pensado para uma experiência de cuidado e tranquilidade.</p>
-<div class="gallery" aria-label="Galeria da clínica">
-<button type="button" data-photo="Recepção"><img src="assets/86c827e86abd8bbb.jpg" alt="" width="620" height="410" loading="lazy"><span>Ampliar recepção</span></button>
-<button type="button" data-photo="Sala de espera"><img src="assets/1170cea1c092fa4b.jpg" alt="" width="620" height="410" loading="lazy"><span>Ampliar sala de espera</span></button>
-<button type="button" data-photo="Consultório"><img src="assets/9cf638b719313b43.jpg" alt="" width="620" height="410" loading="lazy"><span>Ampliar consultório</span></button>
-</div>
-<div class="location split"><div class="profile"><span class="label eyeline">Perfil da Empresa no Google</span><h3>Fotos, horários e como chegar</h3><p>Prévia ilustrativa do perfil que uma clínica real pode vincular ao site.</p><div class="profile-preview"><strong>Vitta Estética Avançada</strong><small>Estética facial · Perfil ilustrativo</small><span><a href="#clinica">Fotos</a><a href="#procedimentos">Serviços</a><a href="#avaliacao">Avaliação</a></span></div><p class="photo-note">A Vitta é fictícia. O mapa usa o Parque Ibirapuera como exemplo de destino em São Paulo.</p></div>
-<a class="map-card" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parque+Ibirapuera%2C+S%C3%A3o+Paulo" target="_blank" rel="noopener noreferrer"><span><strong>Abrir rota de exemplo no Google Maps ↗</strong><small>Mapa ilustrativo · Parque Ibirapuera</small></span></a></div></section>
+<div class="clinic-tour" id="experimente" aria-labelledby="tour-heading"><div class="tour-heading"><div><span class="label eyeline">Tour interativo</span><h3 id="tour-heading">Explore os ambientes.</h3></div><p>Selecione um espaço, navegue pelas setas ou deslize a imagem no celular.</p></div><div class="tour-stage" id="tour-stage"><img id="tour-image" src="assets/86c827e86abd8bbb.jpg" alt="Recepção da clínica conceitual" width="620" height="410" loading="lazy"><div class="tour-caption"><span class="label">Visita virtual · ambiente conceitual</span><strong id="tour-title" aria-live="polite">Recepção</strong><span id="tour-count">01 / 03</span></div><div class="tour-arrows"><button type="button" data-tour-step="-1" aria-label="Ambiente anterior">←</button><button type="button" data-tour-step="1" aria-label="Próximo ambiente">→</button></div><button class="tour-expand" id="tour-expand" type="button" aria-label="Ampliar fotografia do ambiente">Ampliar ↗</button></div><div class="gallery tour-thumbs" role="group" aria-label="Selecione um ambiente">
+<button type="button" data-photo="Recepção" aria-pressed="true"><img src="assets/86c827e86abd8bbb.jpg" alt="" width="620" height="410" loading="lazy"><span>Recepção</span></button>
+<button type="button" data-photo="Sala de espera" aria-pressed="false"><img src="assets/1170cea1c092fa4b.jpg" alt="" width="620" height="410" loading="lazy"><span>Sala de espera</span></button>
+<button type="button" data-photo="Consultório" aria-pressed="false"><img src="assets/9cf638b719313b43.jpg" alt="" width="620" height="410" loading="lazy"><span>Consultório</span></button>
+</div><p class="photo-note">Imagens conceituais geradas por IA. No seu projeto, a galeria é construída com fotografias reais e autorizadas da sua clínica.</p></div>
+<div class="location split"><div class="profile"><span class="label eyeline">Perfil da Empresa no Google</span><h3>Fotos, horários e como chegar</h3><p>Prévia ilustrativa do perfil que uma clínica real pode vincular ao site.</p><div class="profile-preview"><strong>Vitta Estética Avançada</strong><small>Estética facial · Perfil ilustrativo</small><span><a href="#clinica">Fotos</a><a href="#procedimentos">Serviços</a><a href="#avaliacao">Avaliação</a></span></div><p class="photo-note">A Vitta é fictícia. A localização real do Parque Ibirapuera demonstra como a rota pode ser integrada ao site de uma clínica. O mapa externo é fornecido pelo OpenStreetMap.</p></div>
+<div class="real-map"><div class="map-heading"><span class="label eyeline">Localização demonstrativa</span><strong>Parque Ibirapuera, São Paulo</strong><small>Local real de referência, não endereço da Vitta.</small></div><div class="map-embed"><iframe title="Mapa real do Parque Ibirapuera — exemplo de localização" width="100%" height="280" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=-46.674%2C-23.599%2C-46.643%2C-23.576&amp;layer=mapnik&amp;marker=-23.58771%2C-46.65819"></iframe></div><div class="map-footer"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Parque+Ibirapuera%2C+S%C3%A3o+Paulo" target="_blank" rel="noopener noreferrer">Abrir rota no Google Maps ↗</a><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></div></div></div></section>
 <section class="section contact" id="avaliacao"><div class="wrap split"><div><span class="label">Primeira visita</span><h2>Solicite uma avaliação</h2><p class="intro">Na avaliação, você pode tirar dúvidas e conversar sobre as opções disponíveis antes de decidir.</p></div>
 <form id="pedido" aria-describedby="simulacao">
   <div id="pedido-campos">
@@ -345,7 +350,7 @@ header .btn{padding-inline:.65rem;font-size:.78rem;text-align:center}
     <p id="simulacao">Demonstração. Nenhum dado pessoal é solicitado ou enviado.</p>
     <div class="step-actions"><button type="button" class="btn step-back" hidden>Voltar</button><button class="btn step-next" type="submit">Continuar ↗</button></div>
   </div>
-  <div id="resultado" hidden><strong id="confirmacao" role="status"></strong><p><span class="lead-example-label">Assim a equipe receberia a solicitação</span><span id="lead-example" class="lead-example"></span><span class="lead-example-note">Sua equipe já receberia o contexto do contato. Registro ilustrativo; nenhum dado foi enviado.</span></p><a data-return class="btn" href="index.html#oferta">Quero um site assim ↗</a><button type="button" class="repeat-demo">Simular outro pedido</button></div>
+  <div id="resultado" hidden><strong id="confirmacao" role="status"></strong><p><span class="lead-example-label">Novo contato · Exemplo de registro na equipe</span><span id="lead-example" class="lead-example"></span><span class="lead-example-note">A equipe já recebe o procedimento, a intenção e o canal preferido. Registro demonstrativo: nenhum dado foi enviado e nenhum agendamento foi criado.</span></p><a data-return class="btn" href="index.html#oferta">Quero um site assim ↗</a><button type="button" class="repeat-demo">Simular outro pedido</button></div>
 </form>
 </div></section>
 <section class="section wrap" id="perguntas"><h2>Perguntas frequentes</h2><details><summary>Preciso saber qual procedimento quero?</summary><p>Você pode escolher “Ainda estou decidindo” e tirar suas dúvidas na primeira avaliação.</p></details><details><summary>Escolher um procedimento já confirma um agendamento?</summary><p>A escolha indica seu interesse. Em um atendimento real, a equipe da clínica entra em contato para combinar o horário.</p></details><details><summary>Posso marcar uma avaliação com a Vitta?</summary><p>A Vitta é uma clínica fictícia criada para demonstrar como funciona um site da Bside.</p></details></section>
@@ -364,7 +369,7 @@ if (!motionPreference.matches && 'IntersectionObserver' in window) {
     }
   }, {threshold: 0.15, rootMargin: '0px 0px -12px 0px'});
 
-  document.querySelectorAll('.procedures-head, .card, .about figure, #clinica .gallery button, .contact form, .comparison-copy').forEach((element) => {
+  document.querySelectorAll('.procedures-head, .card, .about figure, .contact form, .tour-stage').forEach((element) => {
     if (element.matches('.card, .gallery button')) {
       const index = Array.from(element.parentElement.children).indexOf(element);
       element.style.setProperty('--enter-delay', (index * 65) + 'ms');
@@ -374,49 +379,26 @@ if (!motionPreference.matches && 'IntersectionObserver' in window) {
 }
 
 
-const compareBox = document.querySelector('#skin-compare');
-const compareRange = document.querySelector('#skin-range');
-let compareAnimation = 0;
-let compareTouched = false;
-function setCompare(value){
-  const bounded=Math.max(0,Math.min(100,Math.round(value)));
-  compareRange.value=String(bounded);
-  compareBox.style.setProperty('--compare',bounded+'%');
-  compareRange.setAttribute('aria-valuetext',bounded+'% da imagem original');
-}
-function stopCompareIntro(){compareTouched=true;if(compareAnimation)cancelAnimationFrame(compareAnimation);compareAnimation=0;}
-compareRange.addEventListener('input',()=>{stopCompareIntro();setCompare(Number(compareRange.value));});
-compareRange.addEventListener('pointerdown',stopCompareIntro);
-compareRange.addEventListener('keydown',stopCompareIntro);
-compareBox.addEventListener('pointermove',event=>{
-  if(event.pointerType!=='mouse'||document.activeElement===compareRange&&event.buttons===0)return;
-  stopCompareIntro();
-  const bounds=compareBox.getBoundingClientRect();
-  if(bounds.width>0)setCompare((event.clientX-bounds.left)/bounds.width*100);
-});
-setCompare(50);
-if(!motionPreference.matches&&'IntersectionObserver' in window){
-  const preview=new IntersectionObserver(([entry],observer)=>{
-    if(!entry.isIntersecting)return;
-    observer.disconnect();
-    if(compareTouched)return;
-    let start;
-    function animateCompare(now){
-      if(compareTouched||motionPreference.matches)return;
-      if(start===undefined)start=now;
-      const t=Math.min(1,(now-start)/1800);
-      setCompare(50+24*Math.sin(t*Math.PI*2)*Math.sin(t*Math.PI));
-      if(t<1)compareAnimation=requestAnimationFrame(animateCompare);
-      else{setCompare(50);compareAnimation=0;}
-    }
-    compareAnimation=requestAnimationFrame(animateCompare);
-  },{threshold:.55});
-  preview.observe(compareBox);
-}
-
 const gallery = document.querySelector('#galeria');
 const photoButtons = [...document.querySelectorAll('[data-photo]')];
+const tourImage=document.querySelector("#tour-image");
+const tourStage=document.querySelector("#tour-stage");
 let activePhoto = 0;
+let tourPointer=null;
+function renderTour(index){
+  activePhoto=(index+photoButtons.length)%photoButtons.length;
+  const item=photoButtons[activePhoto];
+  tourImage.src=item.querySelector("img").src;
+  tourImage.alt=item.dataset.photo+" da clínica conceitual";
+  document.querySelector("#tour-title").textContent=item.dataset.photo;
+  document.querySelector("#tour-count").textContent=String(activePhoto+1).padStart(2,"0")+" / "+String(photoButtons.length).padStart(2,"0");
+  photoButtons.forEach((button,i)=>button.setAttribute("aria-pressed",String(i===activePhoto)));
+  if(!motionPreference.matches){tourImage.classList.remove("tour-switch");void tourImage.offsetWidth;tourImage.classList.add("tour-switch");}
+}
+document.querySelectorAll("[data-tour-step]").forEach(button=>button.addEventListener("click",()=>renderTour(activePhoto+Number(button.dataset.tourStep))));
+tourStage.addEventListener("pointerdown",e=>{if(e.pointerType==="touch"&&!e.target.closest("button"))tourPointer={x:e.clientX,y:e.clientY,id:e.pointerId};});
+tourStage.addEventListener("pointerup",e=>{if(!tourPointer||e.pointerId!==tourPointer.id)return;const dx=e.clientX-tourPointer.x,dy=e.clientY-tourPointer.y;tourPointer=null;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.25)renderTour(activePhoto+(dx<0?1:-1));});
+tourStage.addEventListener("pointercancel",()=>{tourPointer=null;});
 
 function renderPhoto(index) {
   activePhoto = (index + photoButtons.length) % photoButtons.length;
@@ -427,12 +409,9 @@ function renderPhoto(index) {
   gallery.querySelector('#photo-count').textContent = item.dataset.photo + ' · ' + (activePhoto + 1) + ' de ' + photoButtons.length;
 }
 
-photoButtons.forEach((button, index) => {
-  button.addEventListener('click', () => {
-    renderPhoto(index);
-    gallery.showModal();
-  });
-});
+photoButtons.forEach((button,index)=>button.addEventListener('click',()=>renderTour(index)));
+document.querySelector('#tour-expand').addEventListener('click',()=>{renderPhoto(activePhoto);gallery.showModal();});
+gallery.addEventListener('close',()=>{renderTour(activePhoto);document.querySelector('#tour-expand').focus({preventScroll:true});});
 
 gallery.querySelectorAll('[data-gallery-step]').forEach((button) => {
   button.addEventListener('click', () => renderPhoto(activePhoto + Number(button.dataset.galleryStep)));
