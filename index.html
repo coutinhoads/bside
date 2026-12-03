@@ -1105,23 +1105,37 @@ header{background:#15110e}
  @keyframes opening-photo{from{transform:scale(1.045)}to{transform:none}}
 }
 
-/* Proporções mobile: marca discreta, abertura dominante e transição legível. */
+/* Layout fluido: respeita a viewport real, áreas seguras e altura do conteúdo. */
 @media(max-width:849px){
- header .wrap{min-height:48px}
+ :root{--opening-header:clamp(44px,6svh,54px);--opening-gutter:clamp(14px,4vw,24px);--opening-preview:clamp(32px,6svh,56px)}
+ header .wrap{min-height:var(--opening-header)}
  header .brand-full{min-height:44px}
- header .brand-full .official-logo{width:65px}
- .editorial-opening{padding:clamp(1.25rem,3svh,1.9rem) 0 .9rem;min-height:calc(100svh - 140px);display:grid;align-items:center}
- .editorial-opening .opening-layout{width:min(calc(100% - 2rem),600px);min-height:0;align-content:center;align-items:start;gap:clamp(1.05rem,2.4svh,1.55rem)}
- .editorial-opening .opening-visual{aspect-ratio:1.95;min-height:150px;max-height:260px}
- .editorial-opening .opening-offer{row-gap:.4rem}
- .editorial-opening .opening-next{margin-top:.2rem;min-height:44px}
+ header .brand-full .official-logo{width:clamp(58px,16vw,68px)}
+ .editorial-opening{display:grid;grid-template-columns:minmax(0,1fr);min-height:clamp(0px,calc(100svh - var(--opening-header) - 42px - var(--opening-preview)),44rem);height:auto;align-items:stretch;padding:clamp(14px,2.8svh,26px) 0 clamp(12px,2svh,20px)}
+ .editorial-opening .opening-layout{width:min(calc(100% - max(var(--opening-gutter),env(safe-area-inset-left,0px)) - max(var(--opening-gutter),env(safe-area-inset-right,0px))),38rem);min-width:0;min-height:0;grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "visual" "offer" "next";align-content:space-between;align-items:start;row-gap:clamp(15px,2.6svh,25px);text-align:left}
+ .editorial-opening .opening-layout>*{min-width:0;max-width:100%}
+ .editorial-opening .opening-copy{width:100%;max-width:none}
+ .editorial-opening .opening-eyebrow{font-size:clamp(.68rem,2.65vw,.8rem);letter-spacing:.055em;line-height:1.4;margin:0 0 .7rem;white-space:normal}
+ .editorial-opening h1{font-size:clamp(1.9rem,9.15vw,3.65rem);line-height:1.09;max-width:100%;text-wrap:initial}
+ .editorial-opening .opening-reveal{max-width:100%}
+ .editorial-opening .opening-reveal>span{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+ .editorial-opening .opening-sub{font-size:clamp(.96rem,3.8vw,1.1rem);line-height:1.5;margin:.8rem 0 0;max-width:none;overflow-wrap:anywhere}
+ .editorial-opening .opening-visual{display:grid;align-items:end;min-height:clamp(8rem,min(48vw,25svh),16rem);height:auto;max-height:none;aspect-ratio:auto;padding:.7rem;width:100%;overflow:hidden}
+ .editorial-opening .opening-search{position:relative;inset:auto;width:fit-content;max-width:100%;min-width:0;margin:0;padding:.55rem .7rem}
+ .editorial-opening .opening-search-query{font-size:clamp(.78rem,3.25vw,.94rem);overflow-wrap:anywhere}
+ .editorial-opening .opening-offer{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem clamp(.65rem,3vw,1rem);width:100%;min-width:0}
+ .editorial-opening .opening-price-label,.editorial-opening .opening-included{flex:1 0 100%;max-width:100%;margin:0}
+ .editorial-opening .opening-price{flex:0 1 auto;max-width:100%;font-size:clamp(2.5rem,11vw,3.6rem);line-height:1.05;white-space:normal}
+ .editorial-opening .opening-payment{flex:1 1 8.5rem;min-width:0;max-width:none;margin:0;font-size:clamp(.8rem,3.25vw,.94rem);overflow-wrap:anywhere}
+ .editorial-opening .opening-included{font-size:clamp(.78rem,3.2vw,.9rem);line-height:1.45;margin-top:.2rem}
+ .editorial-opening .opening-next{max-width:100%;min-height:44px;margin:0;align-self:start}
+ .editorial-opening .opening-arrow{flex:none}
  .brand-marquee{margin:0}
- #vitta.journey-demo{padding-top:1.4rem!important}
+ #vitta.journey-demo{padding-top:clamp(1rem,2.8svh,1.5rem)!important}
 }
-@media(max-width:359px),(max-height:590px) and (max-width:849px){
+@media(max-height:590px) and (max-width:849px){
  .editorial-opening{min-height:0}
- .editorial-opening .opening-layout{gap:1rem}
- .editorial-opening .opening-visual{min-height:132px}
+ .editorial-opening .opening-layout{align-content:start;row-gap:1rem}
 }
 </style>
 </head>
