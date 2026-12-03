@@ -128,3 +128,9 @@ Data / commit base / referência ou feedback / problema observado / hipótese / 
 - Feedback: simular digitação humana e resposta progressiva, em vez de texto estático ou revelação por máscara.
 - Decisão: reutilizar data-search-story na abertura e nos exemplos Google/Maps e ChatGPT/Meta AI; digitação por caracteres e resposta ilustrativa progressiva, com espaço reservado, replay opcional, movimento finito e fallback estático para movimento reduzido ou JS indisponível. Não imitar resultado real, ranking ou recomendação verificada. Sem bibliotecas ou chamadas externas.
 - Validação: sintaxe do script, IDs, âncoras e escopo revisados estaticamente; navegador integrado continua bloqueado por falta do contexto de origem. Revisão visual e PageSpeed pendentes.
+
+### Linha do tempo de contratação — 03/12/2026
+
+- Feedback: explicar visualmente o início, meio e chegada, reduzindo a dependência de texto corrido.
+- Decisão: lista ordenada de três etapas com marcadores conectados, ícones de pagamento, preparação e bandeira de chegada; vertical no mobile, horizontal no desktop, animação breve de entrada, respeitando movimento reduzido. Destaque para 7 dias úteis, sem alterar as condições de contagem, aprovação e publicação.
+- Escopo: seção #processo; demais seções e integrações preservadas. Validação estática de sintaxe e referências. Navegador integrado indisponível nesta sessão; revisão visual e de desempenho pendentes.
