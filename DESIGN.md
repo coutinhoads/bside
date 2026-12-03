@@ -2,7 +2,7 @@
 
 > Documento vivo de direção de arte, UI/UX, front-end e CRO. Atualizar após cada decisão validada. Não equivale a uma autorização de redesign, mudança de copy ou ampliação do produto.
 >
-> Base técnica revisada em 03/12/2026: `04510cde5c782e2a8d35f51fd2b313e7868c028d`. Estado: prévia comercial em refinamento; validação integral de navegador e integrações pendente.
+> Base desta revisão em 03/12/2026: `305d21a73483cc5511cab94e1472b3e34cfd9794` (main). Estado: prévia comercial com captação ainda por configurar.
 
 ## 1. Objetivo e princípios
 
@@ -55,15 +55,15 @@ Referências são insumos, não especificações obrigatórias. Inspecionar nova
 
 ## 4. Arquitetura existente — preservar
 
-**Bside (index.html):** hero com nicho, headline, simulação de busca ilustrativa e R$ 699; letreiro; demonstração Vitta; benefícios e exemplos Google/Maps e IA; oferta; formulário de cinco etapas (#atendimento); processo; FAQ. CTAs comerciais direcionam ao formulário, sem cobrança automática. Preservar payload, qualificação, validação, UTMs, eventos e fallback demonstrativo.
+**Bside (index.html):** hero com nicho, pergunta sobre descoberta no Google, CTA comercial e captura mobile da Vitta; letreiro; seção da demonstração; benefícios e exemplos Google/Maps e IA; oferta; formulário de três etapas (#atendimento); processo; FAQ. Os três espaços para portfólio ficam em um template inerte após a demonstração. CTAs comerciais direcionam ao formulário, sem cobrança automática. Preservar payload, qualificação, validação, UTMs, eventos e fallback demonstrativo.
 
 **Vitta (vitta.html):** hero fotográfico; procedimentos com carrossel; profissional; experiência; tour interativo e mapa de referência; avaliação simulada de três etapas; FAQ e retorno à Bside. Preservar seleção de procedimentos, galeria, setas/gestos, acessibilidade, retorno e noindex.
 
 **Componentes atuais:**
 - assets/editorial-motion.css e assets/editorial-motion.js: carrossel com scroll-snap nativo, setas/contador/teclado e revelação de imagens. data-editorial-carousel e data-editorial-reveal. Variáveis --editorial-card, --editorial-line e --editorial-accent. Há seletores específicos de #procedimentos; generalizar somente quando houver demanda real de reutilização e teste.
 - assets/commerce.js: configuração comercial pública, atribuição UTM, evento local e validação HTTPS do endpoint. Não inserir segredos nem alterar integrações por decisão estética.
-- Na abertura Bside, data-search-story: simulação curta de digitação e resultado ilustrativo com replay opcional. Não representar ranking ou recomendação real.
-- Letreiro Bside: movimento breve e finito, sem botão permanente. Carrossel de benefícios com avanço automático de 8 segundos e controle textual de movimento integrado ao contador; procedimentos Vitta sem autoplay.
+- Na seção de benefícios, `data-search-story` anima os exemplos ilustrativos de busca e oferece replay. O rótulo de simulação acompanha cada exemplo, com uma nota consolidada no rodapé.
+- Letreiro Bside: movimento breve e finito, sem botão permanente. Carrossel de quatro benefícios com setas, gestos e teclado, com um cartão inteiro por vez no mobile. Os carrosséis de benefícios e procedimentos Vitta têm avanço manual.
 
 ## 5. Movimento e microinterações
 
@@ -140,3 +140,15 @@ Data / commit base / referência ou feedback / problema observado / hipótese / 
 - Feedback: a página deve vender; o formulário deve confirmar que o visitante entendeu a proposta e quer receber contato para iniciar o projeto, não solicitar orçamento genérico.
 - Decisão: apresentar investimento e principais inclusões na primeira etapa, destacar intenção imediata sem pré-selecioná-la, manter opções de planejamento e avaliação para qualificação honesta. Confirmar dados, canal e expectativa de contato do desenvolvedor na última etapa. Checkbox obrigatório de ciência da proposta e intenção de contato, adaptado à intenção selecionada; não equivale a contrato, consentimento publicitário ou cobrança. Preservar cinco etapas, schema do payload, classificação MQL, envio seguro e fallback de prévia. A ciência é validação local, não registro contratual no backend.
 - Escopo: #atendimento, textos relacionados à confirmação e estilos locais; oferta, cronograma, integrações e demais seções preservados. Validação estática, sem confirmação visual no navegador integrado (contexto de origem indisponível). Endpoint comercial continua vazio; não iniciar mídia antes de conectar e testar captação.
+
+### Revisão da landing page — 03/12/2026
+
+- Abertura: a pergunta sobre a descoberta no Google evita pressupor uma busca em curso. O foco comercial é “Quero meu site”, com acesso à demonstração ao lado do CTA na hierarquia. A captura existente da Vitta tem 373 × 840 px e 74.904 bytes. A legenda identifica a clínica fictícia. O logotipo oficial ganhou tamanho no cabeçalho mobile.
+- Preço: retirar o card da primeira dobra e da primeira etapa é uma hipótese de teste. A ausência do preço na abertura pode reduzir a pré-qualificação inicial. Avaliar início e conclusão do formulário, MQLs e vendas com dados reais. O destaque de R$ 699 fica na oferta e no resumo final. No mobile, a barra fixa só aparece após a saída completa do hero, antes da oferta e do formulário.
+- Benefícios: quatro cartões manuais. O cartão de velocidade descreve a implementação. A referência anterior de 100/100 não teve verificação independente no relatório histórico e saiu da página. Os exemplos Google/Maps e IA continuam identificados no próprio cartão e há uma nota no rodapé sobre a visibilidade.
+- Formulário: (1) momento e situação opcional do site, (2) nome e perfil ou empresa opcional, (3) canal, contato, resumo e aceite. A omissão da situação do site usa a mesma chave `tem_site`, com valor vazio, e aparece no resumo como “Não informado”. O POST, as opções de contato, a atribuição e a classificação comercial continuam no fluxo original. Oferta, FAQ, prazo, escopo, condições e Vitta seguem a base.
+- Portfólio: TODO inserir três casos autorizados em `#portfolio-template`, cada um com nome, imagem otimizada de até 120 KB, dimensões, texto alternativo e URL real. Confirme os três destinos e só então substitua o template pela seção visível. Os espaços não fazem requisições de imagens e não geram links ativos.
+- Versionamento: revisão isolada em `landing-bside-conversao` a partir de `305d21a`. A main remota seguia nesse commit na segunda consulta. Três branches remotas tinham commits fora da main (lp-conversao-fluida, lp-conversao-fluida-integrada e refinamento-bside-vitta) e foram preservadas.
+- Pendências: configurar e verificar o endpoint comercial, incluindo aceitação de `tem_site` vazio, recebimento, privacidade e mensuração. Medir a versão publicada com PageSpeed/Lighthouse e validar em dispositivos reais antes de usar o resultado como prova.
+- Validação: Playwright com Chrome headless 158.0.8127.107, em 390 × 844 e 1440 × 900. Capturas de página inteira antes e depois foram guardadas em `../validacao-bside/`, fora do checkout. Revisão visual das duas resoluções, sem excesso de largura da página ou erros no console. O subtítulo ocupou uma linha em ambos. Confirmados carrossel manual, controles por teclado, barra fixa mobile, avanço e retorno do formulário, validação de canais e aceite. POST HTTPS interceptado em ambiente de teste confirmou payload, UTM, indicação de falha, reenvio e evento de sucesso. Nenhum lead foi enviado.
+- Desempenho local: em uma navegação sem limitação de rede, o Chrome registrou LCP de 192 ms no cenário mobile e 148 ms no desktop. Não houve deslocamento registrado no cenário mobile e o desktop registrou CLS de aproximadamente 0,003 durante a observação inicial. São medições locais de diagnóstico. A pontuação de Lighthouse/PageSpeed da versão publicada segue pendente.
