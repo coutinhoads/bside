@@ -18,6 +18,16 @@ Extraia a pasta inteira e abra `index.html` no Chrome ou Safari. A demonstraçã
 - Rever a indexação da Bside no domínio definitivo e medir PageSpeed e métricas de experiência na versão publicada. A Vitta, como clínica fictícia, mantém noindex.
 - Inserir foto ou vídeo da representante da Bside e vídeo da clínica quando houver materiais autorizados.
 
+## Consolidação final
+
+Esta branch parte de `refinamento-codex`, preservando os ativos externos, o banner aprovado da Vitta, os mockups mobile, a galeria, o formulário em etapas e o arquivo de configuração comercial. O refinamento da Bside inclui copy de resposta direta, Bento Grid visual, bônus demonstrativos e comparação de preços publicados. A Vitta recebeu melhorias de autoridade, experiência e retorno à oferta.
+
+A comparação comercial de R$ 1.550 utiliza três referências públicas da Dev LA consultadas em 03/12/2026 (landing page Essencial à vista R$ 960, configuração de Pixel e GA4 R$ 200, hospedagem anual Start R$ 390). Não representa preço anterior da Bside nem equivalência integral dos escopos. Não publicar os preços avulsos sugeridos de R$ 3.140 como preços praticados sem estabelecer tabela comercial real.
+
 ## Validação
 
-As duas páginas foram verificadas no Chrome em larguras de 320, 360, 390, 430, 768, 1280 e 1440 px. A auditoria local verificou a primeira dobra da Bside, a posição do botão da oferta, o formulário comercial simulado, a pré-seleção da Vitta, o avanço e o retorno nas etapas, a galeria e o destino do link de retorno. O contraste foi calculado para os pares principais. As metas de PageSpeed e métricas de campo desta revisão ficam pendentes de medição na versão publicada.
+O README da revisão Codex registra testes de navegador nas larguras 320, 360, 390, 430, 768, 1280 e 1440 px realizados naquela revisão. Esses resultados não se transferem automaticamente à versão consolidada. Nesta branch, foram verificadas as referências de ativos, os IDs duplicados, as âncoras locais e a preservação dos fluxos demonstrativos por inspeção estática do código. Nova validação visual, funcional, de contraste e PageSpeed da versão consolidada permanece pendente.
+
+A pontuação de PageSpeed exibida na página é histórica, referente à prévia Bside de 02/12/2026, não uma medição da versão consolidada.
+
+A branch `main` continua preservada. Não publicar a versão comercial até configurar os destinos e documentos reais e validar novamente as páginas.
