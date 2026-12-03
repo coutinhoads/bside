@@ -63,7 +63,7 @@ Referências são insumos, não especificações obrigatórias. Inspecionar nova
 - assets/editorial-motion.css e assets/editorial-motion.js: carrossel com scroll-snap nativo, setas/contador/teclado e revelação de imagens. data-editorial-carousel e data-editorial-reveal. Variáveis --editorial-card, --editorial-line e --editorial-accent. Há seletores específicos de #procedimentos; generalizar somente quando houver demanda real de reutilização e teste.
 - assets/commerce.js: configuração comercial pública, atribuição UTM, evento local e validação HTTPS do endpoint. Não inserir segredos nem alterar integrações por decisão estética.
 - Na abertura Bside, data-search-story: simulação curta de digitação e resultado ilustrativo com replay opcional. Não representar ranking ou recomendação real.
-- Letreiro Bside: movimento breve e finito, sem botão permanente. Carrossel de benefícios com avanço automático de 8 segundos e controle de pausa; procedimentos Vitta sem autoplay.
+- Letreiro Bside: movimento breve e finito, sem botão permanente. Carrossel de benefícios com avanço automático de 8 segundos e controle textual de movimento integrado ao contador; procedimentos Vitta sem autoplay.
 
 ## 5. Movimento e microinterações
 
@@ -116,3 +116,9 @@ Referências são insumos, não especificações obrigatórias. Inspecionar nova
 ### Modelo para novos registros
 
 Data / commit base / referência ou feedback / problema observado / hipótese / decisão (adotar, testar, rejeitar ou adiar) / arquivos e componentes / verificação visual e funcional / performance e acessibilidade / pendências / commit final.
+
+### Refinamento do carrossel de benefícios — 03/12/2026
+
+- Feedback: manter rolagem automática e retirar o botão quadrado de pausa que compete com as setas.
+- Decisão: controle textual Auto ligado/Auto pausado integrado ao contador, mantendo operação por teclado e escolha explícita de pausa. Intervalo de 8 s após a última rolagem; gestos e setas não desativam permanentemente o avanço. Suspender enquanto houver interação, foco de teclado, hover em desktop, seção fora da vista, aba oculta ou preferência de movimento reduzido.
+- Escopo: somente controles e lógica do carrossel de benefícios Bside; Vitta, copy, oferta, formulário e integrações preservados. Revisão estática e confirmação de commit; teste de navegador pendente se a conexão continuar indisponível.
