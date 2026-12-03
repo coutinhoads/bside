@@ -99,6 +99,43 @@ input,textarea{display:block;width:100%;padding:.65rem;background:#100e0c;color:
 @media(min-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.strip strong{font-size:1.12rem}}
 @media(min-width:850px){nav{display:flex;gap:1.5rem}nav a{text-decoration:none;color:var(--muted);font-size:.9rem}nav a:hover{color:var(--cream)}.hero-grid{grid-template-columns:1.14fr 1fr;gap:clamp(2rem,5vw,5rem)}.scene{min-height:430px}.split{grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem)}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}.sticky{display:none}footer{padding-bottom:2rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Direção de arte da Bside */
+:root{--ink:#100e0c;--cream:#f4ebdf;--accent:#ddb176}
+.hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 82% 32%,#65412155 0%,transparent 62%),#110e0b}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 27px,#ae7c3c0a 28px 29px);mask-image:linear-gradient(90deg,transparent,#000 88%);pointer-events:none}
+.hero .label{display:inline-flex;align-items:center;gap:.6rem}
+.hero .label::before{content:"";width:1.6rem;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(2.05rem,4.05vw,3.9rem);letter-spacing:-.055em}
+.hero .buyline{border-top:1px solid #ae7c3c56;padding-top:.9rem;width:fit-content}
+.hero .price{color:#ffeed6}
+.hero .actions a:not(.btn){text-decoration-color:#ae7c3c}
+.hero .frame{border-radius:9px}
+.hero .framebar{background:#2b1f16}
+.hero .scene strong{max-width:9em;font-style:italic}
+.hero .demo figcaption{padding-left:.75rem;border-left:1px solid var(--gold)}
+.hero .scene small{background:#21160fc2}
+#estrutura .grid{gap:0;border-top:1px solid var(--line)}
+#estrutura .card{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:1.35rem 0}
+#estrutura .card h3{color:#f9e8d4}
+#vitta{background:radial-gradient(ellipse at 88% 0%,#dfc7a7,#f4ebdf 64%)}
+#vitta .proof{border-top:0;border-left:1px solid #ae7c3c75;margin:0;padding:.8rem 0 .8rem 1.25rem}
+#vitta .demo-details{margin-top:.85rem;font-size:.85rem;color:var(--muted)}
+.offer{border-radius:8px}
+@media(min-width:850px){
+.hero-grid{grid-template-columns:1.08fr 1fr}
+#estrutura .card{padding:1.5rem}
+#estrutura .card:not(:nth-child(3n+1)){border-left:1px solid var(--line)}
+#estrutura .card:nth-child(3n+1){padding-left:0}
+}
+@media(max-width:359px){.hero h1{font-size:1.83rem}.hero .buyline{padding-top:.55rem}}
+@media(prefers-reduced-motion:no-preference){
+.hero h1 em{animation:bside-gold .65s cubic-bezier(.2,.74,.22,1) both}
+.hero .frame{animation:bside-preview .75s cubic-bezier(.2,.74,.22,1) both}
+.btn{transition:background-color .2s ease,border-color .2s ease}
+}
+@keyframes bside-gold{from{color:#f4ebdf}to{color:var(--lightgold)}}
+@keyframes bside-preview{from{transform:translateY(8px);opacity:.82}to{transform:none;opacity:1}}
 </style>
 </head>
 <body id="top">
@@ -109,7 +146,7 @@ input,textarea{display:block;width:100%;padding:.65rem;background:#100e0c;color:
 <div class="buyline"><strong class="price">R$ 699</strong><span class="small">Pagamento único · 12 meses de hospedagem</span></div>
 <div class="actions"><a class="btn" href="#oferta">Quero contratar <span aria-hidden="true">↗</span></a><a href="vitta.html">Ver demonstração</a></div>
 <p class="micro">Projeto para aprovação em até 7 dias úteis após briefing, materiais e acessos.</p></div>
-<figure class="demo"><a class="frame" href="vitta.html" aria-label="Ver demonstração Vitta"><div class="framebar"><span aria-hidden="true">● ● ●</span> Prévia da Vitta Estética Avançada</div><div class="scene"><div><div class="vitta">Vitta</div><strong>Estética que respeita a sua beleza.</strong><small>Explorar a experiência ↗</small></div></div></a><figcaption>Vitta Estética Avançada · Projeto conceitual com imagem ilustrativa gerada por IA</figcaption></figure>
+<figure class="demo"><a class="frame" href="vitta.html" aria-label="Ver demonstração Vitta"><div class="framebar"><span aria-hidden="true">● ● ●</span> Prévia da Vitta Estética Avançada</div><div class="scene"><div><div class="vitta">Vitta</div><strong>Cuide de você. Do seu jeito.</strong><small>Explorar a experiência ↗</small></div></div></a><figcaption>Vitta Estética Avançada · Projeto conceitual com imagem ilustrativa gerada por IA</figcaption></figure>
 </div></section>
 <div class="strip"><div class="wrap"><div><strong>Identidade própria</strong><span>Design e copy personalizados</span></div><div><strong>Mobile em primeiro lugar</strong><span>Feito para navegar no celular</span></div><div><strong>12 meses incluídos</strong><span>Hospedagem com SSL</span></div></div></div>
 <section class="band cream"><div class="wrap split"><h2>Sua presença digital transmite o padrão da sua clínica?</h2><div><p>Uma pessoa pode descobrir seu trabalho no Instagram, pesquisar seu nome no Google e comparar clínicas antes de pedir uma avaliação.</p><p class="intro">Um site próprio reúne os procedimentos, os diferenciais e o caminho para agendar. Assim, cada canal ajuda o paciente a dar o próximo passo.</p></div></div></section>
@@ -122,7 +159,7 @@ input,textarea{display:block;width:100%;padding:.65rem;background:#100e0c;color:
 <article class="card"><h3>Hospedagem e segurança</h3><p>Hospedagem por 12 meses com SSL. Você pode usar um subdomínio da Bside ou um domínio próprio contratado por você.</p></article>
 <article class="card"><h3>Uma rodada de ajustes</h3><p>Revise o projeto e envie seus ajustes antes da publicação.</p></article></div></div></section>
 <section class="band cream" id="vitta"><div class="wrap split">
-<div><span class="label">Demonstração</span><h2>Explore a Vitta Estética Avançada</h2><p class="intro">Veja como um site pode apresentar procedimentos, organizar as informações da clínica e orientar o visitante até o pedido de avaliação.</p><div class="actions"><a class="btn" href="vitta.html">Explorar a Vitta ↗</a></div></div>
+<div><span class="label">Demonstração</span><h2>Explore a Vitta Estética Avançada</h2><p class="intro">Abra a página no celular, escolha um procedimento e experimente o caminho que um paciente faria até pedir uma avaliação.</p><div class="actions"><a class="btn" href="vitta.html">Explorar a Vitta ↗</a></div><p class="demo-details">Procedimentos, profissional, clínica e mapa em uma experiência navegável.</p></div>
 <div class="proof"><h3>Projetos de Carlos Coutinho</h3><p class="intro">Exemplos de desenvolvimento web realizados na Castelo Ads em outros segmentos. Os projetos são versões demonstrativas autorizadas para portfólio.</p><div class="actions"><a href="https://coutinhoads.github.io/portfolio/bottega-ink/">Bottega Ink ↗</a><a href="https://coutinhoads.github.io/portfolio/art-by-raposo/">Art by Raposo ↗</a></div><p class="micro">Espaço reservado para cases Bside, métricas verificadas e apresentação da equipe.</p></div>
 </div></section>
 <section class="band"><div class="wrap"><span class="label">Incluídos nos R$ 699</span><h2>Quatro bônus para colocar o site em operação</h2><div class="grid four">
