@@ -1117,17 +1117,12 @@ header{background:#15110e}
 #atendimento .project-ack input{appearance:auto;flex:0 0 auto;width:20px;height:20px;margin:.15rem 0 0;accent-color:#deb677}
 #atendimento .project-ack:has(input:checked){border-color:#deb677;background:#ae7c3c12}
 /* Abertura com a captura real da demonstração. */
-.opening-demo{grid-area:visual;display:grid;justify-items:center;gap:.65rem;margin:0;text-align:center}
-.opening-demo img{display:block;width:clamp(158px,22vw,222px);height:auto;border:3px solid #4d3321;border-radius:14px;box-shadow:0 12px 25px #0005}
-.opening-demo figcaption{grid-row:1;font-size:.86rem;color:var(--muted)}
-.editorial-opening .hero-demo-link{font-size:.95rem}
 .project-optional-question{color:var(--cream);font-weight:700;margin:1rem 0 .5rem}
 footer .small{max-width:43ch}
 @media(max-width:849px){
  header .wrap{min-height:clamp(68px,11svh,90px)}
  header .brand-full .official-logo{width:clamp(110px,34vw,145px)}
  .editorial-opening .opening-layout{align-content:center}
- .opening-demo img{width:clamp(135px,38vw,185px)}
  .editorial-opening .opening-sub{font-size:1rem}
 }
 
@@ -1150,9 +1145,6 @@ footer .small{max-width:43ch}
 .editorial-opening .opening-price-line span,.editorial-opening .opening-inclusion{color:#d9cbbd;font-size:.86rem;line-height:1.45}
 .editorial-opening .opening-inclusion{margin:.3rem 0 0}
 .editorial-opening .actions{gap:.45rem 1rem;margin-top:1rem}
-.editorial-opening .hero-demo-link{color:#e3b97c;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-weight:700}
-.editorial-opening .opening-preview-link{display:block;max-width:100%;border-radius:14px;overflow:hidden}
-.editorial-opening .opening-demo figcaption{grid-row:auto;font-size:.75rem;line-height:1.35}
 @media(prefers-reduced-motion:no-preference){
  @keyframes bside-opening-reveal{from{transform:translateY(102%)}to{transform:none}}
  .editorial-opening .opening-reveal>span{animation:bside-opening-reveal .66s cubic-bezier(.16,.84,.3,1) both}
@@ -1168,11 +1160,28 @@ footer .small{max-width:43ch}
  .editorial-opening .opening-price-line{margin-top:.9rem}
  .editorial-opening .actions{display:flex;flex-direction:column;align-items:stretch;gap:.1rem;margin-top:.8rem}
  .editorial-opening .actions .btn{width:100%;min-height:50px}
- .editorial-opening .opening-demo{gap:.4rem}
- .editorial-opening .opening-preview-link{width:min(78%,280px);max-height:clamp(130px,25svh,215px);border:1px solid #ae7c3c55;border-radius:12px 12px 0 0}
- .editorial-opening .opening-demo img{width:100%;height:auto;border:0;border-radius:0;box-shadow:none}
 }
 
+
+.editorial-opening .opening-layout{display:block}
+.editorial-opening .opening-sub{font-size:clamp(1.12rem,2.5vw,1.28rem);max-width:42ch}
+.brand-marquee .marquee-control{flex:none;margin-right:.5rem;color:#e5c59c;background:none;border:0;min-width:44px;min-height:44px;cursor:pointer}
+.brand-marquee .marquee-control[hidden],#benefit-motion[hidden]{display:none}
+@media(prefers-reduced-motion:no-preference){
+ .editorial-motion .brand-marquee.marquee-visible .brand-marquee-track{animation:brand-ticker 32s linear infinite}
+ .editorial-motion .brand-marquee.marquee-paused .brand-marquee-track{animation-play-state:paused}
+}
+@media(max-width:849px){
+ header .wrap{min-height:60px}
+ .editorial-opening{min-height:calc(100svh - 92px);display:flex;align-items:center;padding:1.25rem 0 1.6rem}
+ .editorial-opening h1{font-size:clamp(2.55rem,11vw,4.4rem)}
+ .editorial-opening .opening-sub{font-size:clamp(1.12rem,4.8vw,1.3rem)}
+ #vitta{min-height:100svh;padding-top:8px}
+ #vitta .lean-demo h2{margin-top:0}
+ #vitta .device-stage .vitta-preview{display:none}
+ #vitta .phone-shot{display:block;position:relative;width:min(66%,225px);height:auto;margin:auto}
+ #vitta .phone-shot img{display:block;width:100%;height:auto;max-height:53svh;object-fit:cover;object-position:top}
+}
 </style>
 </head>
 <body id="top">
@@ -1181,23 +1190,15 @@ footer .small{max-width:43ch}
 <section class="hero lean-hero opening-hero editorial-opening" aria-labelledby="headline">
   <div class="wrap opening-layout">
     <div class="opening-copy">
-      <span class="label opening-eyebrow">Sites para estética e harmonização</span>
+      <span class="label opening-eyebrow">Para profissionais de estética e harmonização</span>
       <h1 id="headline"><span class="opening-reveal"><span>Seu próximo paciente</span></span> <span class="opening-reveal"><span><em>encontra você?</em></span></span></h1>
       <p class="opening-sub">Um site à altura do seu trabalho, preparado para buscas no Google e com IA, com contato direto pelo WhatsApp.</p>
       <div class="opening-price-line"><strong>R$ 699</strong><span>À vista · sem mensalidade no 1º ano</span></div><p class="opening-inclusion">Domínio .com.br disponível e hospedagem por 12 meses.</p>
-      <div class="actions">
-        <a class="btn" href="#atendimento">Quero meu site</a>
-        <a class="hero-demo-link" href="#vitta">Ver demonstração <span aria-hidden="true">↓</span></a>
-      </div>
     </div>
-    <figure class="opening-demo">
-      <a class="opening-preview-link" href="#vitta" aria-label="Conhecer a demonstração Vitta"><img src="assets/vitta-mobile.jpg" alt="Prévia do site da Vitta no celular" width="373" height="840" fetchpriority="high"></a>
-      <figcaption>Vitta é uma demonstração fictícia.</figcaption>
-    </figure>
   </div>
 </section>
-<div class="brand-marquee"><div class="brand-marquee-viewport" aria-hidden="true"><div class="brand-marquee-track"><div class="brand-marquee-group"><span>IDENTIDADE PROFISSIONAL</span><b>✦</b><span>DOMÍNIO PRÓPRIO</span><b>✦</b><span>GOOGLE E IA</span><b>✦</b><span>ALTA PERFORMANCE</span><b>✦</b><span>PRESENÇA DIGITAL</span><b>✦</b></div><div class="brand-marquee-group"><span>IDENTIDADE PROFISSIONAL</span><b>✦</b><span>DOMÍNIO PRÓPRIO</span><b>✦</b><span>GOOGLE E IA</span><b>✦</b><span>ALTA PERFORMANCE</span><b>✦</b><span>PRESENÇA DIGITAL</span><b>✦</b></div></div></div></div>
-<section class="band journey-demo" id="vitta" aria-labelledby="vitta-heading"><div class="wrap"><div class="lean-demo"><div class="lean-demo-copy"><h2 id="vitta-heading">Imagine seu site assim</h2><p class="demo-lead">A Vitta é uma clínica fictícia. O seu site segue essa estrutura com seu nome, seus procedimentos, suas fotos e seu contato.</p></div><div class="device-stage"><a class="vitta-preview" href="vitta.html" aria-label="Abrir a demonstração Vitta"><span class="vitta-preview-brand">Vitta</span><span class="vitta-preview-title">Realce sua beleza.<br>Preserve sua essência.</span></a><a class="phone-shot" href="vitta.html" aria-label="Abrir a versão mobile da demonstração Vitta"><img src="assets/vitta-mobile.jpg" alt="Prévia da demonstração Vitta no celular" width="373" height="840" loading="lazy"></a></div><a class="btn demo-main-cta" href="vitta.html">Explorar a demonstração <span aria-hidden="true">↗</span></a></div></div></section>
+<section class="band journey-demo" id="vitta" aria-labelledby="vitta-heading"><div class="wrap"><div class="lean-demo"><div class="lean-demo-copy"><h2 id="vitta-heading">Imagine seu site assim</h2><p class="demo-lead">A Vitta é uma clínica fictícia. O seu site segue essa estrutura com seu nome, seus procedimentos, suas fotos e seu contato.</p></div><div class="device-stage"><a class="vitta-preview" href="vitta.html" aria-label="Abrir a demonstração Vitta"><span class="vitta-preview-brand">Vitta</span><span class="vitta-preview-title">Realce sua beleza.<br>Preserve sua essência.</span></a><a class="phone-shot" href="vitta.html" aria-label="Abrir a versão mobile da demonstração Vitta"><img src="assets/vitta-mobile.jpg" alt="Prévia da demonstração Vitta no celular" width="373" height="840" loading="lazy"></a></div><a class="btn demo-main-cta" href="vitta.html">Explorar a demonstração <span aria-hidden="true">↗</span></a><a class="feature-link" href="#atendimento">Quero meu site ↗</a></div></div></section>
+<div class="brand-marquee"><div class="brand-marquee-viewport" aria-hidden="true"><div class="brand-marquee-track"><div class="brand-marquee-group"><span>IDENTIDADE PROFISSIONAL</span><b>✦</b><span>DOMÍNIO PROFISSIONAL</span><b>✦</b><span>GOOGLE E IA</span><b>✦</b><span>ALTA PERFORMANCE</span><b>✦</b><span>PRESENÇA DIGITAL</span><b>✦</b></div><div class="brand-marquee-group"><span>IDENTIDADE PROFISSIONAL</span><b>✦</b><span>DOMÍNIO PROFISSIONAL</span><b>✦</b><span>GOOGLE E IA</span><b>✦</b><span>ALTA PERFORMANCE</span><b>✦</b><span>PRESENÇA DIGITAL</span><b>✦</b></div></div></div><button type="button" class="marquee-control" aria-label="Pausar faixa de benefícios" hidden>Ⅱ</button></div>
 
 <!-- Portfólio inerte até a inclusão de projetos reais e autorizados. -->
 <template id="portfolio-template">
@@ -1215,7 +1216,7 @@ footer .small{max-width:43ch}
     </div>
   </section>
 </template>
-<section class="band cream lean-benefits" id="estrutura"><div class="wrap"><span class="label">Mais oportunidades para sua clínica</span><h2>Seus próximos pacientes já estão pesquisando</h2><p class="intro">Quem conhece seu trabalho pelo Instagram também pode pesquisar no Google. Mostre seus procedimentos, sua experiência e seus diferenciais para que o preço não seja o único critério de escolha.</p><div class="discovery-paths" aria-label="Exemplos de como pacientes pesquisam"><article class="discovery-path" data-search-story><div class="discovery-heading"><span class="discovery-channel">Google e Maps · simulação</span><button class="discovery-replay" type="button" aria-label="Repetir busca local" title="Repetir simulação" hidden><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div><div class="discovery-screen"><p class="discovery-query"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><span class="typed-copy " data-type-text><span class="typed-full">Harmonização facial perto de mim</span><span class="typed-visible" aria-hidden="true"></span></span></p><div class="discovery-result local-result" data-type-result><span class="discovery-result-kicker">Exemplo de resultado local</span><strong>Sua clínica de estética</strong><span class="typed-copy " data-type-text><span class="typed-full">Conheça os procedimentos e encontre o endereço e contato no site.</span><span class="typed-visible" aria-hidden="true"></span></span><span class="discovery-result-link">Site profissional · localização · contato</span></div></div><p>SEO local para facilitar a descoberta dos seus procedimentos na sua região.</p></article><article class="discovery-path" data-search-story><div class="discovery-heading"><span class="discovery-channel">ChatGPT e Meta AI · simulação</span><button class="discovery-replay" type="button" aria-label="Repetir busca com IA" title="Repetir simulação" hidden><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div><div class="discovery-screen discovery-ai"><p class="discovery-query"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></svg><span class="typed-copy " data-type-text><span class="typed-full">Onde fazer preenchimento labial na minha cidade?</span><span class="typed-visible" aria-hidden="true"></span></span></p><div class="discovery-result ai-result" data-type-result><span class="discovery-result-kicker">✦ Exemplo de resposta com IA</span><span class="typed-copy " data-type-text><span class="typed-full">Você pode consultar clínicas da sua região e comparar procedimentos, localização e informações de atendimento em seus sites.</span><span class="typed-visible" aria-hidden="true"></span></span></div></div><p>Conteúdo estruturado para que mecanismos de busca com IA possam entender seus serviços.</p></article></div><div class="lean-benefit-grid compact-benefit-rail" id="beneficios-rail" aria-label="Benefícios do seu site" tabindex="0"><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="15" height="13" rx="2"/><rect x="15" y="10" width="7" height="11" rx="1.5"/><path d="M7 20h5"/></svg></div><div><h3>Valorize seus diferenciais</h3><p>Apresente seus procedimentos, formação e identidade profissional para ajudar o paciente a escolher além do preço.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></div><div><h3>Atraia contatos pelas buscas</h3><p>SEO técnico e local e preparação para buscas com IA ajudam as pessoas a descobrir seus serviços.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 1-8 8H8l-5 3 1.5-5A8 8 0 1 1 20 11Z"/><path d="M8 10h7m-7 4h5"/></svg></div><div><h3>Transforme visitas em oportunidades</h3><p>Facilite o contato de quem chega pelo Google, pelo Instagram ou por anúncios com acesso ao WhatsApp ou ao formulário.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 15l5-5 4 3 5-7"/></svg></div><div><h3>Entenda de onde vêm seus contatos</h3><p>Prepare a mensuração de visitas e contatos para identificar os canais que geram oportunidades.</p></div></article><article class="lean-benefit" id="prova"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg></div><div><h3>Rápido e fácil de navegar</h3><p>Layout mobile-first, imagens otimizadas e revisão de desempenho no PageSpeed antes da entrega.</p></div></article><article class="lean-benefit benefit-security" id="seguranca"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/></svg></div><div><h3>Segurança desde o início</h3><p>Conexão segura, cuidado com os dados e revisão técnica antes de publicar. Não basta colocar uma página no ar.</p><a class="benefit-proof-link" href="https://owasp.org/projects/asvs/" target="_blank" rel="noopener noreferrer">Referência técnica ↗</a></div></article></div><div class="benefit-controls" aria-label="Navegação dos benefícios"><div class="benefit-status"><strong id="benefit-count" aria-live="polite">01 / 06</strong><span class="benefit-hint">Deslize para ver mais</span></div><div class="benefit-arrows"><button type="button" id="benefit-prev" aria-label="Benefício anterior" aria-controls="beneficios-rail">←</button><button type="button" id="benefit-next" aria-label="Próximo benefício" aria-controls="beneficios-rail">→</button></div></div><div class="journey-cta"><a class="btn" href="#atendimento">Quero meu site ↗</a></div></div></section>
+<section class="band cream lean-benefits" id="estrutura"><div class="wrap"><span class="label">Mais oportunidades para sua clínica</span><h2>Seus próximos pacientes já estão pesquisando</h2><p class="intro">Quem conhece seu trabalho pelo Instagram também pode pesquisar no Google. Mostre seus procedimentos, sua experiência e seus diferenciais para que o preço não seja o único critério de escolha.</p><div class="discovery-paths" aria-label="Exemplos de como pacientes pesquisam"><article class="discovery-path" data-search-story><div class="discovery-heading"><span class="discovery-channel">Google e Maps · simulação</span><button class="discovery-replay" type="button" aria-label="Repetir busca local" title="Repetir simulação" hidden><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div><div class="discovery-screen"><p class="discovery-query"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><span class="typed-copy " data-type-text><span class="typed-full">Harmonização facial perto de mim</span><span class="typed-visible" aria-hidden="true"></span></span></p><div class="discovery-result local-result" data-type-result><span class="discovery-result-kicker">Exemplo de resultado local</span><strong>Sua clínica de estética</strong><span class="typed-copy " data-type-text><span class="typed-full">Conheça os procedimentos e encontre o endereço e contato no site.</span><span class="typed-visible" aria-hidden="true"></span></span><span class="discovery-result-link">Site profissional · localização · contato</span></div></div><p>SEO local para facilitar a descoberta dos seus procedimentos na sua região.</p></article><article class="discovery-path" data-search-story><div class="discovery-heading"><span class="discovery-channel">ChatGPT e Meta AI · simulação</span><button class="discovery-replay" type="button" aria-label="Repetir busca com IA" title="Repetir simulação" hidden><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div><div class="discovery-screen discovery-ai"><p class="discovery-query"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></svg><span class="typed-copy " data-type-text><span class="typed-full">Onde fazer preenchimento labial na minha cidade?</span><span class="typed-visible" aria-hidden="true"></span></span></p><div class="discovery-result ai-result" data-type-result><span class="discovery-result-kicker">✦ Exemplo de resposta com IA</span><span class="typed-copy " data-type-text><span class="typed-full">Você pode consultar clínicas da sua região e comparar procedimentos, localização e informações de atendimento em seus sites.</span><span class="typed-visible" aria-hidden="true"></span></span></div></div><p>Conteúdo estruturado para que mecanismos de busca com IA possam entender seus serviços.</p></article></div><div class="lean-benefit-grid compact-benefit-rail" id="beneficios-rail" aria-label="Benefícios do seu site" tabindex="0"><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="15" height="13" rx="2"/><rect x="15" y="10" width="7" height="11" rx="1.5"/><path d="M7 20h5"/></svg></div><div><h3>Valorize seus diferenciais</h3><p>Apresente seus procedimentos, formação e identidade profissional para ajudar o paciente a escolher além do preço.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></div><div><h3>Atraia contatos pelas buscas</h3><p>SEO técnico e local e preparação para buscas com IA ajudam as pessoas a descobrir seus serviços.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 1-8 8H8l-5 3 1.5-5A8 8 0 1 1 20 11Z"/><path d="M8 10h7m-7 4h5"/></svg></div><div><h3>Transforme visitas em oportunidades</h3><p>Facilite o contato de quem chega pelo Google, pelo Instagram ou por anúncios com acesso ao WhatsApp ou ao formulário.</p></div></article><article class="lean-benefit"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 15l5-5 4 3 5-7"/></svg></div><div><h3>Entenda de onde vêm seus contatos</h3><p>Prepare a mensuração de visitas e contatos para identificar os canais que geram oportunidades.</p></div></article><article class="lean-benefit" id="prova"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg></div><div><h3>Rápido e fácil de navegar</h3><p>Layout mobile-first, imagens otimizadas e revisão de desempenho no PageSpeed antes da entrega.</p></div></article><article class="lean-benefit benefit-security" id="seguranca"><div class="lean-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/></svg></div><div><h3>Segurança desde o início</h3><p>Conexão segura, cuidado com os dados e revisão técnica antes de publicar. Não basta colocar uma página no ar.</p><a class="benefit-proof-link" href="https://owasp.org/projects/asvs/" target="_blank" rel="noopener noreferrer">Referência técnica ↗</a></div></article></div><div class="benefit-controls" aria-label="Navegação dos benefícios"><div class="benefit-status"><strong id="benefit-count" aria-live="polite">01 / 06</strong><button type="button" class="text-button" id="benefit-motion" hidden>Auto ligado</button><span class="benefit-hint">Deslize para ver mais</span></div><div class="benefit-arrows"><button type="button" id="benefit-prev" aria-label="Benefício anterior" aria-controls="beneficios-rail">←</button><button type="button" id="benefit-next" aria-label="Próximo benefício" aria-controls="beneficios-rail">→</button></div></div><div class="journey-cta"><a class="btn" href="#atendimento">Quero meu site ↗</a></div></div></section>
 
 <section class="band cream lean-process" id="processo"><div class="wrap"><span class="label">Simples e online</span><h2>Do pedido à publicação.</h2><ol class="lean-steps process-timeline"><li><div class="timeline-marker"><span class="timeline-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 9h18M7 15h3"/></svg></span><span class="timeline-number" aria-hidden="true">01</span></div><div class="timeline-copy"><span class="timeline-phase">Início</span><h3>Contrate</h3><p>Receba as condições e escolha como pagar.</p></div></li><li><div class="timeline-marker"><span class="timeline-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 9h6m-6 4h6m-6 4h4"/></svg></span><span class="timeline-number" aria-hidden="true">02</span></div><div class="timeline-copy"><span class="timeline-phase">Preparação</span><h3>Conte sobre seu trabalho</h3><p>Responda ao questionário e envie os materiais.</p></div></li><li><div class="timeline-marker"><span class="timeline-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V3m0 1c3-3 5 3 8 0s5 3 8 0v11c-3 3-5-3-8 0s-5-3-8 0"/><path d="M12 4v5m0 2v4m-4-1V9m8 0V5"/></svg></span><span class="timeline-number" aria-hidden="true">03</span></div><div class="timeline-copy"><span class="timeline-phase">Linha de chegada</span><h3>Aprove seu site</h3><p>Apresentamos em até <strong>7 dias úteis</strong> após contratação, pagamento inicial e materiais completos. Publicamos após aprovação e quitação.</p></div></li></ol><div class="journey-cta"><a class="btn" href="#atendimento">Quero meu site ↗</a></div></div></section>
 <section class="band lean-offer" id="oferta"><div class="wrap offer"><div class="lean-offer-top"><div><span class="label">Sua presença digital completa</span><h2>Seu site pronto. Nós cuidamos de tudo.</h2><p>Sem mensalidade obrigatória no primeiro ano.</p></div><div class="lean-price"><strong class="price">R$ 699</strong><span>À vista no Pix ou parcelado no cartão</span><span class="lean-price-deadline">Apresentação em até 7 dias úteis</span></div></div><div class="lean-offer-grid"><div><h3>O que está incluso</h3><ul class="checks"><li>Site personalizado de uma página, para celular e computador</li><li>SEO técnico e local, preparação para buscas com IA (GEO) e captação por formulário ou WhatsApp</li><li>Estrutura de mensuração com GA4, Meta Pixel e UTMs, conforme acessos e consentimento</li><li>Domínio .com.br disponível em seu nome, hospedagem e SSL por 12 meses</li><li>Revisão técnica de segurança</li><li>Uma rodada de ajustes antes da publicação</li><li>Uma rodada de pequenas atualizações nos primeiros 30 dias após publicar</li></ul></div><div class="lean-bonuses"><h3>+ 3 bônus inclusos</h3><ul class="checks"><li><strong>Kit Google Meu Negócio</strong><span>Textos e guia para criar e melhorar sua presença no Google Maps.</span></li><li><strong>Textos estratégicos</strong><span>Apresentação profissional dos seus serviços.</span></li><li><strong>Backup de contatos</strong><span>Registros do formulário em planilha.</span></li></ul></div></div><a class="btn lean-offer-cta" href="#atendimento">Quero iniciar meu projeto ↗</a><p class="lean-offer-note">Cadastro sem cobrança. Condições de parcelamento e renovação informadas antes de contratar. Renovação opcional, sem cobrança automática.</p></div></section>
@@ -1402,11 +1403,11 @@ contactForm.addEventListener('submit',async event=>{
 });
 resetProject();
 
-/* Movimento editorial inspirado nas referências. Sem rolagem vertical forçada. */
+/* Movimento da faixa e do carrossel de benefícios. */
 (function(){
- const rail=document.getElementById('beneficios-rail'),prev=document.getElementById('benefit-prev'),next=document.getElementById('benefit-next'),counter=document.getElementById('benefit-count');
+ const rail=document.getElementById('beneficios-rail'),prev=document.getElementById('benefit-prev'),next=document.getElementById('benefit-next'),counter=document.getElementById('benefit-count'),toggle=document.getElementById('benefit-motion');
  const cards=Array.from(rail.children),reduce=matchMedia('(prefers-reduced-motion: reduce)');
- let active=0,frame=0;
+ let active=0,frame=0,timer=0,visible=false,paused=false,started=false,hovered=false,dragging=false;
  const offset=i=>cards[i].offsetLeft-cards[0].offsetLeft;
  function sync(){
   frame=0;const max=Math.max(0,rail.scrollWidth-rail.clientWidth),x=rail.scrollLeft;
@@ -1422,23 +1423,52 @@ resetProject();
   if(dir<0&&rail.scrollLeft>=max-3){i=cards.length-1;while(i>0&&offset(i)>=max-3)i--;}
   rail.scrollTo({left:offset(i),behavior:reduce.matches?'instant':'smooth'});
  }
- prev.addEventListener('click',()=>go(-1));
- next.addEventListener('click',()=>go(1));
- rail.addEventListener('scroll',queue,{passive:true});
- addEventListener('resize',queue,{passive:true});
- rail.addEventListener('keydown',event=>{
-  if(event.target===rail&&(event.key==='ArrowLeft'||event.key==='ArrowRight')){
-   event.preventDefault();
-   go(event.key==='ArrowRight'?1:-1);
-  }
- });
- document.documentElement.classList.add('editorial-motion');
+ function renderToggle(){toggle.hidden=!started||reduce.matches;toggle.textContent=paused?'Auto pausado':'Auto ligado';toggle.setAttribute('aria-pressed',String(!paused));toggle.title=paused?'Retomar avanço automático':'Pausar avanço automático';}
+ function schedule(){
+  clearTimeout(timer);const focused=document.activeElement;const keyboardFocus=focused&&(rail.contains(focused)||focused===prev||focused===next)&&focused.matches(':focus-visible');if(!started||!visible||paused||hovered||dragging||keyboardFocus||reduce.matches||document.hidden||rail.scrollWidth<=rail.clientWidth+3)return;
+  timer=setTimeout(()=>{if(next.disabled){rail.scrollTo({left:0,behavior:'smooth'});}else go(1);schedule();},4500);
+ }
+ function begin(){if(started||reduce.matches)return;started=true;document.documentElement.classList.add('editorial-motion');renderToggle();schedule();}
+ ['pointerdown','touchstart','wheel','scroll','keydown'].forEach(type=>addEventListener(type,begin,{passive:true,once:true}));
+ setTimeout(begin,2200);
+ prev.addEventListener('click',()=>{go(-1);schedule()});next.addEventListener('click',()=>{go(1);schedule()});
+ toggle.addEventListener('click',()=>{paused=!paused;renderToggle();schedule()});
+ rail.addEventListener('pointerdown',()=>{dragging=true;schedule()},{passive:true});['pointerup','pointercancel'].forEach(type=>addEventListener(type,()=>{if(dragging){dragging=false;schedule()}},{passive:true}));rail.addEventListener('mouseenter',()=>{if(matchMedia('(hover: hover)').matches){hovered=true;schedule()}});rail.addEventListener('mouseleave',()=>{hovered=false;schedule()});[rail,prev,next].forEach(el=>{el.addEventListener('focusin',schedule);el.addEventListener('focusout',()=>requestAnimationFrame(schedule))});
+ rail.addEventListener('scroll',()=>{queue();schedule()},{passive:true});addEventListener('resize',()=>{queue();schedule()},{passive:true});
+ rail.addEventListener('keydown',e=>{if(e.target===rail&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){e.preventDefault();go(e.key==='ArrowRight'?1:-1);schedule()}});
+ document.addEventListener('visibilitychange',schedule);reduce.addEventListener('change',()=>{renderToggle();schedule();});
  if('IntersectionObserver'in window){
+  const watch=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;schedule()},{threshold:.55});watch.observe(rail);
   const motion=new IntersectionObserver((entries,o)=>{for(const e of entries){if(e.isIntersecting){e.target.classList.add('is-visible');o.unobserve(e.target)}}},{threshold:.25});
   document.querySelectorAll('.demo-main-cta,.journey-demo .lean-demo-copy,.journey-demo .device-stage,main section.band h2,#processo .process-timeline>li').forEach(el=>motion.observe(el));
+ }else{visible=true;schedule()}
+ sync();renderToggle();
+ const marquee=document.querySelector('.brand-marquee'),control=marquee.querySelector('button');
+ control.hidden=reduce.matches;
+ reduce.addEventListener('change',()=>{control.hidden=reduce.matches});
+ control.addEventListener('click',()=>{
+  const paused=marquee.classList.toggle('marquee-paused');
+  control.textContent=paused?'▶':'Ⅱ';
+  control.setAttribute('aria-label',paused?'Retomar faixa de benefícios':'Pausar faixa de benefícios');
+ });
+ if('IntersectionObserver'in window){
+  new IntersectionObserver(([entry])=>marquee.classList.toggle('marquee-visible',entry.isIntersecting),{threshold:.15}).observe(marquee);
+ }else marquee.classList.add('marquee-visible');
+})();
+
+/* Avanço único da abertura para a demonstração no celular. */
+(function(){
+ const mobile=matchMedia('(max-width:849px) and (prefers-reduced-motion:no-preference)');
+ if(!mobile.matches||location.hash||scrollY>0)return;
+ const interaction=new AbortController();
+ const timer=setTimeout(()=>{
+  interaction.abort();
+  if(mobile.matches&&!document.hidden&&scrollY===0)document.getElementById('vitta').scrollIntoView({behavior:'smooth'});
+ },8500);
+ function cancel(){clearTimeout(timer);interaction.abort()}
+ for(const event of ['pointerdown','touchstart','wheel','keydown','scroll','focusin']){
+  addEventListener(event,cancel,{passive:true,signal:interaction.signal});
  }
- sync();
- const marquee=document.querySelector('.brand-marquee');if('IntersectionObserver'in window){const marqueeObserver=new IntersectionObserver((entries,o)=>{if(entries[0].isIntersecting){marquee.classList.add('marquee-visible');o.disconnect()}},{threshold:.15});marqueeObserver.observe(marquee)}else marquee.classList.add('marquee-visible');
 })();
 
 /* Digitação real por caracteres, com altura reservada, replay e fallback sem JS. */
@@ -1448,7 +1478,7 @@ resetProject();
  stories.forEach(story=>{
   const replay=story.querySelector('.search-story-replay,.discovery-replay');
   const fields=Array.from(story.querySelectorAll('[data-type-text]')).map(el=>({el,output:el.querySelector('.typed-visible'),chars:Array.from(el.querySelector('.typed-full').textContent)}));
-  const result=story.querySelector('[data-type-result]');let frame=0,observer=null;
+  let frame=0;
   function finish(){if(frame)cancelAnimationFrame(frame);frame=0;story.classList.remove('is-typing','awaiting-result');fields.forEach(f=>{f.output.textContent='';f.el.classList.remove('typing-active')})}
   function play(){
    finish();if(reduce.matches||document.hidden||!fields.length)return;
@@ -1467,7 +1497,17 @@ resetProject();
   if(replay){replay.hidden=reduce.matches;replay.addEventListener('click',play)}
   reduce.addEventListener('change',()=>{finish();if(replay)replay.hidden=reduce.matches});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)finish()});
-  if(!reduce.matches&&'IntersectionObserver'in window){observer=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){play();observer.disconnect();break}}},{threshold:.2});observer.observe(story)}
+  if('IntersectionObserver'in window){
+   let visible=false,played=false;
+   function autoplay(){if(visible&&!played&&!reduce.matches&&!document.hidden){played=true;play()}}
+   new IntersectionObserver(([entry])=>{
+    visible=entry.isIntersecting&&entry.intersectionRatio>=.45;
+    if(!visible){played=false;finish();return}
+    autoplay();
+   },{threshold:.45}).observe(story);
+   document.addEventListener('visibilitychange',()=>{if(document.hidden)played=false;else autoplay()});
+   reduce.addEventListener('change',()=>{played=false;autoplay()});
+  }
  });
 })();
 </script>
