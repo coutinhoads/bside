@@ -1,0 +1,11 @@
+# Atualizações semanais das GitHub Actions (mantém os SHAs fixados atualizados).
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "ci"
